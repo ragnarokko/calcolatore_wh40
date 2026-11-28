@@ -1,12 +1,12 @@
 ﻿leader_id|leader|attached_id|attached
 584|Warlock Conclave|590|Storm Guardians
-1447|Shield-captain|1559|Custodian Guard With Adrasite And Pyrithite Spears
+2518|Blade Champion|4251|Custodian Guard Sodality
 4069|Sorcerer On Disc Of Tzeentch|4044|Chosen
 4068|Sorcerer|4064|Legionaries
 4227|Bannernob|21|Nobz
 151|Commander Dante|165|Sanguinary Guard
 846|Cybernetica Datasmith|845|Kastelan Robots
-4173|Inquisitor Ostromandeus|3818|Sisters of Battle Squad
+4173|Inquisitor Ostromandeus|2767|Inquisitorial Agents
 1553|Ministorum Priest|909|Dominion Squad
 1553|Ministorum Priest|896|Arco-flagellants
 1126|Exalted Flamer|1125|Flamers
@@ -15,19 +15,19 @@
 3715|Benefictus|513|Hybrid Metamorphs
 3715|Benefictus|3716|Acolyte Hybrids With Hand Flamers
 3715|Benefictus|511|Acolyte Hybrids With Autopistols
-4136|Crusade Ancient|2799|Crusader Squad
-2569|Dark Commune|1601|Negavolt Cultists
+4136|Crusade Ancient|2798|Sword Brethren Squad
+2375|Quartermaster Cadre Squad|2613|Death Korps Of Krieg
 10|Boss Zagstruk|27|Stormboyz
 3845|Dark Commune|3849|Cultist Mob
-4136|Crusade Ancient|2798|Sword Brethren Squad
+4136|Crusade Ancient|2799|Crusader Squad
 4161|Troupe Master|4164|Troupe
 2535|Shadowseer|2536|Troupe
-2542|Yvraine|3916|Ynnari Kabalite Warriors
-140|Techmarine|2780|Fortis Kill Team
+2542|Yvraine|3918|Ynnari Incubi
+140|Techmarine|1606|Assault Intercessor Squad
 2542|Yvraine|590|Storm Guardians
-2542|Yvraine|589|Guardian Defenders
-2542|Yvraine|2531|Corsair Voidreavers
 2542|Yvraine|2532|Corsair Voidscarred
+2542|Yvraine|2531|Corsair Voidreavers
+2542|Yvraine|589|Guardian Defenders
 2543|The Visarch|2532|Corsair Voidscarred
 2543|The Visarch|589|Guardian Defenders
 2543|The Visarch|2531|Corsair Voidreavers
@@ -36,25 +36,25 @@
 4135|Execrator|2799|Crusader Squad
 1370|Tallyman|1044|Plague Marines
 4198|Prince Yriel|4169|Corsair Voidscarred
-1346|Lieutenant|2255|Sternguard Veteran Squad
+1346|Lieutenant|1606|Assault Intercessor Squad
 3845|Dark Commune|3851|Accursed Cultists
-874|Inquisitor Greyfax|2587|Imperial Navy Breachers
+1466|Horticulous Slimux|1134|Beasts Of Nurgle
 3702|Kroot Trail Shaper|2588|Kroot Farstalkers
 4190|Masters of the Maelstrom|4191|Red Corsairs Raiders
 3871|Watch Master|2783|Deathwatch Veterans
-1346|Lieutenant|71|Bladeguard Veteran Squad
-3872|Watch Captain Artemis|2783|Deathwatch Veterans
+1346|Lieutenant|2772|Company Heroes
+3872|Watch Captain Artemis|4175|Decimus Kill Team
 2775|Ancient|2798|Sword Brethren Squad
-4129|Wolf Priest|4131|Wolf Guard Headtakers
+4129|Wolf Priest|1606|Assault Intercessor Squad
 460|Hive Tyrant|471|Tyrant Guard
 461|The Swarmlord|471|Tyrant Guard
 462|Old One Eye|490|Carnifexes
 463|Broodlord|467|Genestealers
 507|Patriarch|515|Purestrain Genestealers
-508|Magus|512|Neophyte Hybrids
-508|Magus|513|Hybrid Metamorphs
 508|Magus|3716|Acolyte Hybrids With Hand Flamers
 508|Magus|511|Acolyte Hybrids With Autopistols
+508|Magus|512|Neophyte Hybrids
+508|Magus|513|Hybrid Metamorphs
 509|Primus|512|Neophyte Hybrids
 509|Primus|513|Hybrid Metamorphs
 509|Primus|3716|Acolyte Hybrids With Hand Flamers
@@ -82,12 +82,12 @@
 530|Orikan The Diviner|535|Immortals
 531|Anrakyr The Traveller|535|Immortals
 532|Trazyn The Infinite|534|Necron Warriors
-532|Trazyn The Infinite|536|Lychguard
 532|Trazyn The Infinite|535|Immortals
+532|Trazyn The Infinite|536|Lychguard
 112|Chaplain With Jump Pack|147|Vanguard Veteran Squad With Jump Packs
 568|Eldrad Ulthran|589|Guardian Defenders
 568|Eldrad Ulthran|590|Storm Guardians
-2707|Judiciar|71|Bladeguard Veteran Squad
+2707|Judiciar|2798|Sword Brethren Squad
 3889|Krieg Command Squad|2374|Death Korps Grenadier Squad
 4194|Kharseth|2531|Corsair Voidreavers
 4194|Kharseth|2532|Corsair Voidscarred
@@ -98,65 +98,63 @@
 574|Fuegan|596|Fire Dragons
 575|Baharroth|600|Swooping Hawks
 576|Maugan Ra|607|Dark Reapers
-577|Autarch|589|Guardian Defenders
-577|Autarch|607|Dark Reapers
 577|Autarch|593|Dire Avengers
-577|Autarch|596|Fire Dragons
-577|Autarch|594|Howling Banshees
 577|Autarch|590|Storm Guardians
 577|Autarch|595|Striking Scorpions
+577|Autarch|596|Fire Dragons
+577|Autarch|594|Howling Banshees
+577|Autarch|589|Guardian Defenders
+577|Autarch|607|Dark Reapers
 580|Autarch Skyrunner|591|Windriders
-902|Dialogus|908|Retributor Squad
+1553|Ministorum Priest|2507|Sisters Novitiate Squad
 582|Farseer|590|Storm Guardians
-2775|Ancient|2783|Deathwatch Veterans
-2482|Dogmata|894|Crusaders
+2775|Ancient|126|Infernus Squad
+2480|Aestred Thurga And Agathae Dolan|908|Retributor Squad
 585|Warlock|589|Guardian Defenders
 585|Warlock|590|Storm Guardians
 439|Shas’o R’alai|443|Xv9 Hazard Battlesuits
 1649|Syll’esske|1142|Daemonettes
-2088|Aleya|2523|Witchseekers
-2088|Aleya|2522|Vigilators
-2088|Aleya|2521|Prosecutors
+2760|Inquisitor In Terminator Armour|3826|Indomitor Kill Team
+1446|Trajann Valoris|4260|Sagittarum Custodians Sodality
+1446|Trajann Valoris|4251|Custodian Guard Sodality
 1565|Jackal Alphus|1574|Atalan Jackals
 1567|Clamavus|512|Neophyte Hybrids
 1567|Clamavus|513|Hybrid Metamorphs
 1567|Clamavus|3716|Acolyte Hybrids With Hand Flamers
 1567|Clamavus|511|Acolyte Hybrids With Autopistols
-1568|Locus|3716|Acolyte Hybrids With Hand Flamers
 1568|Locus|511|Acolyte Hybrids With Autopistols
-1568|Locus|513|Hybrid Metamorphs
+1568|Locus|3716|Acolyte Hybrids With Hand Flamers
 1568|Locus|512|Neophyte Hybrids
-1571|Nexos|512|Neophyte Hybrids
-1571|Nexos|513|Hybrid Metamorphs
+1568|Locus|513|Hybrid Metamorphs
 1571|Nexos|3716|Acolyte Hybrids With Hand Flamers
 1571|Nexos|511|Acolyte Hybrids With Autopistols
-1572|Biophagus|513|Hybrid Metamorphs
+1571|Nexos|513|Hybrid Metamorphs
+1571|Nexos|512|Neophyte Hybrids
 1572|Biophagus|512|Neophyte Hybrids
-1572|Biophagus|3716|Acolyte Hybrids With Hand Flamers
+1572|Biophagus|513|Hybrid Metamorphs
 1572|Biophagus|511|Acolyte Hybrids With Autopistols
+1572|Biophagus|3716|Acolyte Hybrids With Hand Flamers
 1572|Biophagus|514|Aberrants
-877|Inquisitor|4174|Aquila Kill Team
-1553|Ministorum Priest|4075|Sanctifiers
-901|Hospitaller|908|Retributor Squad
-902|Dialogus|894|Crusaders
-2064|Junith Eruita|903|Battle Sisters Squad
-877|Inquisitor|3816|Deathwatch Kill Team
+2063|Triumph Of Saint Katherine|894|Crusaders
+2482|Dogmata|894|Crusaders
+2064|Junith Eruita|909|Dominion Squad
+2090|Inquisitor Draxus|2684|Subductor Squad
 2479|Morvenn Vahl|2483|Paragon Warsuits
-901|Hospitaller|894|Crusaders
-902|Dialogus|4189|Celestian Insidiants
-901|Hospitaller|4189|Celestian Insidiants
-2480|Aestred Thurga And Agathae Dolan|903|Battle Sisters Squad
-2480|Aestred Thurga And Agathae Dolan|4189|Celestian Insidiants
-900|Imagifier|908|Retributor Squad
-2773|Apothecary|2798|Sword Brethren Squad
-2482|Dogmata|909|Dominion Squad
-902|Dialogus|903|Battle Sisters Squad
-3871|Watch Master|2780|Fortis Kill Team
-876|Inquisitor Coteaz|2767|Inquisitorial Agents
+2472|Palatine|894|Crusaders
+902|Dialogus|2507|Sisters Novitiate Squad
+2064|Junith Eruita|2507|Sisters Novitiate Squad
+2480|Aestred Thurga And Agathae Dolan|909|Dominion Squad
+2480|Aestred Thurga And Agathae Dolan|2507|Sisters Novitiate Squad
+2480|Aestred Thurga And Agathae Dolan|2481|Celestian Sacresants
+2773|Apothecary|2783|Deathwatch Veterans
+2482|Dogmata|903|Battle Sisters Squad
+902|Dialogus|909|Dominion Squad
+3871|Watch Master|4175|Decimus Kill Team
+2760|Inquisitor In Terminator Armour|3822|Deathwatch Terminator Squad
 2350|Royal Warden|534|Necron Warriors
 2350|Royal Warden|535|Immortals
-2351|Lokhust Lord|2116|Lokhust Heavy Destroyers
 2351|Lokhust Lord|2359|Lokhust Destroyers
+2351|Lokhust Lord|2116|Lokhust Heavy Destroyers
 2352|Technomancer|546|Canoptek Wraiths
 2352|Technomancer|534|Necron Warriors
 2352|Technomancer|535|Immortals
@@ -164,181 +162,178 @@
 2353|Psychomancer|535|Immortals
 2354|Chronomancer|534|Necron Warriors
 2354|Chronomancer|535|Immortals
-1581|Master Of Possession|953|Possessed
-877|Inquisitor|3826|Indomitor Kill Team
+1581|Master Of Possession|2570|Legionaries
 3943|Primaris Psyker|3949|Catachan Jungle Fighters
-925|Huron Blackheart|4191|Red Corsairs Raiders
-928|Fabius Bile|952|Chosen
-2707|Judiciar|1157|Intercessor Squad
+925|Huron Blackheart|2570|Legionaries
+928|Fabius Bile|2570|Legionaries
+2707|Judiciar|2255|Sternguard Veteran Squad
 1589|Infernal Enrapturess|1142|Daemonettes
 4072|Sorcerer In Terminator Armour|4043|Chaos Terminator Squad
-899|Canoness|2507|Sisters Novitiate Squad
-877|Inquisitor|2767|Inquisitorial Agents
-874|Inquisitor Greyfax|2684|Subductor Squad
-876|Inquisitor Coteaz|2587|Imperial Navy Breachers
-73|Captain|2783|Deathwatch Veterans
+2090|Inquisitor Draxus|2587|Imperial Navy Breachers
+2520|Knight-Centura|4256|Witchseeker Squad
+2090|Inquisitor Draxus|3822|Deathwatch Terminator Squad
+4190|Masters of the Maelstrom|2570|Legionaries
+73|Captain|2098|Hellblaster Squad
 2760|Inquisitor In Terminator Armour|2685|Exaction Squad
-2266|Librarian|1154|Vanguard Veteran Squad
-2701|Captain In Phobos Armour|2779|Spectrus Kill Team
-2707|Judiciar|2799|Crusader Squad
+2266|Librarian|126|Infernus Squad
+2701|Captain In Phobos Armour|128|Infiltrator Squad
+2707|Judiciar|4175|Decimus Kill Team
 4238|Clanblade|4235|Dragon Knights
 4135|Execrator|2798|Sword Brethren Squad
-874|Inquisitor Greyfax|3827|Spectrus Kill Team
-4049|Rogue Psyker|4050|Cultist Mob
-13|Painboy|45|Flash Gitz
-2090|Inquisitor Draxus|3824|Proteus Kill Team
-1346|Lieutenant|2798|Sword Brethren Squad
-2064|Junith Eruita|894|Crusaders
-2760|Inquisitor In Terminator Armour|3816|Deathwatch Kill Team
-901|Hospitaller|903|Battle Sisters Squad
-2090|Inquisitor Draxus|3816|Deathwatch Kill Team
-2472|Palatine|909|Dominion Squad
+874|Inquisitor Greyfax|2683|Vigilant Squad
+4049|Rogue Psyker|4057|Negavolt Cultists
+13|Painboy|20|Tankbustas
+1346|Lieutenant|71|Bladeguard Veteran Squad
+2482|Dogmata|908|Retributor Squad
+2760|Inquisitor In Terminator Armour|3825|Fortis Kill Team
+901|Hospitaller|909|Dominion Squad
+2472|Palatine|903|Battle Sisters Squad
+2519|Valerian|4250|Custodian Guard Sodality with Adrasite Spears
 2794|High Marshal Helbrecht|71|Bladeguard Veteran Squad
 3872|Watch Captain Artemis|2780|Fortis Kill Team
 1172|Captain In Gravis Armour|2099|Aggressor Squad
 4242|Nazdreg|24|Meganobz
-4187|Captain Titus|1157|Intercessor Squad
-877|Inquisitor|4074|Sanctifiers
-4130|Wolf Guard Battle Leader|305|Grey Hunters
+4187|Captain Titus|1606|Assault Intercessor Squad
+2090|Inquisitor Draxus|3826|Indomitor Kill Team
+4130|Wolf Guard Battle Leader|303|Blood Claws
 4244|Ciaphas Cain|2614|Catachan Jungle Fighters
-2677|Ancient In Terminator Armour|3873|Deathwatch Terminator Squad
+2677|Ancient In Terminator Armour|1183|Terminator Squad
 4|Weirdboy|16|Boyz
-3872|Watch Captain Artemis|4175|Decimus Kill Team
-73|Captain|3698|Inner Circle Companions
+3872|Watch Captain Artemis|2783|Deathwatch Veterans
+73|Captain|4185|Victrix Honour Guard
 4167|Suboden Khan|2712|Outrider Squad
 2473|Tor Garadon|1177|Heavy Intercessor Squad
-406|Commander Farsight|3700|Crisis Fireknife Battlesuits
-140|Techmarine|1606|Assault Intercessor Squad
-875|Inquisitor Karamazov|4074|Sanctifiers
-2266|Librarian|2270|Desolation Squad
-2707|Judiciar|2255|Sternguard Veteran Squad
+406|Commander Farsight|3699|Crisis Sunforge Battlesuits
+140|Techmarine|2780|Fortis Kill Team
+936|Dark Apostle|1601|Negavolt Cultists
+2266|Librarian|1157|Intercessor Squad
+2707|Judiciar|1606|Assault Intercessor Squad
 2478|Skitarii Marshal|1526|Secutarii Peltasts
 3845|Dark Commune|3850|Cultist Mob with Firearms
-936|Dark Apostle|4191|Red Corsairs Raiders
+936|Dark Apostle|952|Chosen
 2792|Chaplain Grimaldus|1157|Intercessor Squad
-2707|Judiciar|2783|Deathwatch Veterans
-1346|Lieutenant|4175|Decimus Kill Team
-2100|Adrax Agatone|126|Infernus Squad
-3831|Blood Angels Captain|2772|Company Heroes
+2707|Judiciar|3698|Inner Circle Companions
+1346|Lieutenant|1154|Vanguard Veteran Squad
+2100|Adrax Agatone|2255|Sternguard Veteran Squad
+3831|Blood Angels Captain|1606|Assault Intercessor Squad
 2478|Skitarii Marshal|4211|Hastarii Exterminators
 4068|Sorcerer|4044|Chosen
-2726|Vulkan He’stan|1154|Vanguard Veteran Squad
+2726|Vulkan He’stan|2772|Company Heroes
 4246|Marneus Calgar|2255|Sternguard Veteran Squad
 4045|Cultist Firebrand|4050|Cultist Mob
-4188|Wardens of Ultramar|1154|Vanguard Veteran Squad
+4188|Wardens of Ultramar|2255|Sternguard Veteran Squad
 140|Techmarine|2799|Crusader Squad
-874|Inquisitor Greyfax|2683|Vigilant Squad
-2794|High Marshal Helbrecht|2772|Company Heroes
-2063|Triumph Of Saint Katherine|4075|Sanctifiers
-158|Sanguinary Priest|1606|Assault Intercessor Squad
-2482|Dogmata|4075|Sanctifiers
-2773|Apothecary|126|Infernus Squad
-2775|Ancient|126|Infernus Squad
-2266|Librarian|2255|Sternguard Veteran Squad
+219|Belial|230|Deathwing Terminator Squad
+874|Inquisitor Greyfax|3816|Deathwatch Kill Team
+2794|High Marshal Helbrecht|1606|Assault Intercessor Squad
+900|Imagifier|894|Crusaders
+158|Sanguinary Priest|1157|Intercessor Squad
+2482|Dogmata|2481|Celestian Sacresants
+2773|Apothecary|3698|Inner Circle Companions
+2775|Ancient|2270|Desolation Squad
+2266|Librarian|3698|Inner Circle Companions
 140|Techmarine|2798|Sword Brethren Squad
-1579|Inquisitor Eisenhorn|2683|Vigilant Squad
+876|Inquisitor Coteaz|3822|Deathwatch Terminator Squad
 4244|Ciaphas Cain|2613|Death Korps Of Krieg
-1174|Chaplain|2783|Deathwatch Veterans
-3848|Rogue Psyker|3856|Negavolt Cultists
+1174|Chaplain|1997|Death Company Marines
+3848|Rogue Psyker|3851|Accursed Cultists
 2701|Captain In Phobos Armour|1160|Scout Squad
-3707|Big Mek|45|Flash Gitz
-157|Astorath|2737|Death Company Marines With Jump Packs
-2530|Lieutenant In Phobos Armour|4182|Wolf Scouts
-1466|Horticulous Slimux|1337|Pox Riders
-4184|Cato Sicarius|4185|Victrix Honour Guard
 3707|Big Mek|16|Boyz
-4173|Inquisitor Ostromandeus|2684|Subductor Squad
-4214|Inquisitor Kroyle|4074|Sanctifiers
-2707|Judiciar|2798|Sword Brethren Squad
-4246|Marneus Calgar|4249|Eradicator Squad with Melta Rifles
-4248|Kaius Konorius|71|Bladeguard Veteran Squad
-2726|Vulkan He’stan|4249|Eradicator Squad with Melta Rifles
-876|Inquisitor Coteaz|2683|Vigilant Squad
+157|Astorath|2737|Death Company Marines With Jump Packs
+2530|Lieutenant In Phobos Armour|2718|Reiver Squad
+1466|Horticulous Slimux|1336|Plague Toads
+4184|Cato Sicarius|4185|Victrix Honour Guard
+3707|Big Mek|38|Mek Gunz
+4173|Inquisitor Ostromandeus|2685|Exaction Squad
+2569|Dark Commune|946|Cultist Mob
+2707|Judiciar|71|Bladeguard Veteran Squad
+4246|Marneus Calgar|2099|Aggressor Squad
+4248|Kaius Konorius|2255|Sternguard Veteran Squad
+2726|Vulkan He’stan|126|Infernus Squad
+2760|Inquisitor In Terminator Armour|3824|Proteus Kill Team
 2605|Lord Solar Leontus|2374|Death Korps Grenadier Squad
-1536|Big Mek With Shokk Attack Gun|38|Mek Gunz
-3848|Rogue Psyker|3849|Cultist Mob
-2100|Adrax Agatone|2255|Sternguard Veteran Squad
-2530|Lieutenant In Phobos Armour|1668|Eliminator Squad
-2473|Tor Garadon|2099|Aggressor Squad
+1536|Big Mek With Shokk Attack Gun|16|Boyz
+3848|Rogue Psyker|3856|Negavolt Cultists
+2100|Adrax Agatone|126|Infernus Squad
+2530|Lieutenant In Phobos Armour|128|Infiltrator Squad
+2473|Tor Garadon|4249|Eradicator Squad with Melta Rifles
 2775|Ancient|2098|Hellblaster Squad
-4246|Marneus Calgar|1183|Terminator Squad
-60|Apothecary Biologis|2781|Indomitor Kill Team
+4246|Marneus Calgar|1154|Vanguard Veteran Squad
+60|Apothecary Biologis|2099|Aggressor Squad
+2793|Castellan|1606|Assault Intercessor Squad
+73|Captain|2255|Sternguard Veteran Squad
+3831|Blood Angels Captain|126|Infernus Squad
+2677|Ancient In Terminator Armour|318|Wolf Guard Terminators
 2793|Castellan|2799|Crusader Squad
-73|Captain|4185|Victrix Honour Guard
-3831|Blood Angels Captain|2255|Sternguard Veteran Squad
-2677|Ancient In Terminator Armour|230|Deathwing Terminator Squad
-2793|Castellan|2772|Company Heroes
-73|Captain|1157|Intercessor Squad
+73|Captain|2783|Deathwatch Veterans
 2478|Skitarii Marshal|4212|Hastarii Fusiliers
 1|Warboss|3861|Breaka Boyz
-73|Captain|2772|Company Heroes
-218|Azrael|1606|Assault Intercessor Squad
-1579|Inquisitor Eisenhorn|3824|Proteus Kill Team
-899|Canoness|4075|Sanctifiers
-2775|Ancient|2255|Sternguard Veteran Squad
+73|Captain|2798|Sword Brethren Squad
+218|Azrael|3698|Inner Circle Companions
+901|Hospitaller|2507|Sisters Novitiate Squad
+2775|Ancient|1154|Vanguard Veteran Squad
 587|Warlock Skyrunners|591|Windriders
-79|Librarian In Terminator Armour|318|Wolf Guard Terminators
-934|Chaos Lord On Palanquin Of Nurgle|4191|Red Corsairs Raiders
-839|Tech-priest Dominus|4211|Hastarii Exterminators
+79|Librarian In Terminator Armour|118|Terminator Assault Squad
+936|Dark Apostle|3876|Nemesis Claw
+1580|Tech-priest Manipulus|4211|Hastarii Exterminators
 900|Imagifier|4189|Celestian Insidiants
 317|Arjac Rockfist|318|Wolf Guard Terminators
-115|Chaplain In Terminator Armour|1183|Terminator Squad
+115|Chaplain In Terminator Armour|230|Deathwing Terminator Squad
 3947|Hell’s Last|3948|Cadian Shock Troops
 374|Grand Master Voldus|382|Brotherhood Terminator Squad
 375|Grand Master|384|Paladin Squad
 376|Brother-captain|382|Brotherhood Terminator Squad
-2760|Inquisitor In Terminator Armour|3822|Deathwatch Terminator Squad
 379|Brotherhood Champion|381|Strike Squad
 379|Brotherhood Champion|388|Purgation Squad
 380|Castellan Crowe|383|Purifier Squad
+399|Brotherhood Techmarine|381|Strike Squad
 399|Brotherhood Techmarine|383|Purifier Squad
-399|Brotherhood Techmarine|388|Purgation Squad
 2291|Sammael|241|Ravenwing Black Knights
-2296|Lazarus|2255|Sternguard Veteran Squad
-2266|Librarian|2098|Hellblaster Squad
+2296|Lazarus|1606|Assault Intercessor Squad
+2266|Librarian|1154|Vanguard Veteran Squad
 3943|Primaris Psyker|3948|Cadian Shock Troops
 4062|Dark Apostle|4051|Cultist Mob with Firearms
-1447|Shield-captain|1563|Sagittarum Custodians
-1172|Captain In Gravis Armour|4231|Eradicator Squad with Heavy Bolters
-2519|Valerian|1450|Custodian Wardens
-4062|Dark Apostle|4052|Accursed Cultists
-2520|Knight-centura|2523|Witchseekers
-2520|Knight-centura|2522|Vigilators
-2520|Knight-centura|2521|Prosecutors
+1447|Shield-Captain|4255|Sentinel Guard Sodality
+1172|Captain In Gravis Armour|2781|Indomitor Kill Team
+2090|Inquisitor Draxus|3825|Fortis Kill Team
+4062|Dark Apostle|4044|Chosen
+1446|Trajann Valoris|4250|Custodian Guard Sodality with Adrasite Spears
+1446|Trajann Valoris|4259|Aquilon Terminators with Solarite Power Talons
+2520|Knight-Centura|4258|Vigilator Squad
 317|Arjac Rockfist|1183|Terminator Squad
 4069|Sorcerer On Disc Of Tzeentch|4064|Legionaries
-1174|Chaplain|2780|Fortis Kill Team
-2775|Ancient|1154|Vanguard Veteran Squad
-12|Mek|38|Mek Gunz
+1174|Chaplain|2098|Hellblaster Squad
+2775|Ancient|2783|Deathwatch Veterans
+12|Mek|45|Flash Gitz
 3848|Rogue Psyker|3850|Cultist Mob with Firearms
-840|Tech-priest Enginseer|4119|Servitor Battleclade
+2478|Skitarii Marshal|1525|Secutarii Hoplites
 135|Captain In Terminator Armour|231|Deathwing Knights
-840|Tech-priest Enginseer|844|Corpuscarii Electro-priests
-4187|Captain Titus|126|Infernus Squad
-3871|Watch Master|4175|Decimus Kill Team
-1579|Inquisitor Eisenhorn|3826|Indomitor Kill Team
-1466|Horticulous Slimux|1336|Plague Toads
+840|Tech-priest Enginseer|4119|Servitor Battleclade
+4187|Captain Titus|71|Bladeguard Veteran Squad
+3871|Watch Master|2780|Fortis Kill Team
+3815|Watch Master|3816|Deathwatch Kill Team
+1579|Inquisitor Eisenhorn|2683|Vigilant Squad
 4197|Kharseth|4168|Corsair Voidreavers
 2759|Autarch Wayleaper|600|Swooping Hawks
 2759|Autarch Wayleaper|601|Warp Spiders
-2597|Brôkhyr Iron-master|2603|Brôkhyr Thunderkyn
-1448|Shield-captain In Allarus Terminator Armour|1558|Aquilon Custodians
-877|Inquisitor|2683|Vigilant Squad
+2597|Brôkhyr Iron-master|2598|Hearthkyn Warriors
+1448|Shield-Captain in Allarus Terminator Armour|4259|Aquilon Terminators with Solarite Power Talons
+877|Inquisitor|3813|Grey Knights Terminator Squad
 2775|Ancient|1606|Assault Intercessor Squad
-876|Inquisitor Coteaz|3826|Indomitor Kill Team
-83|Captain With Jump Pack|2776|Assault Intercessors With Jump Packs
-839|Tech-priest Dominus|4212|Hastarii Fusiliers
-1611|Chief Librarian Tigurius|1606|Assault Intercessor Squad
+2760|Inquisitor In Terminator Armour|3822|Deathwatch Terminator Squad
+83|Captain With Jump Pack|3874|Talonstrike Kill Team
+1580|Tech-priest Manipulus|4212|Hastarii Fusiliers
+1611|Chief Librarian Tigurius|1157|Intercessor Squad
 12|Mek|20|Tankbustas
-4193|Prince Yriel|632|Corsair Reaver Band
-1581|Master Of Possession|952|Chosen
-15|Mad Dok Grotsnik|21|Nobz
+2542|Yvraine|632|Corsair Reaver Band
+934|Chaos Lord On Palanquin Of Nurgle|4191|Red Corsairs Raiders
+15|Mad Dok Grotsnik|16|Boyz
 140|Techmarine|4175|Decimus Kill Team
-1579|Inquisitor Eisenhorn|4074|Sanctifiers
-874|Inquisitor Greyfax|3824|Proteus Kill Team
+2090|Inquisitor Draxus|2685|Exaction Squad
+874|Inquisitor Greyfax|4174|Aquila Kill Team
 297|Ulrik The Slayer|303|Blood Claws
-2760|Inquisitor In Terminator Armour|2684|Subductor Squad
-1580|Tech-priest Manipulus|1526|Secutarii Peltasts
+2090|Inquisitor Draxus|3824|Proteus Kill Team
+2477|Technoarcheologist|4211|Hastarii Exterminators
 4197|Kharseth|4169|Corsair Voidscarred
 1362|Brotherhood Chaplain|384|Paladin Squad
 2762|Rogue Trader Entourage|2509|Voidsmen-at-arms
@@ -349,19 +344,19 @@
 2764|Neyam Shai Murad|2587|Imperial Navy Breachers
 2765|Navigator|2509|Voidsmen-at-arms
 2765|Navigator|2587|Imperial Navy Breachers
-285|Ragnar Blackmane|4131|Wolf Guard Headtakers
+285|Ragnar Blackmane|303|Blood Claws
 292|Njal Stormcaller|4131|Wolf Guard Headtakers
 3839|Tech-priest Dominus|3842|Skitarii Rangers
-839|Tech-priest Dominus|848|Skitarii Rangers
-297|Ulrik The Slayer|1606|Assault Intercessor Squad
+839|Tech-priest Dominus|849|Skitarii Vanguard
+297|Ulrik The Slayer|4131|Wolf Guard Headtakers
 1016|Sorcerer|1020|Rubric Marines
 1017|Sorcerer In Terminator Armour|1035|Scarab Occult Terminators
+1032|Ahriman|1474|Tzaangor Enlightened
 1032|Ahriman|1020|Rubric Marines
 1032|Ahriman|4122|Tzaangor Enlightened with Fatecaster Greatbows
-1032|Ahriman|1474|Tzaangor Enlightened
 1033|Exalted Sorcerer|1020|Rubric Marines
-1053|Typhus|1371|Deathshroud Terminators
 1053|Typhus|1056|Poxwalkers
+1053|Typhus|1371|Deathshroud Terminators
 1053|Typhus|1372|Blightlord Terminators
 1054|Lord of Contagion|1371|Deathshroud Terminators
 1054|Lord of Contagion|1372|Blightlord Terminators
@@ -378,75 +373,72 @@
 2460|Lord of Virulence|1372|Blightlord Terminators
 9|Kaptin Badrukk|45|Flash Gitz
 2296|Lazarus|126|Infernus Squad
-226|Ezekiel|1606|Assault Intercessor Squad
-13|Painboy|3861|Breaka Boyz
+226|Ezekiel|71|Bladeguard Veteran Squad
+13|Painboy|16|Boyz
 13|Painboy|21|Nobz
+4228|Bigboss|3861|Breaka Boyz
+2105|Darnath Lysander|118|Terminator Assault Squad
+2760|Inquisitor In Terminator Armour|3827|Spectrus Kill Team
 4228|Bigboss|21|Nobz
-2105|Darnath Lysander|1183|Terminator Squad
-1579|Inquisitor Eisenhorn|3825|Fortis Kill Team
-4228|Bigboss|16|Boyz
-15|Mad Dok Grotsnik|16|Boyz
+15|Mad Dok Grotsnik|44|Lootas
 112|Chaplain With Jump Pack|2737|Death Company Marines With Jump Packs
 3841|Skitarii Marshal|3843|Skitarii Vanguard
-4192|Red Corsairs Reave-Captain|4191|Red Corsairs Raiders
-1346|Lieutenant|2270|Desolation Squad
+941|Sorcerer On Disc Of Tzeentch|3876|Nemesis Claw
+1346|Lieutenant|2783|Deathwatch Veterans
+2773|Apothecary|2772|Company Heroes
+94|Chaplain On Bike|241|Ravenwing Black Knights
+119|Librarian In Phobos Armour|4182|Wolf Scouts
+218|Azrael|1157|Intercessor Squad
+2472|Palatine|908|Retributor Squad
+1579|Inquisitor Eisenhorn|3826|Indomitor Kill Team
+3848|Rogue Psyker|3849|Cultist Mob
+3814|Watch Captain Artemis|3816|Deathwatch Kill Team
+1174|Chaplain|3698|Inner Circle Companions
 2773|Apothecary|2270|Desolation Squad
-94|Chaplain On Bike|2712|Outrider Squad
-119|Librarian In Phobos Armour|2779|Spectrus Kill Team
-218|Azrael|2255|Sternguard Veteran Squad
-1466|Horticulous Slimux|1134|Beasts Of Nurgle
-2480|Aestred Thurga And Agathae Dolan|908|Retributor Squad
-1579|Inquisitor Eisenhorn|3827|Spectrus Kill Team
-3848|Rogue Psyker|3851|Accursed Cultists
-877|Inquisitor|3822|Deathwatch Terminator Squad
-1174|Chaplain|2799|Crusader Squad
-2063|Triumph Of Saint Katherine|894|Crusaders
-2773|Apothecary|2780|Fortis Kill Team
-4246|Marneus Calgar|2099|Aggressor Squad
-158|Sanguinary Priest|1157|Intercessor Squad
+4246|Marneus Calgar|2772|Company Heroes
+158|Sanguinary Priest|126|Infernus Squad
 1104|Karanak|1112|Flesh Hounds
 1106|Skulltaker|1114|Bloodletters
 1165|Bladeguard Ancient|71|Bladeguard Veteran Squad
 2775|Ancient|3698|Inner Circle Companions
 3833|Death Company Captain with Jump Pack|2737|Death Company Marines With Jump Packs
-876|Inquisitor Coteaz|2685|Exaction Squad
-874|Inquisitor Greyfax|2767|Inquisitorial Agents
-218|Azrael|1157|Intercessor Squad
+876|Inquisitor Coteaz|2767|Inquisitorial Agents
+3815|Watch Master|4174|Aquila Kill Team
+218|Azrael|1606|Assault Intercessor Squad
 4070|Sorcerer On Palanquin Of Nurgle|4064|Legionaries
 1|Warboss|16|Boyz
-877|Inquisitor|2684|Subductor Squad
-2709|Kor’sarro Khan|1154|Vanguard Veteran Squad
-2795|Emperor’s Champion|1606|Assault Intercessor Squad
-1346|Lieutenant|126|Infernus Squad
-877|Inquisitor|3825|Fortis Kill Team
+877|Inquisitor|2587|Imperial Navy Breachers
+2709|Kor’sarro Khan|71|Bladeguard Veteran Squad
+2795|Emperor’s Champion|2255|Sternguard Veteran Squad
+1346|Lieutenant|4175|Decimus Kill Team
 115|Chaplain In Terminator Armour|3873|Deathwatch Terminator Squad
-2472|Palatine|894|Crusaders
+901|Hospitaller|894|Crusaders
 2500|Infernal Master|1020|Rubric Marines
 127|Iron Father Feirros|2099|Aggressor Squad
 4193|Prince Yriel|2531|Corsair Voidreavers
-3707|Big Mek|21|Nobz
-2794|High Marshal Helbrecht|1157|Intercessor Squad
-73|Captain|1154|Vanguard Veteran Squad
-225|Asmodai|3698|Inner Circle Companions
-226|Ezekiel|3698|Inner Circle Companions
-2105|Darnath Lysander|118|Terminator Assault Squad
+3707|Big Mek|20|Tankbustas
+2794|High Marshal Helbrecht|2772|Company Heroes
+73|Captain|2772|Company Heroes
+225|Asmodai|2098|Hellblaster Squad
+226|Ezekiel|2098|Hellblaster Squad
+2105|Darnath Lysander|1183|Terminator Squad
 2108|Plasmancer|534|Necron Warriors
 2108|Plasmancer|535|Immortals
 2109|Skorpekh Lord|2110|Skorpekh Destroyers
-2090|Inquisitor Draxus|2685|Exaction Squad
-2760|Inquisitor In Terminator Armour|3818|Sisters of Battle Squad
+2760|Inquisitor In Terminator Armour|4174|Aquila Kill Team
+2760|Inquisitor In Terminator Armour|2683|Vigilant Squad
 2491|Painboss|2496|Squighog Boyz
 929|Chaos Lord|3876|Nemesis Claw
 3831|Blood Angels Captain|1157|Intercessor Squad
-1172|Captain In Gravis Armour|2781|Indomitor Kill Team
-1174|Chaplain|3698|Inner Circle Companions
-1579|Inquisitor Eisenhorn|3822|Deathwatch Terminator Squad
-1446|Trajann Valoris|1450|Custodian Wardens
-4246|Marneus Calgar|1157|Intercessor Squad
-2760|Inquisitor In Terminator Armour|3825|Fortis Kill Team
+1172|Captain In Gravis Armour|4231|Eradicator Squad with Heavy Bolters
+1174|Chaplain|71|Bladeguard Veteran Squad
+876|Inquisitor Coteaz|3813|Grey Knights Terminator Squad
+1446|Trajann Valoris|4255|Sentinel Guard Sodality
+4246|Marneus Calgar|118|Terminator Assault Squad
+2090|Inquisitor Draxus|4174|Aquila Kill Team
 225|Asmodai|2255|Sternguard Veteran Squad
-936|Dark Apostle|1601|Negavolt Cultists
-900|Imagifier|903|Battle Sisters Squad
+4216|Commissar Yarrick|2374|Death Korps Grenadier Squad
+900|Imagifier|909|Dominion Squad
 2589|Traitor Enforcer|2590|Traitor Guardsmen Squad
 634|Archon|4156|Hand of the Archon
 4155|Lady Malys|4156|Hand of the Archon
@@ -459,116 +451,116 @@
 2688|Neurotyrant|471|Tyrant Guard
 2688|Neurotyrant|475|Zoanthropes
 2688|Neurotyrant|2687|Neurogaunts
-2477|Technoarcheologist|849|Skitarii Vanguard
-4202|Tyranid Prime with Lash Whip|2691|Tyranid Warriors With Melee Bio-weapons
-2795|Emperor’s Champion|2799|Crusader Squad
-1174|Chaplain|2098|Hellblaster Squad
-4246|Marneus Calgar|4185|Victrix Honour Guard
-4244|Ciaphas Cain|2612|Cadian Shock Troops
+839|Tech-priest Dominus|844|Corpuscarii Electro-priests
+4202|Tyranid Prime with Lash Whip|2692|Tyranid Warriors With Ranged Bio-weapons
+2795|Emperor’s Champion|2798|Sword Brethren Squad
+1174|Chaplain|126|Infernus Squad
+4246|Marneus Calgar|126|Infernus Squad
+4244|Ciaphas Cain|2746|Tempestus Scions
 2488|Zodgrod Wortsnagga|17|Gretchin
-2701|Captain In Phobos Armour|1159|Incursor Squad
+2701|Captain In Phobos Armour|1668|Eliminator Squad
 3943|Primaris Psyker|3976|Kasrkin
-2296|Lazarus|2772|Company Heroes
-2605|Lord Solar Leontus|2614|Catachan Jungle Fighters
-2793|Castellan|2798|Sword Brethren Squad
+2296|Lazarus|1157|Intercessor Squad
+2605|Lord Solar Leontus|2612|Cadian Shock Troops
+2793|Castellan|2772|Company Heroes
 127|Iron Father Feirros|4231|Eradicator Squad with Heavy Bolters
 2605|Lord Solar Leontus|2616|Attilan Rough Riders
-716|Commissar|2615|Kasrkin
-877|Inquisitor|3813|Grey Knights Terminator Squad
-889|Primaris Psyker|2613|Death Korps Of Krieg
+716|Commissar|3893|Krieg Combat Engineers
+877|Inquisitor|3822|Deathwatch Terminator Squad
+889|Primaris Psyker|2612|Cadian Shock Troops
 2622|Khârn The Betrayer|2627|Khorne Berzerkers
 2623|Lord Invocatus|2627|Khorne Berzerkers
 2623|Lord Invocatus|2630|Eightbound
 2623|Lord Invocatus|2631|Exalted Eightbound
 2625|Lord on Juggernaut|2627|Khorne Berzerkers
-2625|Lord on Juggernaut|2630|Eightbound
 2625|Lord on Juggernaut|2631|Exalted Eightbound
+2625|Lord on Juggernaut|2630|Eightbound
 2626|Master of Executions|2627|Khorne Berzerkers
-402|Commander In Coldstar Battlesuit|3699|Crisis Sunforge Battlesuits
-2090|Inquisitor Draxus|2684|Subductor Squad
-899|Canoness|909|Dominion Squad
-1346|Lieutenant|2098|Hellblaster Squad
-226|Ezekiel|126|Infernus Squad
-2100|Adrax Agatone|1157|Intercessor Squad
-135|Captain In Terminator Armour|3873|Deathwatch Terminator Squad
-60|Apothecary Biologis|1177|Heavy Intercessor Squad
+402|Commander In Coldstar Battlesuit|3700|Crisis Fireknife Battlesuits
+2760|Inquisitor In Terminator Armour|2684|Subductor Squad
+899|Canoness|903|Battle Sisters Squad
+1346|Lieutenant|2799|Crusader Squad
+226|Ezekiel|2255|Sternguard Veteran Squad
+2100|Adrax Agatone|71|Bladeguard Veteran Squad
+135|Captain In Terminator Armour|118|Terminator Assault Squad
+60|Apothecary Biologis|4249|Eradicator Squad with Melta Rifles
 2708|Kayvaan Shrike|2776|Assault Intercessors With Jump Packs
 2708|Kayvaan Shrike|147|Vanguard Veteran Squad With Jump Packs
-2478|Skitarii Marshal|1525|Secutarii Hoplites
-2090|Inquisitor Draxus|2587|Imperial Navy Breachers
-73|Captain|71|Bladeguard Veteran Squad
-4246|Marneus Calgar|2772|Company Heroes
-226|Ezekiel|2255|Sternguard Veteran Squad
-2792|Chaplain Grimaldus|2799|Crusader Squad
-874|Inquisitor Greyfax|3816|Deathwatch Kill Team
-3812|Ministorum Priest|2587|Imperial Navy Breachers
+2477|Technoarcheologist|1525|Secutarii Hoplites
+876|Inquisitor Coteaz|3826|Indomitor Kill Team
+73|Captain|1606|Assault Intercessor Squad
+4246|Marneus Calgar|4231|Eradicator Squad with Heavy Bolters
+226|Ezekiel|126|Infernus Squad
+2792|Chaplain Grimaldus|2798|Sword Brethren Squad
+1579|Inquisitor Eisenhorn|3816|Deathwatch Kill Team
+3812|Ministorum Priest|2683|Vigilant Squad
 2477|Technoarcheologist|4212|Hastarii Fusiliers
-2100|Adrax Agatone|71|Bladeguard Veteran Squad
-944|Warpsmith|2570|Legionaries
-2090|Inquisitor Draxus|2683|Vigilant Squad
-297|Ulrik The Slayer|4131|Wolf Guard Headtakers
+2100|Adrax Agatone|2772|Company Heroes
+1584|Master Of Executions|4191|Red Corsairs Raiders
+876|Inquisitor Coteaz|3824|Proteus Kill Team
+297|Ulrik The Slayer|1606|Assault Intercessor Squad
 2731|Renegade Enforcer|2590|Traitor Guardsmen Squad
 2731|Renegade Enforcer|2732|Renegade Heavy Weapons Squad
-1355|Exalted Champion|3876|Nemesis Claw
 2775|Ancient|1157|Intercessor Squad
 2750|Icon Bearer|1044|Plague Marines
+2755|Exalted Sorcerer on Disc of Tzeentch|4122|Tzaangor Enlightened with Fatecaster Greatbows
 2755|Exalted Sorcerer on Disc of Tzeentch|1474|Tzaangor Enlightened
 2755|Exalted Sorcerer on Disc of Tzeentch|1020|Rubric Marines
-2755|Exalted Sorcerer on Disc of Tzeentch|4122|Tzaangor Enlightened with Fatecaster Greatbows
-874|Inquisitor Greyfax|4074|Sanctifiers
-3815|Watch Master|4174|Aquila Kill Team
-218|Azrael|126|Infernus Squad
-2796|Marshal|2798|Sword Brethren Squad
+4192|Red Corsairs Reave-Captain|3876|Nemesis Claw
+2520|Knight-Centura|4252|Prosecutor Squad
+2518|Blade Champion|1450|Custodian Wardens
+218|Azrael|71|Bladeguard Veteran Squad
+2796|Marshal|1606|Assault Intercessor Squad
 899|Canoness|908|Retributor Squad
-4187|Captain Titus|71|Bladeguard Veteran Squad
+4187|Captain Titus|2255|Sternguard Veteran Squad
 4198|Prince Yriel|4168|Corsair Voidreavers
-2482|Dogmata|2481|Celestian Sacresants
-73|Captain|2798|Sword Brethren Squad
-4187|Captain Titus|1606|Assault Intercessor Squad
+73|Captain|71|Bladeguard Veteran Squad
+4187|Captain Titus|126|Infernus Squad
 225|Asmodai|126|Infernus Squad
-79|Librarian In Terminator Armour|230|Deathwing Terminator Squad
-2472|Palatine|2507|Sisters Novitiate Squad
-936|Dark Apostle|3713|Cultist Mob with Firearms
-2775|Ancient|2270|Desolation Squad
+79|Librarian In Terminator Armour|231|Deathwing Knights
+2472|Palatine|2481|Celestian Sacresants
+942|Sorcerer On Palanquin Of Nurgle|2570|Legionaries
+2775|Ancient|2255|Sternguard Veteran Squad
 1464|Fluxmaster|2584|Pink Horrors
-1536|Big Mek With Shokk Attack Gun|20|Tankbustas
-2090|Inquisitor Draxus|3827|Spectrus Kill Team
-1581|Master Of Possession|3876|Nemesis Claw
+1536|Big Mek With Shokk Attack Gun|21|Nobz
+877|Inquisitor|3824|Proteus Kill Team
+933|Chaos Lord On Disc Of Tzeentch|4191|Red Corsairs Raiders
 2291|Sammael|2712|Outrider Squad
-899|Canoness|2481|Celestian Sacresants
-899|Canoness|4189|Celestian Insidiants
-901|Hospitaller|2507|Sisters Novitiate Squad
+876|Inquisitor Coteaz|2587|Imperial Navy Breachers
+899|Canoness|2507|Sisters Novitiate Squad
+902|Dialogus|2481|Celestian Sacresants
 297|Ulrik The Slayer|71|Bladeguard Veteran Squad
 3839|Tech-priest Dominus|3843|Skitarii Vanguard
-839|Tech-priest Dominus|4119|Servitor Battleclade
-839|Tech-priest Dominus|849|Skitarii Vanguard
+839|Tech-priest Dominus|841|Kataphron Breachers
+1580|Tech-priest Manipulus|842|Kataphron Destroyers
 4036|Chaos Lord|4044|Chosen
-4246|Marneus Calgar|126|Infernus Squad
+4246|Marneus Calgar|1157|Intercessor Squad
 3846|Traitor Enforcer|3853|Traitor Guardsmen Squad
 3847|Renegade Enforcer|3857|Renegade Heavy Weapons Squad
 3847|Renegade Enforcer|3853|Traitor Guardsmen Squad
-2796|Marshal|1157|Intercessor Squad
+2796|Marshal|2799|Crusader Squad
 2694|Winged Tyranid Prime|484|Gargoyles
-219|Belial|1183|Terminator Squad
+219|Belial|118|Terminator Assault Squad
 3941|Krieg Command Squad|3950|Death Korps Of Krieg
 3890|Lord Marshal Dreir|3898|Death Riders
 3909|Lhykhis|601|Warp Spiders
 3914|Ynnari Archon|3916|Ynnari Kabalite Warriors
 3914|Ynnari Archon|3918|Ynnari Incubi
 3915|Ynnari Succubus|3917|Ynnari Wyches
-2773|Apothecary|71|Bladeguard Veteran Squad
+2773|Apothecary|4175|Decimus Kill Team
 2534|Troupe Master|2536|Troupe
 4159|Shadowseer|4164|Troupe
 3937|Provisionally Prepared|724|Ratlings
-2707|Judiciar|126|Infernus Squad
+2707|Judiciar|1157|Intercessor Squad
 3938|Cadian Castellan|3948|Cadian Shock Troops
-877|Inquisitor|2587|Imperial Navy Breachers
-3946|Quartermaster Cadre Squad|3977|Krieg Combat Engineers
-716|Commissar|3893|Krieg Combat Engineers
-889|Primaris Psyker|2612|Cadian Shock Troops
-1396|Tech-Priest Enginseer|2615|Kasrkin
-2707|Judiciar|3698|Inner Circle Companions
-2375|Quartermaster Cadre Squad|2613|Death Korps Of Krieg
+2090|Inquisitor Draxus|3827|Spectrus Kill Team
+2519|Valerian|4251|Custodian Guard Sodality
+3946|Quartermaster Cadre Squad|4001|Death Korps Grenadier Squad
+716|Commissar|2746|Tempestus Scions
+889|Primaris Psyker|2614|Catachan Jungle Fighters
+1396|Tech-Priest Enginseer|2613|Death Korps Of Krieg
+2707|Judiciar|2783|Deathwatch Veterans
+4218|Commissar Graves on Foot|2374|Death Korps Grenadier Squad
 1396|Tech-Priest Enginseer|3893|Krieg Combat Engineers
 582|Farseer|589|Guardian Defenders
 4036|Chaos Lord|4064|Legionaries
@@ -583,25 +575,26 @@
 4047|Traitor Enforcer|4054|Traitor Guardsmen Squad
 4048|Renegade Enforcer|4058|Renegade Heavy Weapons Squad
 4048|Renegade Enforcer|4054|Traitor Guardsmen Squad
-1600|Rogue Psyker|3713|Cultist Mob with Firearms
+3712|Cultist Firebrand|946|Cultist Mob
 127|Iron Father Feirros|1177|Heavy Intercessor Squad
-4062|Dark Apostle|4044|Chosen
 4062|Dark Apostle|4064|Legionaries
-928|Fabius Bile|2570|Legionaries
-1600|Rogue Psyker|2571|Accursed Cultists
-933|Chaos Lord On Disc Of Tzeentch|4191|Red Corsairs Raiders
-1600|Rogue Psyker|1601|Negavolt Cultists
-119|Librarian In Phobos Armour|2718|Reiver Squad
-942|Sorcerer On Palanquin Of Nurgle|2570|Legionaries
-2793|Castellan|1606|Assault Intercessor Squad
+4062|Dark Apostle|4052|Accursed Cultists
+1355|Exalted Champion|2570|Legionaries
+1600|Rogue Psyker|3713|Cultist Mob with Firearms
+944|Warpsmith|2570|Legionaries
+928|Fabius Bile|1601|Negavolt Cultists
+119|Librarian In Phobos Armour|1668|Eliminator Squad
+938|Sorcerer|3876|Nemesis Claw
+2793|Castellan|2255|Sternguard Veteran Squad
 944|Warpsmith|952|Chosen
-2701|Captain In Phobos Armour|2718|Reiver Squad
+2701|Captain In Phobos Armour|1159|Incursor Squad
 942|Sorcerer On Palanquin Of Nurgle|952|Chosen
+3814|Watch Captain Artemis|3824|Proteus Kill Team
 4078|Lord Exultant|4079|Tormentors
 4078|Lord Exultant|4080|Infractors
 4083|Lucius the Eternal|4089|Flawless Blades
-4084|Lord Kakophonist|4081|Chaos Terminators
 4084|Lord Kakophonist|4088|Noise Marines
+4084|Lord Kakophonist|4081|Chaos Terminators
 4085|Sorcerer|4079|Tormentors
 4085|Sorcerer|4080|Infractors
 4085|Sorcerer|4088|Noise Marines
@@ -612,71 +605,73 @@
 4109|Lord of Poxes|1044|Plague Marines
 4117|Hyperadapted Raveners|482|Raveners
 4118|Hyperadapted Raveners|3886|Raveners
-4129|Wolf Priest|1606|Assault Intercessor Squad
+4129|Wolf Priest|4131|Wolf Guard Headtakers
 4130|Wolf Guard Battle Leader|71|Bladeguard Veteran Squad
-4130|Wolf Guard Battle Leader|1606|Assault Intercessor Squad
-4129|Wolf Priest|305|Grey Hunters
-2472|Palatine|4075|Sanctifiers
-2530|Lieutenant In Phobos Armour|2718|Reiver Squad
+4130|Wolf Guard Battle Leader|305|Grey Hunters
+4129|Wolf Priest|303|Blood Claws
+2472|Palatine|4189|Celestian Insidiants
+2530|Lieutenant In Phobos Armour|1159|Incursor Squad
 941|Sorcerer On Disc Of Tzeentch|952|Chosen
 1129|Epidemius|1132|Plaguebearers
 1138|Tranceweaver|1142|Daemonettes
 1139|Herald Of Slaanesh On Steed Of Slaanesh|1145|Seekers
-716|Commissar|2746|Tempestus Scions
-716|Commissar|2613|Death Korps Of Krieg
-4049|Rogue Psyker|4052|Accursed Cultists
+716|Commissar|2615|Kasrkin
+716|Commissar|2612|Cadian Shock Troops
+4049|Rogue Psyker|4050|Cultist Mob
 1394|Ministorum Priest|3893|Krieg Combat Engineers
 1394|Ministorum Priest|2615|Kasrkin
 1394|Ministorum Priest|2746|Tempestus Scions
+4218|Commissar Graves on Foot|2614|Catachan Jungle Fighters
+79|Librarian In Terminator Armour|318|Wolf Guard Terminators
 4218|Commissar Graves on Foot|2612|Cadian Shock Troops
-79|Librarian In Terminator Armour|3873|Deathwatch Terminator Squad
-4218|Commissar Graves on Foot|2613|Death Korps Of Krieg
-889|Primaris Psyker|3893|Krieg Combat Engineers
 889|Primaris Psyker|2746|Tempestus Scions
-1400|Bonesinger|597|Wraithguard
+889|Primaris Psyker|2615|Kasrkin
 1400|Bonesinger|598|Wraithblades
 1400|Bonesinger|613|Wraithlord
-4248|Kaius Konorius|2255|Sternguard Veteran Squad
+1400|Bonesinger|597|Wraithguard
+4248|Kaius Konorius|71|Bladeguard Veteran Squad
+877|Inquisitor|3826|Indomitor Kill Team
 225|Asmodai|1606|Assault Intercessor Squad
-73|Captain|2098|Hellblaster Squad
+73|Captain|1157|Intercessor Squad
 3832|Death Company Captain|1997|Death Company Marines
-2090|Inquisitor Draxus|3822|Deathwatch Terminator Squad
-1174|Chaplain|1606|Assault Intercessor Squad
-1174|Chaplain|71|Bladeguard Veteran Squad
+876|Inquisitor Coteaz|3825|Fortis Kill Team
+1174|Chaplain|2780|Fortis Kill Team
+1174|Chaplain|2799|Crusader Squad
 2709|Kor’sarro Khan|2255|Sternguard Veteran Squad
-4246|Marneus Calgar|4231|Eradicator Squad with Heavy Bolters
-2792|Chaplain Grimaldus|2798|Sword Brethren Squad
-1174|Chaplain|2255|Sternguard Veteran Squad
-1584|Master Of Executions|4191|Red Corsairs Raiders
+4246|Marneus Calgar|1606|Assault Intercessor Squad
+2792|Chaplain Grimaldus|126|Infernus Squad
+2088|Aleya|4258|Vigilator Squad
+1174|Chaplain|1154|Vanguard Veteran Squad
+944|Warpsmith|966|Havocs
 3704|Kroot Flesh Shaper|2588|Kroot Farstalkers
-79|Librarian In Terminator Armour|118|Terminator Assault Squad
+79|Librarian In Terminator Armour|1183|Terminator Squad
 4130|Wolf Guard Battle Leader|1157|Intercessor Squad
-2477|Technoarcheologist|4119|Servitor Battleclade
+2477|Technoarcheologist|842|Kataphron Destroyers
 3841|Skitarii Marshal|3842|Skitarii Rangers
 580|Autarch Skyrunner|629|Corsair Cloud Dancer Band
 317|Arjac Rockfist|118|Terminator Assault Squad
 60|Apothecary Biologis|4231|Eradicator Squad with Heavy Bolters
-83|Captain With Jump Pack|3874|Talonstrike Kill Team
 83|Captain With Jump Pack|165|Sanguinary Guard
-2472|Palatine|2481|Celestian Sacresants
+83|Captain With Jump Pack|147|Vanguard Veteran Squad With Jump Packs
+1466|Horticulous Slimux|1337|Pox Riders
 292|Njal Stormcaller|71|Bladeguard Veteran Squad
-60|Apothecary Biologis|4249|Eradicator Squad with Melta Rifles
-1174|Chaplain|4175|Decimus Kill Team
+60|Apothecary Biologis|1177|Heavy Intercessor Squad
+1174|Chaplain|2255|Sternguard Veteran Squad
 115|Chaplain In Terminator Armour|231|Deathwing Knights
-306|Iron Priest|1606|Assault Intercessor Squad
-2760|Inquisitor In Terminator Armour|4074|Sanctifiers
-941|Sorcerer On Disc Of Tzeentch|4191|Red Corsairs Raiders
-2773|Apothecary|3698|Inner Circle Companions
+306|Iron Priest|303|Blood Claws
+3712|Cultist Firebrand|1601|Negavolt Cultists
+933|Chaos Lord On Disc Of Tzeentch|2570|Legionaries
+2773|Apothecary|2798|Sword Brethren Squad
 135|Captain In Terminator Armour|230|Deathwing Terminator Squad
 3945|Death Rider Commissar|3969|Death Riders
-942|Sorcerer On Palanquin Of Nurgle|4191|Red Corsairs Raiders
-2773|Apothecary|2772|Company Heroes
+938|Sorcerer|4191|Red Corsairs Raiders
+2773|Apothecary|2799|Crusader Squad
 6|Big Mek In Mega Armour|38|Mek Gunz
-3814|Watch Captain Artemis|3822|Deathwatch Terminator Squad
-2266|Librarian|1157|Intercessor Squad
+3814|Watch Captain Artemis|4174|Aquila Kill Team
+2266|Librarian|2780|Fortis Kill Team
 2378|Death Rider Commissar|3898|Death Riders
-3815|Watch Master|3816|Deathwatch Kill Team
-3814|Watch Captain Artemis|3816|Deathwatch Kill Team
+874|Inquisitor Greyfax|4074|Sanctifiers
+874|Inquisitor Greyfax|2587|Imperial Navy Breachers
 4046|Dark Commune|4050|Cultist Mob
 2593|Ûthar the Destined|2598|Hearthkyn Warriors
 2593|Ûthar the Destined|2599|Einhyr Hearthguard
@@ -684,104 +679,107 @@
 2594|Kâhl|2599|Einhyr Hearthguard
 2595|Einhyr Champion|2599|Einhyr Hearthguard
 2596|Grimnyr|2598|Hearthkyn Warriors
-2266|Librarian|3698|Inner Circle Companions
-2597|Brôkhyr Iron-master|2598|Hearthkyn Warriors
-2530|Lieutenant In Phobos Armour|128|Infiltrator Squad
+2266|Librarian|2783|Deathwatch Veterans
+2597|Brôkhyr Iron-master|2603|Brôkhyr Thunderkyn
+2530|Lieutenant In Phobos Armour|2779|Spectrus Kill Team
 404|Ethereal|411|Strike Team
 404|Ethereal|412|Breacher Team
 405|Cadre Fireblade|411|Strike Team
 405|Cadre Fireblade|412|Breacher Team
-2677|Ancient In Terminator Armour|1183|Terminator Squad
-3707|Big Mek|38|Mek Gunz
+2677|Ancient In Terminator Armour|3873|Deathwatch Terminator Squad
+3707|Big Mek|45|Flash Gitz
 408|Aun’shi|411|Strike Team
 408|Aun’shi|413|Kroot Carnivores
 408|Aun’shi|412|Breacher Team
 410|Darkstrider|422|Pathfinder Team
 1|Warboss|21|Nobz
-1611|Chief Librarian Tigurius|1157|Intercessor Squad
-15|Mad Dok Grotsnik|44|Lootas
-876|Inquisitor Coteaz|3816|Deathwatch Kill Team
-94|Chaplain On Bike|241|Ravenwing Black Knights
-840|Tech-priest Enginseer|848|Skitarii Rangers
+1611|Chief Librarian Tigurius|2270|Desolation Squad
+15|Mad Dok Grotsnik|21|Nobz
+877|Inquisitor|3825|Fortis Kill Team
+94|Chaplain On Bike|2712|Outrider Squad
+840|Tech-priest Enginseer|844|Corpuscarii Electro-priests
+876|Inquisitor Coteaz|3827|Spectrus Kill Team
 1396|Tech-Priest Enginseer|2612|Cadian Shock Troops
 135|Captain In Terminator Armour|318|Wolf Guard Terminators
 164|Lemartes|2737|Death Company Marines With Jump Packs
 2748|Ravenwing Command Squad|241|Ravenwing Black Knights
-928|Fabius Bile|946|Cultist Mob
-1346|Lieutenant|2772|Company Heroes
-306|Iron Priest|305|Grey Hunters
-2266|Librarian|2780|Fortis Kill Team
-4130|Wolf Guard Battle Leader|4131|Wolf Guard Headtakers
+928|Fabius Bile|2571|Accursed Cultists
+1346|Lieutenant|2798|Sword Brethren Squad
+306|Iron Priest|1157|Intercessor Squad
+2266|Librarian|2098|Hellblaster Squad
+4130|Wolf Guard Battle Leader|1606|Assault Intercessor Squad
 1346|Lieutenant|3698|Inner Circle Companions
 1394|Ministorum Priest|2614|Catachan Jungle Fighters
-2296|Lazarus|71|Bladeguard Veteran Squad
-2773|Apothecary|2255|Sternguard Veteran Squad
-2760|Inquisitor In Terminator Armour|3824|Proteus Kill Team
+2296|Lazarus|3698|Inner Circle Companions
+2773|Apothecary|1157|Intercessor Squad
+874|Inquisitor Greyfax|2767|Inquisitorial Agents
 2|Warboss In Mega Armour|24|Meganobz
-2702|Captain on Bike|2712|Outrider Squad
-928|Fabius Bile|4191|Red Corsairs Raiders
-1611|Chief Librarian Tigurius|1154|Vanguard Veteran Squad
-2760|Inquisitor In Terminator Armour|2767|Inquisitorial Agents
-4188|Wardens of Ultramar|2255|Sternguard Veteran Squad
-12|Mek|16|Boyz
-4246|Marneus Calgar|1154|Vanguard Veteran Squad
-2707|Judiciar|4175|Decimus Kill Team
-4049|Rogue Psyker|4057|Negavolt Cultists
-2760|Inquisitor In Terminator Armour|3827|Spectrus Kill Team
-73|Captain|1606|Assault Intercessor Squad
-219|Belial|231|Deathwing Knights
-1174|Chaplain|1154|Vanguard Veteran Squad
-876|Inquisitor Coteaz|2684|Subductor Squad
-1580|Tech-priest Manipulus|1525|Secutarii Hoplites
-840|Tech-priest Enginseer|1526|Secutarii Peltasts
-1580|Tech-priest Manipulus|841|Kataphron Breachers
-73|Captain|2799|Crusader Squad
-3815|Watch Master|3827|Spectrus Kill Team
+2702|Captain on Bike|241|Ravenwing Black Knights
+928|Fabius Bile|952|Chosen
+1611|Chief Librarian Tigurius|1606|Assault Intercessor Squad
+1355|Exalted Champion|4191|Red Corsairs Raiders
+4188|Wardens of Ultramar|1154|Vanguard Veteran Squad
+2519|Valerian|4260|Sagittarum Custodians Sodality
+12|Mek|38|Mek Gunz
+4246|Marneus Calgar|71|Bladeguard Veteran Squad
+2707|Judiciar|2799|Crusader Squad
+4049|Rogue Psyker|4052|Accursed Cultists
+3814|Watch Captain Artemis|3822|Deathwatch Terminator Squad
+73|Captain|4175|Decimus Kill Team
+219|Belial|1183|Terminator Squad
+1174|Chaplain|1606|Assault Intercessor Squad
+876|Inquisitor Coteaz|2683|Vigilant Squad
+840|Tech-priest Enginseer|841|Kataphron Breachers
+2477|Technoarcheologist|1526|Secutarii Peltasts
+1580|Tech-priest Manipulus|843|Fulgurite Electro-priests
+73|Captain|1154|Vanguard Veteran Squad
+2760|Inquisitor In Terminator Armour|4074|Sanctifiers
 225|Asmodai|71|Bladeguard Veteran Squad
 4049|Rogue Psyker|4051|Cultist Mob with Firearms
-4188|Wardens of Ultramar|1157|Intercessor Squad
-119|Librarian In Phobos Armour|4182|Wolf Scouts
-119|Librarian In Phobos Armour|1159|Incursor Squad
-2519|Valerian|882|Custodian Guard
+4188|Wardens of Ultramar|71|Bladeguard Veteran Squad
+2518|Blade Champion|4255|Sentinel Guard Sodality
+119|Librarian In Phobos Armour|2779|Spectrus Kill Team
+119|Librarian In Phobos Armour|128|Infiltrator Squad
+2519|Valerian|4263|Custodian Guard Sodality with Pyrithite Spears
 1172|Captain In Gravis Armour|1177|Heavy Intercessor Squad
 4046|Dark Commune|4051|Cultist Mob with Firearms
 4244|Ciaphas Cain|2615|Kasrkin
-4218|Commissar Graves on Foot|2614|Catachan Jungle Fighters
-1396|Tech-Priest Enginseer|2613|Death Korps Of Krieg
-4216|Commissar Yarrick|2615|Kasrkin
+4218|Commissar Graves on Foot|2613|Death Korps Of Krieg
+1396|Tech-Priest Enginseer|2614|Catachan Jungle Fighters
+4216|Commissar Yarrick|2612|Cadian Shock Troops
 2607|Cadian Castellan|2612|Cadian Shock Troops
-889|Primaris Psyker|2614|Catachan Jungle Fighters
-4216|Commissar Yarrick|3893|Krieg Combat Engineers
+889|Primaris Psyker|2613|Death Korps Of Krieg
+4216|Commissar Yarrick|2614|Catachan Jungle Fighters
 898|Saint Celestine|2066|Zephyrim Squad
 898|Saint Celestine|904|Seraphim Squad
-2480|Aestred Thurga And Agathae Dolan|2481|Celestian Sacresants
-2472|Palatine|908|Retributor Squad
-2472|Palatine|903|Battle Sisters Squad
-2518|Blade Champion|1559|Custodian Guard With Adrasite And Pyrithite Spears
-899|Canoness|903|Battle Sisters Squad
-2090|Inquisitor Draxus|3825|Fortis Kill Team
+2090|Inquisitor Draxus|2767|Inquisitorial Agents
+901|Hospitaller|2481|Celestian Sacresants
+2472|Palatine|909|Dominion Squad
+1447|Shield-Captain|1450|Custodian Wardens
+899|Canoness|909|Dominion Squad
+928|Fabius Bile|946|Cultist Mob
 899|Canoness|894|Crusaders
-900|Imagifier|909|Dominion Squad
-900|Imagifier|4075|Sanctifiers
-2482|Dogmata|903|Battle Sisters Squad
-2518|Blade Champion|1563|Sagittarum Custodians
-2472|Palatine|4189|Celestian Insidiants
-3712|Cultist Firebrand|1601|Negavolt Cultists
-2480|Aestred Thurga And Agathae Dolan|909|Dominion Squad
-3814|Watch Captain Artemis|4174|Aquila Kill Team
-901|Hospitaller|909|Dominion Squad
-2482|Dogmata|908|Retributor Squad
-2480|Aestred Thurga And Agathae Dolan|2507|Sisters Novitiate Squad
-2064|Junith Eruita|909|Dominion Squad
+900|Imagifier|903|Battle Sisters Squad
+900|Imagifier|908|Retributor Squad
+2482|Dogmata|909|Dominion Squad
+1446|Trajann Valoris|1450|Custodian Wardens
+899|Canoness|4189|Celestian Insidiants
+1394|Ministorum Priest|2374|Death Korps Grenadier Squad
+2480|Aestred Thurga And Agathae Dolan|903|Battle Sisters Squad
+1447|Shield-Captain|4251|Custodian Guard Sodality
+901|Hospitaller|903|Battle Sisters Squad
 900|Imagifier|2481|Celestian Sacresants
-902|Dialogus|909|Dominion Squad
+877|Inquisitor|4074|Sanctifiers
+2064|Junith Eruita|903|Battle Sisters Squad
+1579|Inquisitor Eisenhorn|4174|Aquila Kill Team
+902|Dialogus|903|Battle Sisters Squad
 939|Sorcerer In Terminator Armour|947|Chaos Terminator Squad
 938|Sorcerer|952|Chosen
 930|Chaos Lord In Terminator Armour|947|Chaos Terminator Squad
-941|Sorcerer On Disc Of Tzeentch|3876|Nemesis Claw
-4190|Masters of the Maelstrom|2570|Legionaries
-928|Fabius Bile|3713|Cultist Mob with Firearms
-2090|Inquisitor Draxus|2767|Inquisitorial Agents
+4192|Red Corsairs Reave-Captain|2570|Legionaries
+942|Sorcerer On Palanquin Of Nurgle|3876|Nemesis Claw
+1600|Rogue Psyker|2571|Accursed Cultists
+1447|Shield-Captain|4250|Custodian Guard Sodality with Adrasite Spears
 4065|Master Of Possession|4066|Possessed
 4065|Master Of Possession|4044|Chosen
 934|Chaos Lord On Palanquin Of Nurgle|952|Chosen
@@ -791,98 +789,98 @@
 933|Chaos Lord On Disc Of Tzeentch|952|Chosen
 929|Chaos Lord|952|Chosen
 4062|Dark Apostle|4050|Cultist Mob
-4218|Commissar Graves on Foot|2374|Death Korps Grenadier Squad
+1553|Ministorum Priest|894|Crusaders
 583|Farseer Skyrunner|591|Windriders
 935|Chaos Lord On Steed Of Slaanesh|957|Chaos Bikers
 925|Huron Blackheart|952|Chosen
-877|Inquisitor|3818|Sisters of Battle Squad
-2569|Dark Commune|946|Cultist Mob
+2760|Inquisitor In Terminator Armour|3818|Sisters of Battle Squad
+2569|Dark Commune|3713|Cultist Mob with Firearms
 140|Techmarine|2270|Desolation Squad
 1172|Captain In Gravis Armour|4249|Eradicator Squad with Melta Rifles
 924|Abaddon The Despoiler|952|Chosen
 924|Abaddon The Despoiler|947|Chaos Terminator Squad
 932|Chaos Lord On Juggernaut|957|Chaos Bikers
 1462|Changecaster|2584|Pink Horrors
-1600|Rogue Psyker|946|Cultist Mob
-79|Librarian In Terminator Armour|231|Deathwing Knights
+1600|Rogue Psyker|1601|Negavolt Cultists
+79|Librarian In Terminator Armour|230|Deathwing Terminator Squad
 1355|Exalted Champion|952|Chosen
-941|Sorcerer On Disc Of Tzeentch|2570|Legionaries
+942|Sorcerer On Palanquin Of Nurgle|4191|Red Corsairs Raiders
 151|Commander Dante|2776|Assault Intercessors With Jump Packs
 4045|Cultist Firebrand|4051|Cultist Mob with Firearms
 4192|Red Corsairs Reave-Captain|952|Chosen
 931|Chaos Lord On Bike|957|Chaos Bikers
-2090|Inquisitor Draxus|4174|Aquila Kill Team
-944|Warpsmith|3876|Nemesis Claw
+877|Inquisitor|3827|Spectrus Kill Team
+933|Chaos Lord On Disc Of Tzeentch|3876|Nemesis Claw
 4190|Masters of the Maelstrom|952|Chosen
 1546|Abominant|514|Aberrants
 1361|Brotherhood Librarian|384|Paladin Squad
 1361|Brotherhood Librarian|382|Brotherhood Terminator Squad
 1362|Brotherhood Chaplain|382|Brotherhood Terminator Squad
 377|Brother-captain Stern|384|Paladin Squad
-2796|Marshal|1606|Assault Intercessor Squad
+2796|Marshal|126|Infernus Squad
 6|Big Mek In Mega Armour|24|Meganobz
-874|Inquisitor Greyfax|3818|Sisters of Battle Squad
+877|Inquisitor|3816|Deathwatch Kill Team
 282|Logan Grimnar|318|Wolf Guard Terminators
-2100|Adrax Agatone|2772|Company Heroes
-876|Inquisitor Coteaz|3827|Spectrus Kill Team
-218|Azrael|71|Bladeguard Veteran Squad
-4216|Commissar Yarrick|2746|Tempestus Scions
 2100|Adrax Agatone|1606|Assault Intercessor Squad
-4173|Inquisitor Ostromandeus|2685|Exaction Squad
+876|Inquisitor Coteaz|4174|Aquila Kill Team
+218|Azrael|126|Infernus Squad
+4216|Commissar Yarrick|2613|Death Korps Of Krieg
+2100|Adrax Agatone|1157|Intercessor Squad
+4173|Inquisitor Ostromandeus|2683|Vigilant Squad
 3814|Watch Captain Artemis|3826|Indomitor Kill Team
-928|Fabius Bile|1601|Negavolt Cultists
-1580|Tech-priest Manipulus|844|Corpuscarii Electro-priests
+1579|Inquisitor Eisenhorn|2684|Subductor Squad
+1580|Tech-priest Manipulus|849|Skitarii Vanguard
 2709|Kor’sarro Khan|2772|Company Heroes
-2796|Marshal|2255|Sternguard Veteran Squad
-2773|Apothecary|1606|Assault Intercessor Squad
+2796|Marshal|71|Bladeguard Veteran Squad
+2773|Apothecary|2255|Sternguard Veteran Squad
 3693|Overlord with translocation shroud|534|Necron Warriors
 3693|Overlord with translocation shroud|536|Lychguard
 3693|Overlord with translocation shroud|535|Immortals
 3702|Kroot Trail Shaper|413|Kroot Carnivores
-3831|Blood Angels Captain|126|Infernus Squad
+3831|Blood Angels Captain|2772|Company Heroes
 3703|Kroot War Shaper|413|Kroot Carnivores
-3812|Ministorum Priest|2685|Exaction Squad
+3812|Ministorum Priest|4074|Sanctifiers
 3704|Kroot Flesh Shaper|413|Kroot Carnivores
 11|Boss Snikrot|25|Kommandos
-1346|Lieutenant|1154|Vanguard Veteran Squad
+1346|Lieutenant|2098|Hellblaster Squad
 4|Weirdboy|2494|Beast Snagga Boyz
 3711|Chaos Lord with Jump Pack|958|Raptors
-938|Sorcerer|4191|Red Corsairs Raiders
+936|Dark Apostle|946|Cultist Mob
 3714|Canoness with Jump Pack|2066|Zephyrim Squad
 3714|Canoness with Jump Pack|904|Seraphim Squad
-1584|Master Of Executions|3876|Nemesis Claw
-2480|Aestred Thurga And Agathae Dolan|894|Crusaders
+936|Dark Apostle|3713|Cultist Mob with Firearms
+901|Hospitaller|908|Retributor Squad
 3812|Ministorum Priest|2684|Subductor Squad
-2795|Emperor’s Champion|2255|Sternguard Veteran Squad
-877|Inquisitor|3824|Proteus Kill Team
-4129|Wolf Priest|303|Blood Claws
-2701|Captain In Phobos Armour|4182|Wolf Scouts
-2792|Chaplain Grimaldus|126|Infernus Squad
-3814|Watch Captain Artemis|3825|Fortis Kill Team
-2760|Inquisitor In Terminator Armour|2587|Imperial Navy Breachers
+2795|Emperor’s Champion|1606|Assault Intercessor Squad
+3814|Watch Captain Artemis|3827|Spectrus Kill Team
+4129|Wolf Priest|305|Grey Hunters
+2701|Captain In Phobos Armour|2779|Spectrus Kill Team
+2792|Chaplain Grimaldus|2799|Crusader Squad
+877|Inquisitor|4174|Aquila Kill Team
+929|Chaos Lord|4191|Red Corsairs Raiders
 2775|Ancient|2780|Fortis Kill Team
-1579|Inquisitor Eisenhorn|4174|Aquila Kill Team
+3814|Watch Captain Artemis|3825|Fortis Kill Team
 3829|Jokaero Weaponsmith|2767|Inquisitorial Agents
-115|Chaplain In Terminator Armour|230|Deathwing Terminator Squad
-226|Ezekiel|71|Bladeguard Veteran Squad
-4194|Kharseth|632|Corsair Reaver Band
-1446|Trajann Valoris|1559|Custodian Guard With Adrasite And Pyrithite Spears
+115|Chaplain In Terminator Armour|1183|Terminator Squad
+226|Ezekiel|1606|Assault Intercessor Squad
+2543|The Visarch|632|Corsair Reaver Band
+1446|Trajann Valoris|4254|Aquilon Terminators with Solarite Power Gauntlets
 4188|Wardens of Ultramar|1606|Assault Intercessor Squad
 3703|Kroot War Shaper|2588|Kroot Farstalkers
 3844|Cultist Firebrand|3851|Accursed Cultists
-1174|Chaplain|126|Infernus Squad
-1446|Trajann Valoris|882|Custodian Guard
-1446|Trajann Valoris|1563|Sagittarum Custodians
-1447|Shield-captain|882|Custodian Guard
-2519|Valerian|1559|Custodian Guard With Adrasite And Pyrithite Spears
-1448|Shield-captain In Allarus Terminator Armour|1453|Allarus Custodians
-1449|Shield-captain On Dawneagle Jetbike|1454|Vertus Praetors
+1174|Chaplain|4175|Decimus Kill Team
+1446|Trajann Valoris|4263|Custodian Guard Sodality with Pyrithite Spears
+1446|Trajann Valoris|1453|Allarus Custodians
+1447|Shield-Captain|4260|Sagittarum Custodians Sodality
+1448|Shield-Captain in Allarus Terminator Armour|4254|Aquilon Terminators with Solarite Power Gauntlets
+1448|Shield-Captain in Allarus Terminator Armour|1453|Allarus Custodians
+1449|Shield-Captain on Dawneagle Jetbike|1454|Vertus Praetors
 1455|Bloodmaster|1114|Bloodletters
 1456|Skullmaster|1115|Bloodcrushers
-1579|Inquisitor Eisenhorn|2767|Inquisitorial Agents
+876|Inquisitor Coteaz|2684|Subductor Squad
 1462|Changecaster|2583|Blue Horrors
 1463|Fateskimmer|1127|Screamers
-900|Imagifier|894|Crusaders
+902|Dialogus|894|Crusaders
 1464|Fluxmaster|2583|Blue Horrors
 1467|Poxbringer|1132|Plaguebearers
 1468|Sloppity Bilepiper|1132|Plaguebearers
@@ -890,103 +888,102 @@
 1472|Tzaangor Shaman|4122|Tzaangor Enlightened with Fatecaster Greatbows
 1472|Tzaangor Shaman|1034|Tzaangors
 1472|Tzaangor Shaman|1474|Tzaangor Enlightened
-840|Tech-priest Enginseer|4212|Hastarii Fusiliers
+840|Tech-priest Enginseer|848|Skitarii Rangers
 2792|Chaplain Grimaldus|1606|Assault Intercessor Squad
 1477|Commander In Crisis Battlesuit|3700|Crisis Fireknife Battlesuits
-1477|Commander In Crisis Battlesuit|418|Crisis Battlesuits
-3814|Watch Captain Artemis|3827|Spectrus Kill Team
-2482|Dogmata|4189|Celestian Insidiants
+1477|Commander In Crisis Battlesuit|3701|Crisis Starscythe Battlesuits
+877|Inquisitor|2767|Inquisitorial Agents
+2472|Palatine|2507|Sisters Novitiate Squad
 3|Warboss on Warbike|33|Warbikers
-306|Iron Priest|4131|Wolf Guard Headtakers
-877|Inquisitor|3827|Spectrus Kill Team
-1346|Lieutenant|2780|Fortis Kill Team
+306|Iron Priest|305|Grey Hunters
+877|Inquisitor|2683|Vigilant Squad
+1346|Lieutenant|2270|Desolation Squad
 2489|Beastboss|2494|Beast Snagga Boyz
-2064|Junith Eruita|2507|Sisters Novitiate Squad
-901|Hospitaller|4075|Sanctifiers
-3815|Watch Master|3826|Indomitor Kill Team
+2064|Junith Eruita|2481|Celestian Sacresants
+901|Hospitaller|4189|Celestian Insidiants
+877|Inquisitor|3818|Sisters of Battle Squad
 2491|Painboss|2494|Beast Snagga Boyz
-902|Dialogus|4075|Sanctifiers
-219|Belial|230|Deathwing Terminator Squad
+902|Dialogus|4189|Celestian Insidiants
+219|Belial|231|Deathwing Knights
 499|Malanthrope|476|Venomthropes
-1579|Inquisitor Eisenhorn|3816|Deathwatch Kill Team
+3815|Watch Master|3822|Deathwatch Terminator Squad
 714|Sergeant Harker|2614|Catachan Jungle Fighters
 713|‘Iron Hand’ Straken|2614|Catachan Jungle Fighters
 3922|Hell’s Last|2612|Cadian Shock Troops
 3889|Krieg Command Squad|3893|Krieg Combat Engineers
-889|Primaris Psyker|2615|Kasrkin
+889|Primaris Psyker|3893|Krieg Combat Engineers
 1394|Ministorum Priest|2612|Cadian Shock Troops
+716|Commissar|2613|Death Korps Of Krieg
 716|Commissar|2614|Catachan Jungle Fighters
-716|Commissar|2612|Cadian Shock Troops
 719|Militarum Tempestus Command Squad|2746|Tempestus Scions
-2064|Junith Eruita|2481|Celestian Sacresants
-876|Inquisitor Coteaz|3822|Deathwatch Terminator Squad
+2569|Dark Commune|1601|Negavolt Cultists
+874|Inquisitor Greyfax|3818|Sisters of Battle Squad
 226|Ezekiel|1157|Intercessor Squad
-119|Librarian In Phobos Armour|1668|Eliminator Squad
-1611|Chief Librarian Tigurius|2270|Desolation Squad
-2518|Blade Champion|1450|Custodian Wardens
-1579|Inquisitor Eisenhorn|2685|Exaction Squad
+119|Librarian In Phobos Armour|2718|Reiver Squad
+1611|Chief Librarian Tigurius|71|Bladeguard Veteran Squad
+2518|Blade Champion|4250|Custodian Guard Sodality with Adrasite Spears
+1579|Inquisitor Eisenhorn|2767|Inquisitorial Agents
 2063|Triumph Of Saint Katherine|903|Battle Sisters Squad
 12|Mek|21|Nobz
-1449|Shield-captain On Dawneagle Jetbike|1560|Agamatus Custodians
-840|Tech-priest Enginseer|843|Fulgurite Electro-priests
+1449|Shield-Captain on Dawneagle Jetbike|4257|Gyrfalcon Jetbike Sodality
+840|Tech-priest Enginseer|842|Kataphron Destroyers
 127|Iron Father Feirros|4249|Eradicator Squad with Melta Rifles
-60|Apothecary Biologis|2099|Aggressor Squad
-1355|Exalted Champion|2570|Legionaries
-2793|Castellan|2255|Sternguard Veteran Squad
-399|Brotherhood Techmarine|381|Strike Squad
-406|Commander Farsight|3699|Crisis Sunforge Battlesuits
-1581|Master Of Possession|4191|Red Corsairs Raiders
-3815|Watch Master|3822|Deathwatch Terminator Squad
+60|Apothecary Biologis|2781|Indomitor Kill Team
+2793|Castellan|2798|Sword Brethren Squad
+399|Brotherhood Techmarine|388|Purgation Squad
+406|Commander Farsight|3701|Crisis Starscythe Battlesuits
+1581|Master Of Possession|952|Chosen
+876|Inquisitor Coteaz|2685|Exaction Squad
 4141|Memnyr Strategist|4144|Ironkin Steeljacks with Melee Weapons
 4141|Memnyr Strategist|4143|Ironkin Steeljacks with Heavy Volkanite Disintegrators
-2793|Castellan|126|Infernus Squad
-2477|Technoarcheologist|4211|Hastarii Exterminators
-3946|Quartermaster Cadre Squad|4001|Death Korps Grenadier Squad
+2793|Castellan|1157|Intercessor Squad
+840|Tech-priest Enginseer|849|Skitarii Vanguard
+3946|Quartermaster Cadre Squad|3950|Death Korps Of Krieg
 2677|Ancient In Terminator Armour|231|Deathwing Knights
-4130|Wolf Guard Battle Leader|303|Blood Claws
-1580|Tech-priest Manipulus|4119|Servitor Battleclade
-2375|Quartermaster Cadre Squad|2374|Death Korps Grenadier Squad
-901|Hospitaller|2481|Celestian Sacresants
-4246|Marneus Calgar|71|Bladeguard Veteran Squad
+4130|Wolf Guard Battle Leader|4131|Wolf Guard Headtakers
+1580|Tech-priest Manipulus|848|Skitarii Rangers
+1396|Tech-Priest Enginseer|2374|Death Korps Grenadier Squad
+2090|Inquisitor Draxus|2683|Vigilant Squad
+4246|Marneus Calgar|1183|Terminator Squad
 1553|Ministorum Priest|903|Battle Sisters Squad
-874|Inquisitor Greyfax|3826|Indomitor Kill Team
-1394|Ministorum Priest|2374|Death Korps Grenadier Squad
-2530|Lieutenant In Phobos Armour|2779|Spectrus Kill Team
-2477|Technoarcheologist|841|Kataphron Breachers
+874|Inquisitor Greyfax|2684|Subductor Squad
+889|Primaris Psyker|2374|Death Korps Grenadier Squad
+2530|Lieutenant In Phobos Armour|1668|Eliminator Squad
+2477|Technoarcheologist|848|Skitarii Rangers
 112|Chaplain With Jump Pack|3874|Talonstrike Kill Team
-1396|Tech-Priest Enginseer|2614|Catachan Jungle Fighters
+1396|Tech-Priest Enginseer|2615|Kasrkin
 2677|Ancient In Terminator Armour|118|Terminator Assault Squad
 4237|Stonesinger|4235|Dragon Knights
-2726|Vulkan He’stan|2772|Company Heroes
+2726|Vulkan He’stan|1154|Vanguard Veteran Squad
 119|Librarian In Phobos Armour|1160|Scout Squad
 292|Njal Stormcaller|303|Blood Claws
-902|Dialogus|2507|Sisters Novitiate Squad
+902|Dialogus|908|Retributor Squad
 2748|Ravenwing Command Squad|2712|Outrider Squad
-1580|Tech-priest Manipulus|849|Skitarii Vanguard
-2375|Quartermaster Cadre Squad|3893|Krieg Combat Engineers
-2795|Emperor’s Champion|2798|Sword Brethren Squad
-2726|Vulkan He’stan|1606|Assault Intercessor Squad
-2773|Apothecary|2799|Crusader Squad
-876|Inquisitor Coteaz|3813|Grey Knights Terminator Squad
-1584|Master Of Executions|2570|Legionaries
-1611|Chief Librarian Tigurius|2255|Sternguard Veteran Squad
-876|Inquisitor Coteaz|3824|Proteus Kill Team
-2543|The Visarch|632|Corsair Reaver Band
+840|Tech-priest Enginseer|1525|Secutarii Hoplites
+2375|Quartermaster Cadre Squad|2374|Death Korps Grenadier Squad
+2795|Emperor’s Champion|2799|Crusader Squad
+2726|Vulkan He’stan|71|Bladeguard Veteran Squad
+2773|Apothecary|2780|Fortis Kill Team
 874|Inquisitor Greyfax|3822|Deathwatch Terminator Squad
+1355|Exalted Champion|3876|Nemesis Claw
+1611|Chief Librarian Tigurius|1154|Vanguard Veteran Squad
+1579|Inquisitor Eisenhorn|3828|Daemonhost
+4193|Prince Yriel|632|Corsair Reaver Band
+1579|Inquisitor Eisenhorn|2587|Imperial Navy Breachers
 1394|Ministorum Priest|2613|Death Korps Of Krieg
-874|Inquisitor Greyfax|2685|Exaction Squad
+2760|Inquisitor In Terminator Armour|2767|Inquisitorial Agents
 292|Njal Stormcaller|1606|Assault Intercessor Squad
-928|Fabius Bile|2571|Accursed Cultists
+941|Sorcerer On Disc Of Tzeentch|2570|Legionaries
 2794|High Marshal Helbrecht|2798|Sword Brethren Squad
 297|Ulrik The Slayer|305|Grey Hunters
-1346|Lieutenant|1157|Intercessor Squad
-285|Ragnar Blackmane|303|Blood Claws
-1346|Lieutenant|2799|Crusader Squad
-2480|Aestred Thurga And Agathae Dolan|4075|Sanctifiers
-876|Inquisitor Coteaz|3825|Fortis Kill Team
+1346|Lieutenant|2255|Sternguard Veteran Squad
+285|Ragnar Blackmane|4131|Wolf Guard Headtakers
+1346|Lieutenant|126|Infernus Squad
+2482|Dogmata|4189|Celestian Insidiants
+3815|Watch Master|3824|Proteus Kill Team
 4070|Sorcerer On Palanquin Of Nurgle|4044|Chosen
 2709|Kor’sarro Khan|1157|Intercessor Squad
-4173|Inquisitor Ostromandeus|2683|Vigilant Squad
+4173|Inquisitor Ostromandeus|2684|Subductor Squad
 376|Brother-captain|384|Paladin Squad
 377|Brother-captain Stern|382|Brotherhood Terminator Squad
 373|Kaldor Draigo|384|Paladin Squad
@@ -996,254 +993,259 @@
 1038|Death Guard Chaos Lord In Terminator Armour|1371|Deathshroud Terminators
 1041|Death Guard Sorcerer In Terminator Armour|1372|Blightlord Terminators
 1041|Death Guard Sorcerer In Terminator Armour|1371|Deathshroud Terminators
-3815|Watch Master|3824|Proteus Kill Team
-3815|Watch Master|3825|Fortis Kill Team
-2296|Lazarus|1157|Intercessor Squad
-12|Mek|45|Flash Gitz
-839|Tech-priest Dominus|841|Kataphron Breachers
+876|Inquisitor Coteaz|3816|Deathwatch Kill Team
+1579|Inquisitor Eisenhorn|3825|Fortis Kill Team
+2296|Lazarus|2772|Company Heroes
+12|Mek|16|Boyz
+839|Tech-priest Dominus|843|Fulgurite Electro-priests
 4227|Bannernob|16|Boyz
-1355|Exalted Champion|4191|Red Corsairs Raiders
-936|Dark Apostle|2571|Accursed Cultists
+4192|Red Corsairs Reave-Captain|4191|Red Corsairs Raiders
+944|Warpsmith|4191|Red Corsairs Raiders
 2100|Adrax Agatone|1154|Vanguard Veteran Squad
 4246|Marneus Calgar|1177|Heavy Intercessor Squad
 140|Techmarine|1157|Intercessor Squad
 292|Njal Stormcaller|1157|Intercessor Squad
-942|Sorcerer On Palanquin Of Nurgle|3876|Nemesis Claw
-306|Iron Priest|303|Blood Claws
-4202|Tyranid Prime with Lash Whip|2692|Tyranid Warriors With Ranged Bio-weapons
+1584|Master Of Executions|3876|Nemesis Claw
+306|Iron Priest|4131|Wolf Guard Headtakers
+4202|Tyranid Prime with Lash Whip|2691|Tyranid Warriors With Melee Bio-weapons
 15|Mad Dok Grotsnik|20|Tankbustas
-3812|Ministorum Priest|4074|Sanctifiers
-2760|Inquisitor In Terminator Armour|3826|Indomitor Kill Team
-2793|Castellan|1157|Intercessor Squad
-79|Librarian In Terminator Armour|1183|Terminator Squad
-225|Asmodai|2098|Hellblaster Squad
+3812|Ministorum Priest|3818|Sisters of Battle Squad
+3815|Watch Master|3825|Fortis Kill Team
+2793|Castellan|126|Infernus Squad
+79|Librarian In Terminator Armour|3873|Deathwatch Terminator Squad
+225|Asmodai|3698|Inner Circle Companions
 4248|Kaius Konorius|1606|Assault Intercessor Squad
-840|Tech-priest Enginseer|849|Skitarii Vanguard
+840|Tech-priest Enginseer|843|Fulgurite Electro-priests
 115|Chaplain In Terminator Armour|318|Wolf Guard Terminators
-840|Tech-priest Enginseer|4211|Hastarii Exterminators
-2701|Captain In Phobos Armour|1668|Eliminator Squad
-938|Sorcerer|3876|Nemesis Claw
+840|Tech-priest Enginseer|1526|Secutarii Peltasts
+2701|Captain In Phobos Armour|4182|Wolf Scouts
+941|Sorcerer On Disc Of Tzeentch|4191|Red Corsairs Raiders
 2795|Emperor’s Champion|1157|Intercessor Squad
 4045|Cultist Firebrand|4052|Accursed Cultists
-158|Sanguinary Priest|2772|Company Heroes
-2064|Junith Eruita|908|Retributor Squad
-840|Tech-priest Enginseer|841|Kataphron Breachers
+158|Sanguinary Priest|2098|Hellblaster Squad
+899|Canoness|2481|Celestian Sacresants
+839|Tech-priest Dominus|1526|Secutarii Peltasts
 374|Grand Master Voldus|384|Paladin Squad
 4155|Lady Malys|648|Incubi
 634|Archon|644|Kabalite Warriors
 4155|Lady Malys|644|Kabalite Warriors
-4166|Caanok Var|1183|Terminator Squad
-2773|Apothecary|2783|Deathwatch Veterans
-839|Tech-priest Dominus|1526|Secutarii Peltasts
-933|Chaos Lord On Disc Of Tzeentch|3876|Nemesis Claw
-2296|Lazarus|3698|Inner Circle Companions
-4216|Commissar Yarrick|2374|Death Korps Grenadier Squad
+4166|Caanok Var|118|Terminator Assault Squad
+2773|Apothecary|126|Infernus Squad
+1580|Tech-priest Manipulus|1526|Secutarii Peltasts
+2296|Lazarus|71|Bladeguard Veteran Squad
 1537|Deffkilla Wartrike|33|Warbikers
-902|Dialogus|2481|Celestian Sacresants
-2773|Apothecary|4175|Decimus Kill Team
-2760|Inquisitor In Terminator Armour|2683|Vigilant Squad
+2773|Apothecary|71|Bladeguard Veteran Squad
+1579|Inquisitor Eisenhorn|3824|Proteus Kill Team
 292|Njal Stormcaller|305|Grey Hunters
 408|Aun’shi|2588|Kroot Farstalkers
-2296|Lazarus|1606|Assault Intercessor Squad
-306|Iron Priest|1157|Intercessor Squad
-4228|Bigboss|3861|Breaka Boyz
-2569|Dark Commune|3713|Cultist Mob with Firearms
-4173|Inquisitor Ostromandeus|2587|Imperial Navy Breachers
+2296|Lazarus|2255|Sternguard Veteran Squad
+306|Iron Priest|1606|Assault Intercessor Squad
+4228|Bigboss|16|Boyz
+2569|Dark Commune|2571|Accursed Cultists
+4173|Inquisitor Ostromandeus|3818|Sisters of Battle Squad
+2519|Valerian|1450|Custodian Wardens
 1478|Commander In Enforcer Battlesuit|3701|Crisis Starscythe Battlesuits
-1174|Chaplain|2798|Sword Brethren Squad
-402|Commander In Coldstar Battlesuit|3700|Crisis Fireknife Battlesuits
-1580|Tech-priest Manipulus|848|Skitarii Rangers
+1174|Chaplain|2783|Deathwatch Veterans
 402|Commander In Coldstar Battlesuit|3701|Crisis Starscythe Battlesuits
-83|Captain With Jump Pack|147|Vanguard Veteran Squad With Jump Packs
-2473|Tor Garadon|4249|Eradicator Squad with Melta Rifles
+1580|Tech-priest Manipulus|844|Corpuscarii Electro-priests
+402|Commander In Coldstar Battlesuit|3699|Crisis Sunforge Battlesuits
+83|Captain With Jump Pack|2776|Assault Intercessors With Jump Packs
+2473|Tor Garadon|2099|Aggressor Squad
+4178|Geomancer|534|Necron Warriors
 4178|Geomancer|4176|Canoptek Macrocytes
 4178|Geomancer|535|Immortals
-4178|Geomancer|534|Necron Warriors
-889|Primaris Psyker|2374|Death Korps Grenadier Squad
-3812|Ministorum Priest|2767|Inquisitorial Agents
-4192|Red Corsairs Reave-Captain|2570|Legionaries
-934|Chaos Lord On Palanquin Of Nurgle|3876|Nemesis Claw
+716|Commissar|2374|Death Korps Grenadier Squad
+877|Inquisitor|2684|Subductor Squad
+936|Dark Apostle|4191|Red Corsairs Raiders
+1553|Ministorum Priest|4075|Sanctifiers
 839|Tech-priest Dominus|1525|Secutarii Hoplites
-2796|Marshal|126|Infernus Squad
-2796|Marshal|71|Bladeguard Veteran Squad
-119|Librarian In Phobos Armour|128|Infiltrator Squad
-4173|Inquisitor Ostromandeus|2767|Inquisitorial Agents
-2266|Librarian|4175|Decimus Kill Team
-1346|Lieutenant|1606|Assault Intercessor Squad
-4244|Ciaphas Cain|2746|Tempestus Scions
-1611|Chief Librarian Tigurius|71|Bladeguard Veteran Squad
-1553|Ministorum Priest|894|Crusaders
+2796|Marshal|2255|Sternguard Veteran Squad
+2796|Marshal|1157|Intercessor Squad
+119|Librarian In Phobos Armour|1159|Incursor Squad
+4173|Inquisitor Ostromandeus|2587|Imperial Navy Breachers
+2266|Librarian|1606|Assault Intercessor Squad
+1346|Lieutenant|1157|Intercessor Squad
+4244|Ciaphas Cain|2612|Cadian Shock Troops
+1611|Chief Librarian Tigurius|126|Infernus Squad
+2064|Junith Eruita|894|Crusaders
 282|Logan Grimnar|118|Terminator Assault Squad
-2530|Lieutenant In Phobos Armour|1159|Incursor Squad
+2088|Aleya|4252|Prosecutor Squad
+2530|Lieutenant In Phobos Armour|4182|Wolf Scouts
 2793|Castellan|71|Bladeguard Veteran Squad
-218|Azrael|3698|Inner Circle Companions
-4246|Marneus Calgar|1606|Assault Intercessor Squad
+218|Azrael|2772|Company Heroes
+4246|Marneus Calgar|4185|Victrix Honour Guard
 2709|Kor’sarro Khan|1606|Assault Intercessor Squad
 1478|Commander In Enforcer Battlesuit|3699|Crisis Sunforge Battlesuits
-3707|Big Mek|20|Tankbustas
+3707|Big Mek|3861|Breaka Boyz
+2088|Aleya|4256|Witchseeker Squad
 584|Warlock Conclave|589|Guardian Defenders
 2775|Ancient|4175|Decimus Kill Team
-840|Tech-priest Enginseer|1525|Secutarii Hoplites
-3831|Blood Angels Captain|1606|Assault Intercessor Squad
+1580|Tech-priest Manipulus|1525|Secutarii Hoplites
+3831|Blood Angels Captain|2255|Sternguard Veteran Squad
 3880|Winged Tyranid Prime|3881|Gargoyles
-2796|Marshal|2799|Crusader Squad
-2707|Judiciar|1606|Assault Intercessor Squad
+2796|Marshal|2798|Sword Brethren Squad
+2707|Judiciar|126|Infernus Squad
 297|Ulrik The Slayer|1157|Intercessor Squad
 839|Tech-priest Dominus|842|Kataphron Destroyers
-135|Captain In Terminator Armour|118|Terminator Assault Squad
-876|Inquisitor Coteaz|4174|Aquila Kill Team
-73|Captain|2270|Desolation Squad
+135|Captain In Terminator Armour|3873|Deathwatch Terminator Squad
+929|Chaos Lord|2570|Legionaries
+73|Captain|3698|Inner Circle Companions
 2606|Ursula Creed|2615|Kasrkin
-3946|Quartermaster Cadre Squad|3950|Death Korps Of Krieg
+3946|Quartermaster Cadre Squad|3977|Krieg Combat Engineers
 4129|Wolf Priest|71|Bladeguard Veteran Squad
-933|Chaos Lord On Disc Of Tzeentch|2570|Legionaries
-2266|Librarian|1606|Assault Intercessor Squad
-218|Azrael|2772|Company Heroes
-2266|Librarian|2783|Deathwatch Veterans
+877|Inquisitor|2685|Exaction Squad
+2266|Librarian|2270|Desolation Squad
+218|Azrael|2255|Sternguard Veteran Squad
+2266|Librarian|4175|Decimus Kill Team
 135|Captain In Terminator Armour|1183|Terminator Squad
-4188|Wardens of Ultramar|71|Bladeguard Veteran Squad
-158|Sanguinary Priest|2098|Hellblaster Squad
-158|Sanguinary Priest|2255|Sternguard Veteran Squad
-158|Sanguinary Priest|126|Infernus Squad
+4188|Wardens of Ultramar|1157|Intercessor Squad
+158|Sanguinary Priest|71|Bladeguard Veteran Squad
+158|Sanguinary Priest|1606|Assault Intercessor Squad
+158|Sanguinary Priest|2772|Company Heroes
 2605|Lord Solar Leontus|2613|Death Korps Of Krieg
 3940|Catachan Command Squad|3949|Catachan Jungle Fighters
 3943|Primaris Psyker|3977|Krieg Combat Engineers
-1174|Chaplain|1997|Death Company Marines
-73|Captain|2780|Fortis Kill Team
-1553|Ministorum Priest|4189|Celestian Insidiants
+1174|Chaplain|2798|Sword Brethren Squad
+73|Captain|126|Infernus Squad
+2480|Aestred Thurga And Agathae Dolan|4189|Celestian Insidiants
 2473|Tor Garadon|4231|Eradicator Squad with Heavy Bolters
 2775|Ancient|2799|Crusader Squad
-1580|Tech-priest Manipulus|843|Fulgurite Electro-priests
+1580|Tech-priest Manipulus|4119|Servitor Battleclade
 112|Chaplain With Jump Pack|2776|Assault Intercessors With Jump Packs
 115|Chaplain In Terminator Armour|118|Terminator Assault Squad
-2477|Technoarcheologist|842|Kataphron Destroyers
-226|Ezekiel|2098|Hellblaster Squad
+2477|Technoarcheologist|843|Fulgurite Electro-priests
+226|Ezekiel|3698|Inner Circle Companions
 282|Logan Grimnar|1183|Terminator Squad
 4187|Captain Titus|1154|Vanguard Veteran Squad
-2477|Technoarcheologist|843|Fulgurite Electro-priests
-158|Sanguinary Priest|71|Bladeguard Veteran Squad
+2519|Valerian|4255|Sentinel Guard Sodality
+2477|Technoarcheologist|849|Skitarii Vanguard
+158|Sanguinary Priest|2270|Desolation Squad
 2609|Cadian Command Squad|2612|Cadian Shock Troops
-2701|Captain In Phobos Armour|128|Infiltrator Squad
+2701|Captain In Phobos Armour|2718|Reiver Squad
 1584|Master Of Executions|952|Chosen
-1346|Lieutenant|2783|Deathwatch Veterans
-929|Chaos Lord|2570|Legionaries
-2569|Dark Commune|2571|Accursed Cultists
-936|Dark Apostle|2570|Legionaries
-936|Dark Apostle|3876|Nemesis Claw
-13|Painboy|16|Boyz
-944|Warpsmith|4191|Red Corsairs Raiders
-944|Warpsmith|966|Havocs
-3712|Cultist Firebrand|3713|Cultist Mob with Firearms
-934|Chaos Lord On Palanquin Of Nurgle|2570|Legionaries
+1346|Lieutenant|2780|Fortis Kill Team
+944|Warpsmith|3876|Nemesis Claw
+1600|Rogue Psyker|946|Cultist Mob
+1584|Master Of Executions|2570|Legionaries
+928|Fabius Bile|3713|Cultist Mob with Firearms
+13|Painboy|3861|Breaka Boyz
+1581|Master Of Possession|953|Possessed
+934|Chaos Lord On Palanquin Of Nurgle|3876|Nemesis Claw
+3712|Cultist Firebrand|2571|Accursed Cultists
+2480|Aestred Thurga And Agathae Dolan|894|Crusaders
 3943|Primaris Psyker|3950|Death Korps Of Krieg
-2542|Yvraine|632|Corsair Reaver Band
+4194|Kharseth|632|Corsair Reaver Band
 4193|Prince Yriel|2532|Corsair Voidscarred
 2543|The Visarch|3917|Ynnari Wyches
-2542|Yvraine|3918|Ynnari Incubi
+2542|Yvraine|3916|Ynnari Kabalite Warriors
 4201|Berehk Stornbröw|2600|Cthonian Beserks
 2694|Winged Tyranid Prime|2692|Tyranid Warriors With Ranged Bio-weapons
 2694|Winged Tyranid Prime|2691|Tyranid Warriors With Melee Bio-weapons
-4202|Tyranid Prime with Lash Whip|469|Hormagaunts
 4202|Tyranid Prime with Lash Whip|468|Termagants
+4202|Tyranid Prime with Lash Whip|469|Hormagaunts
 225|Asmodai|1157|Intercessor Squad
-1477|Commander In Crisis Battlesuit|3701|Crisis Starscythe Battlesuits
+1477|Commander In Crisis Battlesuit|3699|Crisis Sunforge Battlesuits
 4129|Wolf Priest|1157|Intercessor Squad
-2064|Junith Eruita|4075|Sanctifiers
+2064|Junith Eruita|4189|Celestian Insidiants
 2607|Cadian Castellan|2615|Kasrkin
-3812|Ministorum Priest|2683|Vigilant Squad
-2519|Valerian|1563|Sagittarum Custodians
-2707|Judiciar|2780|Fortis Kill Team
+3812|Ministorum Priest|2767|Inquisitorial Agents
+2760|Inquisitor In Terminator Armour|2587|Imperial Navy Breachers
+2707|Judiciar|1154|Vanguard Veteran Squad
 4205|Kravek Morne|4206|Mutilators
 4205|Kravek Morne|965|Obliterators
 4205|Kravek Morne|947|Chaos Terminator Squad
-4192|Red Corsairs Reave-Captain|3876|Nemesis Claw
-840|Tech-priest Enginseer|842|Kataphron Destroyers
-4218|Commissar Graves on Foot|2746|Tempestus Scions
-3891|Catachan Command Squad|2614|Catachan Jungle Fighters
+928|Fabius Bile|4191|Red Corsairs Raiders
+2477|Technoarcheologist|841|Kataphron Breachers
 4218|Commissar Graves on Foot|2615|Kasrkin
-2606|Ursula Creed|2612|Cadian Shock Troops
-4216|Commissar Yarrick|2614|Catachan Jungle Fighters
-2605|Lord Solar Leontus|2612|Cadian Shock Troops
-4216|Commissar Yarrick|2612|Cadian Shock Troops
+3891|Catachan Command Squad|2614|Catachan Jungle Fighters
 4218|Commissar Graves on Foot|3893|Krieg Combat Engineers
-2605|Lord Solar Leontus|3898|Death Riders
-4216|Commissar Yarrick|2613|Death Korps Of Krieg
-1396|Tech-Priest Enginseer|2374|Death Korps Grenadier Squad
+2606|Ursula Creed|2612|Cadian Shock Troops
+4216|Commissar Yarrick|3893|Krieg Combat Engineers
+2605|Lord Solar Leontus|2614|Catachan Jungle Fighters
+4216|Commissar Yarrick|2615|Kasrkin
+4218|Commissar Graves on Foot|2746|Tempestus Scions
 2605|Lord Solar Leontus|3893|Krieg Combat Engineers
-73|Captain|4175|Decimus Kill Team
-839|Tech-priest Dominus|843|Fulgurite Electro-priests
-2760|Inquisitor In Terminator Armour|4174|Aquila Kill Team
+4216|Commissar Yarrick|2746|Tempestus Scions
+2375|Quartermaster Cadre Squad|3893|Krieg Combat Engineers
+2605|Lord Solar Leontus|3898|Death Riders
+73|Captain|2780|Fortis Kill Team
+839|Tech-priest Dominus|4119|Servitor Battleclade
+2090|Inquisitor Draxus|3816|Deathwatch Kill Team
 3889|Krieg Command Squad|2613|Death Korps Of Krieg
 15|Mad Dok Grotsnik|19|Burna Boyz
 218|Azrael|2098|Hellblaster Squad
-1536|Big Mek With Shokk Attack Gun|21|Nobz
-2726|Vulkan He’stan|126|Infernus Squad
-158|Sanguinary Priest|2270|Desolation Squad
-4166|Caanok Var|118|Terminator Assault Squad
-2477|Technoarcheologist|1525|Secutarii Hoplites
-839|Tech-priest Dominus|844|Corpuscarii Electro-priests
+1536|Big Mek With Shokk Attack Gun|20|Tankbustas
+2726|Vulkan He’stan|4249|Eradicator Squad with Melta Rifles
+158|Sanguinary Priest|2255|Sternguard Veteran Squad
+4166|Caanok Var|1183|Terminator Squad
+840|Tech-priest Enginseer|4211|Hastarii Exterminators
+839|Tech-priest Dominus|848|Skitarii Rangers
 373|Kaldor Draigo|382|Brotherhood Terminator Squad
-1477|Commander In Crisis Battlesuit|3699|Crisis Sunforge Battlesuits
-406|Commander Farsight|3701|Crisis Starscythe Battlesuits
+1477|Commander In Crisis Battlesuit|418|Crisis Battlesuits
+406|Commander Farsight|3700|Crisis Fireknife Battlesuits
 1478|Commander In Enforcer Battlesuit|3700|Crisis Fireknife Battlesuits
-2064|Junith Eruita|4189|Celestian Insidiants
-925|Huron Blackheart|2570|Legionaries
-936|Dark Apostle|952|Chosen
-3812|Ministorum Priest|3818|Sisters of Battle Squad
-2709|Kor’sarro Khan|71|Bladeguard Veteran Squad
+1553|Ministorum Priest|4189|Celestian Insidiants
+934|Chaos Lord On Palanquin Of Nurgle|2570|Legionaries
+1581|Master Of Possession|3876|Nemesis Claw
+3812|Ministorum Priest|2685|Exaction Squad
+2709|Kor’sarro Khan|1154|Vanguard Veteran Squad
 4239|Runtherd|17|Gretchin
-716|Commissar|2374|Death Korps Grenadier Squad
-2794|High Marshal Helbrecht|1606|Assault Intercessor Squad
-2266|Librarian|126|Infernus Squad
-1581|Master Of Possession|2570|Legionaries
-874|Inquisitor Greyfax|3825|Fortis Kill Team
-1579|Inquisitor Eisenhorn|3828|Daemonhost
+3812|Ministorum Priest|2587|Imperial Navy Breachers
 2794|High Marshal Helbrecht|2799|Crusader Squad
-2518|Blade Champion|882|Custodian Guard
-1580|Tech-priest Manipulus|842|Kataphron Destroyers
-1611|Chief Librarian Tigurius|126|Infernus Squad
-2477|Technoarcheologist|1526|Secutarii Peltasts
+2266|Librarian|2255|Sternguard Veteran Squad
+925|Huron Blackheart|4191|Red Corsairs Raiders
+874|Inquisitor Greyfax|3824|Proteus Kill Team
+1579|Inquisitor Eisenhorn|2685|Exaction Squad
+2794|High Marshal Helbrecht|1157|Intercessor Squad
+2518|Blade Champion|4263|Custodian Guard Sodality with Pyrithite Spears
+1580|Tech-priest Manipulus|841|Kataphron Breachers
+1611|Chief Librarian Tigurius|2255|Sternguard Veteran Squad
+840|Tech-priest Enginseer|4212|Hastarii Fusiliers
 2542|Yvraine|3917|Ynnari Wyches
-1580|Tech-priest Manipulus|4211|Hastarii Exterminators
-4187|Captain Titus|2255|Sternguard Veteran Squad
-13|Painboy|20|Tankbustas
-4039|Chaos Lord On Disc Of Tzeentch|4064|Legionaries
-2707|Judiciar|1154|Vanguard Veteran Squad
+839|Tech-priest Dominus|4211|Hastarii Exterminators
 4187|Captain Titus|2098|Hellblaster Squad
-874|Inquisitor Greyfax|4174|Aquila Kill Team
+13|Painboy|45|Flash Gitz
+4039|Chaos Lord On Disc Of Tzeentch|4064|Legionaries
+2707|Judiciar|2780|Fortis Kill Team
+4187|Captain Titus|1157|Intercessor Squad
+3815|Watch Master|3826|Indomitor Kill Team
 4248|Kaius Konorius|4185|Victrix Honour Guard
-936|Dark Apostle|946|Cultist Mob
-2773|Apothecary|1157|Intercessor Squad
-3712|Cultist Firebrand|946|Cultist Mob
-1536|Big Mek With Shokk Attack Gun|16|Boyz
-2726|Vulkan He’stan|71|Bladeguard Veteran Squad
-2090|Inquisitor Draxus|3826|Indomitor Kill Team
-2477|Technoarcheologist|848|Skitarii Rangers
-4041|Chaos Lord On Palanquin Of Nurgle|4064|Legionaries
+936|Dark Apostle|2571|Accursed Cultists
+2773|Apothecary|2098|Hellblaster Squad
+3712|Cultist Firebrand|3713|Cultist Mob with Firearms
+1536|Big Mek With Shokk Attack Gun|38|Mek Gunz
+2726|Vulkan He’stan|1606|Assault Intercessor Squad
+874|Inquisitor Greyfax|2685|Exaction Squad
 2477|Technoarcheologist|844|Corpuscarii Electro-priests
-1580|Tech-priest Manipulus|4212|Hastarii Fusiliers
+4041|Chaos Lord On Palanquin Of Nurgle|4064|Legionaries
+2477|Technoarcheologist|4119|Servitor Battleclade
+839|Tech-priest Dominus|4212|Hastarii Fusiliers
 3939|Cadian Command Squad|3948|Cadian Shock Troops
-2677|Ancient In Terminator Armour|318|Wolf Guard Terminators
-73|Captain|126|Infernus Squad
-73|Captain|2255|Sternguard Veteran Squad
-2702|Captain on Bike|241|Ravenwing Black Knights
-3707|Big Mek|3861|Breaka Boyz
-1447|Shield-captain|1450|Custodian Wardens
+2677|Ancient In Terminator Armour|230|Deathwing Terminator Squad
+73|Captain|2270|Desolation Squad
+73|Captain|2799|Crusader Squad
+2702|Captain on Bike|2712|Outrider Squad
+3707|Big Mek|21|Nobz
+1447|Shield-Captain|4263|Custodian Guard Sodality with Pyrithite Spears
 3938|Cadian Castellan|3976|Kasrkin
 2605|Lord Solar Leontus|2615|Kasrkin
-3814|Watch Captain Artemis|3824|Proteus Kill Team
-877|Inquisitor|2685|Exaction Squad
-929|Chaos Lord|4191|Red Corsairs Raiders
-1579|Inquisitor Eisenhorn|2684|Subductor Squad
-1579|Inquisitor Eisenhorn|2587|Imperial Navy Breachers
+1579|Inquisitor Eisenhorn|3827|Spectrus Kill Team
+1579|Inquisitor Eisenhorn|3822|Deathwatch Terminator Squad
+1581|Master Of Possession|4191|Red Corsairs Raiders
+2760|Inquisitor In Terminator Armour|3816|Deathwatch Kill Team
+3815|Watch Master|3827|Spectrus Kill Team
 151|Commander Dante|147|Vanguard Veteran Squad With Jump Packs
-3712|Cultist Firebrand|2571|Accursed Cultists
-2773|Apothecary|2098|Hellblaster Squad
+936|Dark Apostle|2570|Legionaries
+2773|Apothecary|1606|Assault Intercessor Squad
 1174|Chaplain|1157|Intercessor Squad
 2478|Skitarii Marshal|848|Skitarii Rangers
 3840|Tech-priest Manipulus|3842|Skitarii Rangers
 3941|Krieg Command Squad|3977|Krieg Combat Engineers
-1553|Ministorum Priest|2507|Sisters Novitiate Squad
-4246|Marneus Calgar|118|Terminator Assault Squad
+2064|Junith Eruita|908|Retributor Squad
+4246|Marneus Calgar|4249|Eradicator Squad with Melta Rifles
 2478|Skitarii Marshal|849|Skitarii Vanguard
 3840|Tech-priest Manipulus|3843|Skitarii Vanguard
+874|Inquisitor Greyfax|3826|Indomitor Kill Team
+2090|Inquisitor Draxus|4074|Sanctifiers
+874|Inquisitor Greyfax|3827|Spectrus Kill Team
+874|Inquisitor Greyfax|3825|Fortis Kill Team

@@ -518,9 +518,8 @@
 875|1|Inquisitor Karamazov|"8"""|9|3+|4||10|6+|3|60mm|AoI|Imperial Agents|
 876|1|Inquisitor Coteaz|"6"""|3|2+|4||4|6+|1|40mm|AoI|Imperial Agents|
 877|1|Inquisitor|"6"""|3|4+|5||4|6+|1|32mm|AoI|Imperial Agents|
-882|1|Custodian Guard|"6"""|6|2+|4||3|6+|2|40mm|AC|Adeptus Custodes|
-883|1|Venerable Contemptor Dreadnought|"6"""|9|2+|5||10|6+|3|60mm|AC|Adeptus Custodes|
-884|1|Venerable Land Raider|"10"""|12|2+|-||16|6+|5||AC|Adeptus Custodes|
+883|1|Venerable Contemptor Dreadnought|"9"""|10|2+|4||12|5+|3|60mm|AC|Adeptus Custodes|
+884|1|Venerable Land Raider|"10"""|12|2+|-||16|7+|1||AC|Adeptus Custodes|
 889|1|Primaris Psyker|"6"""|3|5+|-||3|7+|1|32mm|AM|Astra Militarum|
 894|1|Crusaders|"6"""|3|3+|4||2|7+|1|25mm|AS|Adepta Sororitas|
 895|1|Death Cult Assassins|"7"""|3|5+|5||2|7+|1|25mm|AS|Adepta Sororitas|
@@ -657,7 +656,7 @@
 1139|1|Herald Of Slaanesh On Steed Of Slaanesh|"14"""|4|7+|5||4|7+|2|60 x 35.5mm|CD|Chaos Daemons|
 1142|1|Daemonettes|"9"""|3|7+|5||1|7+|2|25mm|CD|Chaos Daemons|
 1143|1|Fiends|"12"""|5|7+|5||4|7+|2|75 x 42mm|CD|Chaos Daemons|
-1144|1|Hellflayer|"14"""|6|5+|4||7|7+|3|120 x 92mm|CD|Chaos Daemons|
+1144|1|Hellflayer|"14"""|6|5+|5||7|7+|3|120 x 92mm|CD|Chaos Daemons|
 1145|1|Seekers|"14"""|4|7+|5||2|7+|1|60 x 35.5mm|CD|Chaos Daemons|
 1148|1|Be’lakor|"12"""|11|3+|4||20|6+|5|100mm|CD|Chaos Daemons|
 1149|1|Daemon Prince of Chaos|"8"""|10|2+|4||10|6+|3|60mm|CD|Chaos Daemons|
@@ -736,18 +735,18 @@
 1398|1|Ogryn Bodyguard|"6"""|6|5+|-||6|7+|1|40mm|AM|Astra Militarum|6+
 1400|1|Bonesinger|"7"""|3|6+|4||3|6+|1|25mm|AE|Aeldari|
 1406|1|Sly Marbo|"6"""|3|5+|-||4|7+|1|32mm|AM|Astra Militarum|
-1446|1|Trajann Valoris|"6"""|6|2+|4||7|5+|2|40mm|AC|Adeptus Custodes|5+
-1447|1|Shield-captain|"6"""|6|2+|4||6|6+|2|40mm|AC|Adeptus Custodes|
-1448|1|Shield-captain In Allarus Terminator Armour|"5"""|7|2+|4||7|6+|2|40mm|AC|Adeptus Custodes|
-1449|1|Shield-captain On Dawneagle Jetbike|"12"""|7|2+|4||8|6+|2|75 x 42mm|AC|Adeptus Custodes|
-1450|1|Custodian Wardens|"6"""|6|2+|4||3|6+|2|40mm|AC|Adeptus Custodes|
-1453|1|Allarus Custodians|"5"""|7|2+|4||4|6+|2|40mm|AC|Adeptus Custodes|
-1454|1|Vertus Praetors|"12"""|7|2+|4||5|6+|2|75 x 42mm|AC|Adeptus Custodes|
+1446|1|Trajann Valoris|"8"""|7|2+|4||10|5+|2|40mm|AC|Adeptus Custodes|5+
+1447|1|Shield-Captain|"8"""|7|2+|4||8|5+|2|40mm|AC|Adeptus Custodes|
+1448|1|Shield-Captain in Allarus Terminator Armour|"7"""|8|2+|4||9|5+|2|40mm|AC|Adeptus Custodes|
+1449|1|Shield-Captain on Dawneagle Jetbike|"12"""|8|2+|4||10|5+|2|75 x 42mm|AC|Adeptus Custodes|
+1450|1|Custodian Wardens|"8"""|7|2+|4||6|5+|2|40mm|AC|Adeptus Custodes|
+1453|1|Allarus Custodians|"7"""|8|2+|4||6|5+|2|40mm|AC|Adeptus Custodes|
+1454|1|Vertus Praetors|"12"""|8|2+|4||7|5+|2|75 x 42mm|AC|Adeptus Custodes|
 1455|1|Bloodmaster|"8"""|4|5+|4||4|7+|1|40mm|CD|Chaos Daemons|
 1456|1|Skullmaster|"10"""|7|3+|4||6|7+|2|60mm|CD|Chaos Daemons|
-1458|1|Contemptor-achillus Dreadnought|"6"""|9|2+|5||10|6+|3|60mm|AC|Adeptus Custodes|
-1460|1|Caladius Grav-tank|"10"""|11|2+|5||14|6+|4|170 x 109mm|AC|Adeptus Custodes|
-1461|1|Coronus Grav-carrier|"12"""|12|2+|5||16|6+|5|170 x 109mm|AC|Adeptus Custodes|
+1458|1|Contemptor-Achillus Dreadnought|"9"""|10|2+|5||12|5+|3|60mm|AC|Adeptus Custodes|
+1460|1|Caladius Grav-Tank|"10"""|11|2+|5||14|5+|4|150 x 95mm|AC|Adeptus Custodes|
+1461|1|Coronus Grav-Carrier|"12"""|12|2+|5||16|5+|5|150 x 95mm|AC|Adeptus Custodes|
 1462|1|Changecaster|"6"""|3|6+|4||3|7+|1|32mm|CD|Chaos Daemons|
 1463|1|Fateskimmer|"12"""|7|6+|4||9|7+|3|120 x 92mm|CD|Chaos Daemons|
 1464|1|Fluxmaster|"12"""|4|6+|4||4|7+|1|60mm|CD|Chaos Daemons|
@@ -762,7 +761,7 @@
 1476|1|Mutalith Vortex Beast|"10"""|10|4+|5||13|6+|4|120 x 92mm|TS|Thousand Sons|5+
 1477|1|Commander In Crisis Battlesuit|"10"""|5|3+|-||5|7+|2|50mm|TAU|T’au Empire|
 1478|1|Commander In Enforcer Battlesuit|"8"""|5|2+|-||6|7+|2|60mm|TAU|T’au Empire|
-1479|1|Telemon Heavy Dreadnought|"8"""|10|2+|4||12|6+|4|100mm|AC|Adeptus Custodes|
+1479|1|Telemon Dreadnought|"10"""|11|2+|4||14|5+|4|100mm|AC|Adeptus Custodes|
 1481|1|Armiger Helverin|"12"""|9|3+|5|* against ranged attacks only|14|7+|6|100mm|QI|Imperial Knights|
 1482|1|Armiger Warglaive|"12"""|9|3+|5|* against ranged attacks only|14|7+|6|100mm|QI|Imperial Knights|
 1483|1|Knight Preceptor|"10"""|11|3+|5|* against ranged attacks only|26|6+|10|170 x 109mm|QI|Imperial Knights|
@@ -778,13 +777,8 @@
 1546|1|Abominant|"6"""|6|5+|-||5|7+|1|40mm|GC|Genestealer Cults|5+
 1553|1|Preacher|"6"""|3|6+|4||3|7+|1|32mm|AS|Adepta Sororitas|
 1556|1|Haarken Worldclaimer|"12"""|5|3+|4||5|6+|1|40mm|CSM|Chaos Space Marines|
-1557|1|Contemptor-galatus Dreadnought|"6"""|9|2+|4||10|6+|3|60mm|AC|Adeptus Custodes|
-1558|1|Aquilon Custodians|"5"""|7|2+|4||4|6+|2|50mm|AC|Adeptus Custodes|
-1559|1|Custodian Guard With Adrasite And Pyrithite Spears|"6"""|6|2+|4||3|6+|2|40mm|AC|Adeptus Custodes|
-1560|1|Agamatus Custodians|"12"""|6|2+|4||4|6+|2|60mm|AC|Adeptus Custodes|
-1561|1|Venatari Custodians|"10"""|6|2+|4||3|6+|2|40mm|AC|Adeptus Custodes|
-1562|1|Pallas Grav-attack|"12"""|8|2+|5||9|6+|2|105 x 70mm|AC|Adeptus Custodes|
-1563|1|Sagittarum Custodians|"6"""|6|2+|4||3|6+|2|40mm|AC|Adeptus Custodes|
+1557|1|Contemptor-Galatus Dreadnought|"9"""|10|2+|4||12|5+|3|60mm|AC|Adeptus Custodes|
+1562|1|Pallas Grav-attack|"12"""|9|2+|5||10|5+|2|105 x 70mm|AC|Adeptus Custodes|
 1564|1|Orion Assault Dropship|"14"""|12|2+|5||22|6+|0|160mm|AC|Adeptus Custodes|
 1565|1|Jackal Alphus|"12"""|4|5+|-||4|7+|1|60 x 35.5mm|GC|Genestealer Cults|
 1567|1|Clamavus|"6"""|3|5+|-||3|6+|1|32mm|GC|Genestealer Cults|
@@ -826,7 +820,7 @@
 1660|1|Knight Desecrator|"10"""|11|3+|5|* Against ranged attacks only|26|6+|10|170 x 109mm|QT|Chaos Knights|
 1661|1|Knight Rampager|"12"""|11|3+|5|* Against ranged attacks only|26|6+|10|170 x 109mm|QT|Chaos Knights|
 1662|1|Chaos Acastus Knight Asterius|"8"""|13|2+|5|* Against ranged attacks only|30|6+|10||QT|Chaos Knights|
-1663|1|War Dog Moirax|"12"""|10|3+|5|* Against ranged attacks only|12|7+|8|100mm|QT|Chaos Knights|
+1663|1|War Dog Moirax|"12"""|9|3+|5|* Against ranged attacks only|14|7+|6|100mm|QT|Chaos Knights|
 1664|1|Acastus Knight Asterius|"8"""|13|2+|5|* Against ranged attacks only|30|6+|10||QI|Imperial Knights|
 1666|1|Falchion|"9"""|13|2+|-||24|6+|8||SM|Space Marines|
 1667|1|Gladiator Reaper|"10"""|10|3+|-||12|6+|3|100mm|SM|Space Marines|
@@ -851,7 +845,7 @@
 2085|1|Archaeopter Transvector|"14"""|9|3+|-||10|7+|0|170 x 109mm|AdM|Adeptus Mechanicus|
 2086|1|Archaeopter Stratoraptor|-|9|3+|-||10|7+|-|170 x 109mm|AdM|Adeptus Mechanicus|
 2087|1|Archaeopter Fusilave|-|9|3+|-||10|7+|-|170 x 109mm|AdM|Adeptus Mechanicus|
-2088|1|Aleya|"6"""|3|3+|5||4|6+|1|32mm|AC|Adeptus Custodes|5+
+2088|1|Aleya|"7"""|3|3+|5||4|6+|1|32mm|AC|Adeptus Custodes|5+
 2090|1|Inquisitor Draxus|"6"""|3|3+|5||4|6+|1|32mm|AoI|Imperial Agents|
 2092|1|Illuminor Szeras|"8"""|8|2+|4||9|6+|3|80mm|NEC|Necrons|4+
 2098|1|Hellblaster Sergeant|"6"""|5|3+|-||2|6+|1|32mm|SM|Space Marines|
@@ -864,7 +858,7 @@
 2109|1|Skorpekh Lord|"8"""|7|3+|4||7|6+|2|60mm|NEC|Necrons|
 2110|1|Skorpekh Destroyers|"8"""|6|3+|-||3|7+|2|50mm|NEC|Necrons|
 2111|1|Cryptothralls|"5"""|4|3+|-||3|8+|1|32mm|NEC|Necrons|
-2112|1|Canoptek Reanimator|"8"""|6|3+|-||6|7+|3|60mm|NEC|Necrons|4+
+2112|1|Canoptek Reanimator|"8"""|6|3+|-||6|8+|3|60mm|NEC|Necrons|4+
 2114|1|Canoptek Scarab Swarms|"10"""|2|6+|-||4|8+|0|40mm|NEC|Necrons|
 2115|1|Canoptek Doomstalker|"8"""|8|3+|4||12|8+|4|90mm|NEC|Necrons|
 2116|1|Lokhust Heavy Destroyers|"8"""|6|3+|-||4|7+|2|60mm|NEC|Necrons|
@@ -931,12 +925,9 @@
 2507|1|NOVITIATE SUPERIOR|"6"""|3|3+|6||1|7+|2|32mm|AS|Adepta Sororitas|
 2507|2|SISTER NOVITIATE|"6"""|3|4+|6||1|8+|2|28.5mm|AS|Adepta Sororitas|
 2509|1|Voidsmen-at-arms|"6"""|3|4+|-||1|7+|2|25mm|AoI|Imperial Agents|
-2518|1|Blade Champion|"6"""|6|2+|4||6|6+|2|40mm|AC|Adeptus Custodes|
-2519|1|Valerian|"6"""|6|2+|4||6|6+|2|40mm|AC|Adeptus Custodes|6+
-2520|1|Knight-centura|"6"""|3|3+|5||4|6+|1|32mm|AC|Adeptus Custodes|
-2521|1|Prosecutors|"6"""|3|3+|-||1|6+|2|32mm|AC|Adeptus Custodes|
-2522|1|Vigilators|"6"""|3|3+|-||1|6+|1|32mm|AC|Adeptus Custodes|
-2523|1|Witchseekers|"6"""|3|3+|-||1|6+|1|32mm|AC|Adeptus Custodes|
+2518|1|Blade Champion|"8"""|7|2+|4||7|5+|2|40mm|AC|Adeptus Custodes|
+2519|1|Valerian|"8"""|7|2+|4||8|5+|2|40mm|AC|Adeptus Custodes|6+
+2520|1|Knight-Centura|"7"""|3|3+|5||4|6+|1|32mm|AC|Adeptus Custodes|
 2524|1|Anathema Psykana Rhino|"12"""|9|3+|-||10|6+|2||AC|Adeptus Custodes|
 2525|1|Reductus Saboteur|"6"""|3|5+|5||3|7+|1|32mm|GC|Genestealer Cults|
 2528|1|Winged Hive Tyrant|"12"""|9|2+|4||10|7+|3|60mm|TYR|Tyranids|
@@ -1174,34 +1165,6 @@
 3600|1|Sorcerer On Palanquin Of Nurgle|"5"""|5|3+|-||7|6+|2|60mm|DG|Death Guard|
 3601|1|Hell Blade|-|8|3+|5||10|6+|-|120 x 92mm|WE|World Eaters|
 3602|1|Hell Talon|-|9|3+|5||14|6+|-|120 x 92mm|WE|World Eaters|
-3603|1|Terrax-pattern Termite|"8"""|10|3+|-||14|6+|2||TS|Thousand Sons|
-3604|1|Terrax-pattern Termite|"8"""|10|3+|-||14|6+|2||DG|Death Guard|
-3605|1|Terrax-pattern Termite|"8"""|10|3+|-||14|6+|2||WE|World Eaters|
-3606|1|Terrax-pattern Termite|"8"""|10|3+|-||14|6+|2||CSM|Chaos Space Marines|
-3627|1|Cerberus|"10"""|12|2+|-||18|6+|6||TS|Thousand Sons|
-3628|1|Cerberus|"10"""|12|2+|-||18|6+|6||DG|Death Guard|
-3629|1|Cerberus|"10"""|12|2+|-||18|6+|6||WE|World Eaters|
-3630|1|Cerberus|"10"""|12|2+|-||18|6+|6||CSM|Chaos Space Marines|
-3631|1|Kratos|"10"""|12|2+|-||18|6+|6||TS|Thousand Sons|
-3632|1|Kratos|"10"""|12|2+|-||18|6+|6||DG|Death Guard|
-3633|1|Kratos|"10"""|12|2+|-||18|6+|6||WE|World Eaters|
-3634|1|Kratos|"10"""|12|2+|-||18|6+|6||CSM|Chaos Space Marines|
-3643|1|Mastodon|"9"""|14|2+|-||30|6+|12||TS|Thousand Sons|
-3644|1|Mastodon|"9"""|14|2+|-||30|6+|12||DG|Death Guard|
-3645|1|Mastodon|"9"""|14|2+|-||30|6+|12||WE|World Eaters|
-3646|1|Mastodon|"9"""|14|2+|-||30|6+|12||CSM|Chaos Space Marines|
-3667|1|Rapier Carrier|"3"""|6|2+|-||6|6+|2||TS|Thousand Sons|
-3668|1|Rapier Carrier|"3"""|6|2+|-||6|6+|2||DG|Death Guard|
-3669|1|Rapier Carrier|"3"""|6|2+|-||6|6+|2||WE|World Eaters|
-3670|1|Rapier Carrier|"3"""|6|2+|-||6|6+|2||CSM|Chaos Space Marines|
-3679|1|Typhon|"10"""|12|2+|-||18|6+|6||TS|Thousand Sons|
-3680|1|Typhon|"10"""|12|2+|-||18|6+|6||DG|Death Guard|
-3681|1|Typhon|"10"""|12|2+|-||18|6+|6||WE|World Eaters|
-3682|1|Typhon|"10"""|12|2+|-||18|6+|6||CSM|Chaos Space Marines|
-3687|1|Falchion|"9"""|13|2+|-||24|6+|8||TS|Thousand Sons|
-3688|1|Falchion|"9"""|13|2+|-||24|6+|8||DG|Death Guard|
-3689|1|Falchion|"9"""|13|2+|-||24|6+|8||WE|World Eaters|
-3690|1|Falchion|"9"""|13|2+|-||24|6+|8||CSM|Chaos Space Marines|
 3693|1|Overlord with translocation shroud|"5"""|5|2+|4||6|6+|1|40mm|NEC|Necrons|
 3694|1|Sydonian Dragoons|"10"""|7|3+|5||7|7+|2|105 x 70mm|AdM|Adeptus Mechanicus|
 3695|1|Sydonian Skatros|"8"""|4|4+|5||4|7+|1|40mm|AdM|Adeptus Mechanicus|
@@ -1287,7 +1250,7 @@
 3873|2|Deathwatch Terminator Sergeant|"5"""|6|2+|4||3|6+|1|40mm|SM|Space Marines|
 3874|1|Kill Team Intercessor with Jump Pack|"12"""|5|3+|-||2|6+|1|32mm|SM|Space Marines|
 3874|2|Kill Team Sergeant with Jump Pack|"12"""|5|3+|-||2|6+|1|32mm|SM|Space Marines|
-3874|3|Kill Team Heavy Intercessor with Jump Pack|"10"""|6|3+|-||3|6+|1|32mm|SM|Space Marines|
+3874|3|Kill Team Heavy Intercessor with Jump Pack|"10"""|6|3+|-||3|6+|1|40mm|SM|Space Marines|
 3875|1|KILL TEAM VETERAN|"6"""|4|3+|-||2|6+|2|32mm|SM|Space Marines|
 3875|2|KILL TEAM BIKER|"12"""|5|3+|-||3|6+|2|75 x 42mm|SM|Space Marines|
 3875|3|CHAPLAIN CASSIUS|"6"""|4|3+|4|* Chaplain Cassius and Kill Team Terminator models only.|4|5+|2|32mm|SM|Space Marines|
@@ -1488,14 +1451,14 @@
 4075|1|Sanctifiers|"6"""|3|6+|5||1|7+|1|25mm|AS|Adepta Sororitas|
 4076|1|Goremongers|"9"""|4|6+|-||1|7+|1|32mm|WE|World Eaters|
 4077|1|Fulgrim|"16"""|11|2+|4||16|5+|6|130mm|EC|Emperor’s Children|
-4078|1|Lord Exultant|"7"""|4|3+|4||5|6+|1|40mm|EC|Emperor’s Children|
+4078|1|Lord Exultant|"7"""|5|3+|4||5|6+|1|40mm|EC|Emperor’s Children|
 4079|1|Tormentors|"7"""|5|3+|-||2|6+|2|32mm|EC|Emperor’s Children|
 4080|1|Infractors|"7"""|5|3+|-||2|6+|2|32mm|EC|Emperor’s Children|
 4081|1|Terminator Squad|"6"""|6|2+|4||3|6+|1|40mm|EC|Emperor’s Children|
 4082|1|Chaos Land Raider|"10"""|12|2+|-||16|6+|5||EC|Emperor’s Children|
 4083|1|Lucius the Eternal|"8"""|6|2+|4||6|6+|1|50mm|EC|Emperor’s Children|5+
 4084|1|Lord Kakophonist|"6"""|6|2+|4||6|6+|1|40mm|EC|Emperor’s Children|
-4085|1|Sorcerer|"7"""|4|3+|-||4|6+|1|40mm|EC|Emperor’s Children|
+4085|1|Sorcerer|"7"""|5|3+|-||4|6+|1|40mm|EC|Emperor’s Children|
 4086|1|Daemon Prince of Slaanesh|"10"""|10|2+|4||10|6+|3|60mm|EC|Emperor’s Children|
 4087|1|Daemon Prince of Slaanesh with Wings|"14"""|9|2+|4||10|6+|3|60mm|EC|Emperor’s Children|
 4088|1|Noise Marines|"6"""|5|3+|-||3|6+|1|40mm|EC|Emperor’s Children|
@@ -1544,7 +1507,7 @@
 4129|1|Wolf Priest|"7"""|5|3+|4||4|6+|1|40mm|SM|Space Marines|
 4130|1|Wolf Guard Battle Leader|"7"""|5|3+|4||5|6+|1|40mm|SM|Space Marines|
 4131|1|Wolf Guard Headtaker|"7"""|5|3+|-||3|6+|1|40mm|SM|Space Marines|
-4131|2|Hunting Wolf|"10"""|4|6+|-||1|8+|0|40mm|SM|Space Marines|
+4131|2|Hunting Wolf|"10"""|4|6+|-||1|8+|0|60 x 35.5mm|SM|Space Marines|
 4132|1|Wulfen with Storm Shield|"9"""|6|4+|4||2|7+|0|40mm|SM|Space Marines|
 4133|1|Wulfen Dreadnought|"9"""|9|2+|-||8|6+|0|60mm|SM|Space Marines|6+
 4134|1|Knight Ruinator|"10"""|11|3+|5| * Against ranged attacks only|26|6+|10|170 x 109mm|QT|Chaos Knights|
@@ -1583,8 +1546,8 @@
 4171|1|Corsair Reaver Band|"7"""|3|5+|-||3|6+|2|25mm|DRU|Drukhari|
 4173|1|INQUISITOR OSTROMANDEUS|"6"""|3|3+|5|* Inquisitor Ostromandeus only.|4|6+|1|32mm|AoI|Imperial Agents|4+
 4173|2|STENTOR-I-52|"6"""|3|4+|-||3|8+|1|28.5mm|AoI|Imperial Agents|4+
-4174|1|KILL TEAM SERGEANT, DEATHWATCH VETERAN|"6"""|5|3+|-||2|6+|2|32mm|AoI|Imperial Agents|
-4174|2|GRAVIS VETERAN|"5"""|6|3+|-||3|6+|2|40mm|AoI|Imperial Agents|
+4174|1|Kill Team Sergeant, Deathwatch Veteran|"6"""|5|3+|-||2|6+|2|32mm|AoI|Imperial Agents|
+4174|2|Gravis Veteran|"5"""|6|3+|-||3|6+|2|40mm|AoI|Imperial Agents|
 4175|1|Gravis Veteran|"5"""|6|3+|-||3|6+|2|40mm|SM|Space Marines|
 4175|2|Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists|"6"""|5|3+|-||2|6+|2|32mm|SM|Space Marines|
 4175|3|Kill Team Sergeant|"6"""|5|3+|-||2|6+|2|32mm|SM|Space Marines|
@@ -1594,7 +1557,7 @@
 4176|1|Canoptek Macrocytes|"8"""|3|4+|-||1|8+|1|28.5mm|NEC|Necrons|
 4177|1|Canoptek Tomb Crawlers|"5"""|4|3+|-||3|8+|1|50mm|NEC|Necrons|
 4178|1|Geomancer|"8"""|4|4+|-||4|6+|1|50mm|NEC|Necrons|
-4182|1|Hunting Wolf|"10"""|4|6+|-||1|8+|0|32mm|SM|Space Marines|
+4182|1|Hunting Wolf|"10"""|4|6+|-||1|8+|0|60 x 35.5mm|SM|Space Marines|
 4182|2|Wolf Scout|"8"""|4|3+|-||2|6+|1|32mm|SM|Space Marines|
 4182|3|Wolf Scout Pack Leader|"8"""|4|3+|-||2|6+|1|32mm|SM|Space Marines|
 4184|1|Cato Sicarius|"6"""|5|2+|4||5|6+|1|40mm|SM|Space Marines|
@@ -1603,12 +1566,12 @@
 4185|3|Chapter Champion|"6"""|5|2+|-||3|6+|2|40mm|SM|Space Marines|
 4186|1|Nekrosor Ammentar|"10"""|8|3+|4||9|6+|3|80mm|NEC|Necrons|
 4187|1|Captain Titus|"6"""|5|3+|4||6|6+|1|40mm|SM|Space Marines|5+
-4188|1|Gaius Silva|"6"""|3|4+|5|Gaius Silva only|3|6+|1|40mm|SM|Space Marines|
-4188|2|Aemelia Minervas|"6"""|3|4+|-||3|6+|1|40mm|SM|Space Marines|
+4188|1|Gaius Silva|"6"""|3|4+|5|Gaius Silva only|3|6+|1|28.5mm|SM|Space Marines|
+4188|2|Aemelia Minervas|"6"""|3|4+|-||3|6+|1|28.5mm|SM|Space Marines|
 4188|3|Veteran Sergeant Metaurus|"6"""|5|3+|4|Veteran Sergeant Metaurus only|4|6+|1|40mm|SM|Space Marines|
-4188|4|Dainal Komelius|"6"""|3|4+|-||3|6+|1|40mm|SM|Space Marines|
+4188|4|Dainal Komelius|"6"""|3|4+|-||3|6+|1|28.5mm|SM|Space Marines|
 4188|5|Ancient Gadriel|"6"""|5|3+|-||4|6+|2|40mm|SM|Space Marines|
-4188|6|Lucia Vestha|"6"""|3|4+|-||3|6+|1|40mm|SM|Space Marines|
+4188|6|Lucia Vestha|"6"""|3|4+|-||3|6+|1|28.5mm|SM|Space Marines|
 4189|1|Celestian Insidiants|"6"""|3|3+|5||1|7+|1|32mm|AS|Adepta Sororitas|
 4190|1|GARLON SOULEATER, GARREON THE CORPSEMASTER, KATAR GARRIX|"6"""|5|3+|-||4|6+|1|40mm|CSM|Chaos Space Marines|
 4190|2|CAPTAIN SARGOTTA, THE ENFORCER|"6"""|3|4+|-||3|6+|1|40mm|CSM|Chaos Space Marines|
@@ -1668,3 +1631,24 @@
 4248|1|Kaius Konorius|"6"""|5|2+|4||5|6+|1|40mm|SM|Space Marines|
 4249|1|Eradicator|"5"""|6|3+|-||3|6+|1|40mm|SM|Space Marines|
 4249|2|Eradicator Sergeant|"5"""|6|3+|-||3|6+|1|40mm|SM|Space Marines|
+4250|1|Custodian Guard|"8"""|7|2+|4||5|5+|3|40mm|AC|Adeptus Custodes|
+4251|1|Custodian Guard|"8"""|7|2+|4||5|5+|3|40mm|AC|Adeptus Custodes|
+4252|1|Prosecutors|"7"""|3|3+|-||1|6+|2|32mm|AC|Adeptus Custodes|
+4253|1|Venatari|"12"""|7|2+|4||5|5+|2|40mm|AC|Adeptus Custodes|
+4254|1|Aquilon Custodians|"7"""|8|2+|4||6|5+|2|50mm|AC|Adeptus Custodes|
+4255|1|Custodian Guard|"8"""|7|2+|4||5|5+|3|40mm|AC|Adeptus Custodes|
+4256|1|Witchseekers|"7"""|3|3+|-||1|6+|1|32mm|AC|Adeptus Custodes|
+4257|1|Agamatus Custodians|"12"""|8|2+|4||9|5+|2|75 x 42mm|AC|Adeptus Custodes|
+4258|1|Vigilators|"7"""|3|3+|-||1|6+|1|32mm|AC|Adeptus Custodes|
+4259|1|Aquilon Custodians|"7"""|8|2+|4||6|5+|2|50mm|AC|Adeptus Custodes|
+4260|1|Sagittarum Custodian|"8"""|7|2+|4||5|5+|3|40mm|AC|Adeptus Custodes|
+4261|1|Caladius Annihilator Grav Tank|"10"""|11|2+|5||14|5+|4|150 x 95mm|AC|Adeptus Custodes|
+4262|1|Venatari|"12"""|7|2+|4||5|5+|2|40mm|AC|Adeptus Custodes|
+4263|1|Custodian Guard|"8"""|7|2+|4||5|5+|3|40mm|AC|Adeptus Custodes|
+4264|1|Valkyrie|"14"""|10|2+|-||14|7+|-|120 x 92mm|GC|Genestealer Cults|
+4265|1|Cadian Recon Squad|"6"""|3|5+|-||1|7+|1|28.5mm|GC|Genestealer Cults|
+4266|1|Aquila Lander|"14"""|9|3+|-||12|7+|0|120 x 92mm|GC|Genestealer Cults|
+4267|1|Arvus Lighter|"14"""|8|3+|-||8|7+|0|120 x 92mm|GC|Genestealer Cults|
+4268|1|Valkyrie Sky Talon|"14"""|10|2+|-||14|7+|0|120 x 92mm|GC|Genestealer Cults|
+4269|1|Vendetta Gunship|"14"""|10|2+|-||14|7+|0|120 x 92mm|GC|Genestealer Cults|
+4270|1|Vulture Gunship|"14"""|10|2+|-||14|7+|0|120 x 92mm|GC|Genestealer Cults|

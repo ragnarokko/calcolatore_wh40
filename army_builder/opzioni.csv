@@ -51,10 +51,10 @@
 53|Lifta Wagon|2|This model can be equipped with one of the following: 1 Big Shoota and 1 Rokkit Launcha, 2 Big Shootas, 2 Rokkit Launcha
 53|Lifta Wagon|3|This model can be equipped with 1 Wreckin' Ball
 54|Big Trakk|1|This model can be equipped with one of the following: 1 Kannon, 1 Supa-kannon
-56|Kill Tank|1|This model can be equipped with up to 4 Big Shootas.
-56|Kill Tank|2|This model's 2 Big Shootas can be replaced with one of the following: 2 Rokkit Launcha, 2 Skorchas
-56|Kill Tank|3|This model's Tank Kannon and Crushin' Bulk can be replaced with 1 Deff Rolla and 3 Zzap Guns.
-56|Kill Tank|4|This model's Zzap Gun can be replaced with one of the following: 1 Kannon, 1 Lobba
+56|Kill Tank|1|This model's Dual Big Shoota can be replaced with one of the following: 1 Rokkit Launcha, 1 Skorcha.
+56|Kill Tank|2|This model's Skorcha can be replaced with one of the following: 1 Dual Big Shoota, 1 Rokkit Launcha.
+56|Kill Tank|3|This model’s Tank Kannon and Crushin’ Bulk can be replaced with 1 Deff Rolla and three of the following: • 1 Kannon. • 1 Lobba. • 1 Zzap Gun.
+56|Kill Tank|4|If this model is equipped with 1 Deff Rolla, it can be equipped with up to 5 Big Shootas.
 59|Gargantuan Squiggoth|1|This model's Kannon can be replaced with 1 Supa-kannon.
 59|Gargantuan Squiggoth|2|This model can be equipped with one of the following: • 1 kannon • 1 supa-kannon
 65|Land Raider|1|This model can be equipped with 1 Hunter-killer Missile.
@@ -678,11 +678,9 @@
 877|Inquisitor|1|This model’s bolt pistol can be replaced with 1 combi-weapon.
 877|Inquisitor|2|This model’s blessed wardings can be replaced with 1 psychic gifts and 1 Psychic Shock Wave.
 877|Inquisitor|3|If this model is equipped with 1 psychic gifts, its Inquisitorial melee weapon can be replaced with 1 force weapon.
-882|Custodian Guard|1|Any number of models can each have their guardian spear replaced with 1 sentinel blade and 1 praesidium shield.
-882|Custodian Guard|2|1 model’s guardian spear can be replaced with one of the following: • 1 vexilla and 1 misericordia • 1 vexilla, 1 misericordia and 1 praesidium shield
-883|Venerable Contemptor Dreadnought|1|This model’s multi-melta can be replaced with 1 Kheres-pattern assault cannon.
-884|Venerable Land Raider|1|This model can be equipped with 1 hunter-killer missile.
-884|Venerable Land Raider|2|This model can be equipped with 1 storm bolter.
+883|Venerable Contemptor Dreadnought|1|This model's Multi-melta can be replaced with 1 Kheres-pattern Assault Cannon.
+884|Venerable Land Raider|1|This model can be equipped with 1 Storm Bolter
+884|Venerable Land Raider|2|This model can be equipped with 1 Hunter-killer Missile
 894|Crusaders|1|None
 895|Death Cult Assassins|1|None
 897|Penitent Engines|1|Any number of models can each have their twin penitent buzz-blades replaced with one of the following: • 1 penitent buzz-blade and 1 penitent flail • 1 twin penitent flails
@@ -710,7 +708,7 @@
 912|Exorcist|1|This model can be equipped with 1 hunter-killer missile.
 912|Exorcist|2|This model’s Exorcist missile launcher can be replaced with 1 Exorcist conflagration rockets.
 925|Huron Blackheart|1|None
-929|Chaos Lord|1|This model’s daemon hammer can be replaced with one of the following: • 1 accursed weapon • 1 Astartes chainsword
+929|Chaos Lord|1|This model’s daemon hammer can be replaced with one of the following: • 1 accursed weapon • 1 astartes chainsword
 929|Chaos Lord|2|This model’s plasma pistol can be replaced with 1 power fist.
 930|Chaos Lord In Terminator Armour|1|This model’s combi-bolter can be replaced with 1 combi-weapon.
 930|Chaos Lord In Terminator Armour|2|This model’s exalted weapon can be replaced with one of the following: • 1 chainfist • 1 power fist
@@ -858,7 +856,7 @@
 1096|Chaos Cerastus Knight Castigator|1|None
 1097|Chaos Cerastus Knight Atrapos|1|None
 1098|Chaos Questoris Knight Magaera|1|This model’s reaper chainsword can be replaced with 1 hekaton siege claw and 1 twin rad cleanser.
-1099|Chaos Acastus Knight Porphyrion|1|This model’s 2 Acastus autocannons can each be replaced with one of the following: • 2 lascannons • 1 Acastus autocannon and 1 lascannon
+1099|Chaos Acastus Knight Porphyrion|1|This model’s 2 Acastus autocannons can be replaced with one of the following: • 2 lascannons • 1 Acastus autocannon and 1 lascannon
 1099|Chaos Acastus Knight Porphyrion|2|This model’s Acastus ironstorm missile pod can be replaced with 1 helios defence missiles.
 1100|Chaos Questoris Knight Styrix|1|This model’s reaper chainsword can be replaced with 1 hekaton siege claw and 1 twin rad cleanser.
 1104|Karanak|1|None
@@ -1003,19 +1001,20 @@
 1398|Ogryn Bodyguard|1|This model’s ripper gun can be replaced with one of the following: • 1 grenadier gauntlet • 1 Bullgryn maul
 1398|Ogryn Bodyguard|2|This model’s huge knife can be replaced with one of the following: • 1 brute shield • 1 slabshield
 1400|Bonesinger|1|None
-1447|Shield-captain|1|This model’s guardian spear can be replaced with one of the following: • 1 castellan axe • 1 sentinel blade • 1 sentinel blade and 1 praesidium shield • 1 pyrithite spear and 1 praesidium shield
-1448|Shield-captain In Allarus Terminator Armour|1|This model’s guardian spear can be replaced with 1 castellan axe.
-1449|Shield-captain On Dawneagle Jetbike|1|This model’s salvo launcher can be replaced with 1 Vertus hurricane bolter.
-1450|Custodian Wardens|1|Any number of models can each have their guardian spear replaced with 1 castellan axe.
-1450|Custodian Wardens|2|1 model can be equipped with 1 vexilla.
-1453|Allarus Custodians|1|Any number of models can each have their guardian spear replaced with 1 castellan axe.
-1453|Allarus Custodians|2|1 model’s guardian spear can be replaced with 1 vexilla and 1 misericordia.
-1454|Vertus Praetors|1|Any number of models can each have their salvo launcher replaced with 1 Vertus hurricane bolter.
+1447|Shield-Captain|1|This model’s Pyrithite Spear can be replaced with 1 Eternity-pattern Paragon Blade.
+1447|Shield-Captain|2|This model’s Pyrithite Spear and Praesidium Shield can be replaced with one of the following: • Castellan Axe • Guardian Spear
+1448|Shield-Captain in Allarus Terminator Armour|1|This model’s Guardian Spear can be replaced with 1 Castellan Axe.
+1449|Shield-Captain on Dawneagle Jetbike|1|This model’s Salvo Launcher can be replaced with 1 Hurricane Bolter.
+1450|Custodian Wardens|1|All models in this unit can each have their Guardian Spear replaced with 1 Castellan Axe.
+1450|Custodian Wardens|2|1 model can be equipped with 1 Vexilla.
+1453|Allarus Custodians|1|1 model can be equipped with 1 Vexilla.
+1453|Allarus Custodians|2|All models in this unit can each have their Guardian Spear replaced with 1 Castellan Axe.
+1454|Vertus Praetors|1|All models in this unit can each have their Salvo Launcher replaced with 1 Hurricane Bolter.
 1455|Bloodmaster|1|None
 1456|Skullmaster|1|None
-1458|Contemptor-achillus Dreadnought|1|This model’s 2 lastrum storm bolters can be replaced with one of the following: • 2 infernus incinerators • 2 twin adrathic destructors • 1 lastrum storm bolter and 1 infernus incinerator • 1 lastrum storm bolter and 1 twin adrathic destructor • 1 infernus incinerator and 1 twin adrathic destructor
-1460|Caladius Grav-tank|1|This model’s twin iliastus accelerator cannon can be replaced with 1 twin arachnus heavy blaze cannon.
-1461|Coronus Grav-carrier|1|None
+1458|Contemptor-Achillus Dreadnought|1|This model’s 2 Lastrum Storm Bolter can be replaced with one of the following: • 2 Adrathic Combi-destructor • 2 Twin Infernus Incinerator
+1460|Caladius Grav-Tank|1|This model’s Twin Lastrum Bolt Cannon can be replaced with 1 Twin Neutronium Cascade Projectors.
+1461|Coronus Grav-Carrier|1|This model’s Twin Lastrum Bolt Cannon can be replaced with 1 Twin Neutronium Cascade Projectors.
 1462|Changecaster|1|None
 1463|Fateskimmer|1|None
 1464|Fluxmaster|1|None
@@ -1034,7 +1033,7 @@
 1478|Commander In Enforcer Battlesuit|2|This model can be equipped with up to two of the following, and can take duplicates: • 1 gun drone • 1 marker drone • 1 shield drone
 1478|Commander In Enforcer Battlesuit|3|This model can be equipped with up to three of the following, and can take duplicates: • 1 airbursting fragmentation projector* • 1 battlesuit support system* • 1 burst cannon • 1 cyclic ion blaster* • 1 fusion blaster • 1 missile pod • 1 plasma rifle • 1 shield generator* • 1 T’au flamer • 1 weapon support system*
 1478|Commander In Enforcer Battlesuit|4|* This model cannot have duplicates of these pieces of wargear.
-1479|Telemon Heavy Dreadnought|1|This model’s 2 iliastus accelerator culverins can be replaced with one of the following: • 2 arachnus storm cannons • 2 Telemon caestus and 2 twin plasma projectors • 1 iliastus accelerator culverin and 1 arachnus storm cannon • 1 iliastus accelerator culverin, 1 Telemon caestus and 1 twin plasma projector • 1 arachnus storm cannon, 1 Telemon caestus and 1 twin plasma projector
+1479|Telemon Heavy Dreadnought|1|This model’s Dual Caestus Fists and 2 Twin Neutronium Cascade Projectors can be replaced with one of the following: • 1 Adrathic Desolator, 1 Caestus Fist and 1 Twin Neutronium Cascade Projectors • 1 Arachnus Storm Cannon, 1 Caestus Fist and 1 Twin Neutronium Cascade Projectors • 1 Caestus Fist, 1 Iliastus Accelerator Culverin and 1 Twin Neutronium Cascade Projectors
 1481|Armiger Helverin|1|This model’s Questoris heavy stubber can be replaced with 1 meltagun.
 1482|Armiger Warglaive|1|This model’s Questoris heavy stubber can be replaced with 1 meltagun.
 1483|Knight Preceptor|1|This model’s Questoris multi-laser can be replaced with one of the following • 1 meltagun • 1 Questoris heavy stubber
@@ -1050,15 +1049,7 @@
 1526|Secutarii Peltasts|3|1 Secutarii Peltast can be equipped with one of the following: • 1 enhanced data-tether • 1 omnispex
 1533|Terrax-pattern Termite|1|This model’s 2 combi-bolters can be replaced with one of the following • 2 heavy flamers • 2 twin volkite chargers
 1553|Ministorum Priest|1|This model’s zealot’s vindictor can be replaced with 1 holy pistol and 1 power weapon.
-1557|Contemptor-galatus Dreadnought|1|None
-1558|Aquilon Custodians|1|Any number of models can each have their lastrum storm bolter replaced with one of the following: • 1 infernus firepike • 1 twin adrathic destructor
-1558|Aquilon Custodians|2|Any number of models can each have their solerite power gauntlet replaced with 1 solerite power talon.
-1559|Custodian Guard With Adrasite And Pyrithite Spears|1|Any number of models can each have their adrasite spear replaced with 1 pyrithite spear.
-1560|Agamatus Custodians|1|Any number of models can each have their lastrum bolt cannon replaced with one of the following: • 1 adrathic devastator • 1 twin las-pulsar
-1561|Venatari Custodians|1|Any number of models can each have their Venatari lance replaced with 1 kinetic destroyer and 1 tarsus buckler.
-1562|Pallas Grav-attack|1|None
-1563|Sagittarum Custodians|1|None
-1564|Orion Assault Dropship|1|None
+1562|Pallas Grav-Attack|1|This model’s Twin Arachnus Blaze Cannon can be replaced with 1 Twin Iliastus Accelerator Fusil.
 1569|Sanctus|1|This model’s Sanctus bio-dagger can be replaced with 1 cult sniper rifle and 1 close combat weapon.
 1573|Achilles Ridgerunners|1|Any number of models can each have their heavy mining laser replaced with one of the following: • 1 achilles missile launcher • 1 heavy mortar
 1573|Achilles Ridgerunners|2|Any number of models can each have their flare launcher replaced with one of the following: • 1 spotter • 1 survey augur
@@ -1102,7 +1093,6 @@
 1666|Falchion|3|This model's Twin Heavy Bolter can be replaced with 1 Twin Heavy Flamer.
 1668|Eliminator Squad|1|The Eliminator Sergeant can have their Bolt Sniper Rifle replaced with one of the following: • 1 Instigator Bolt Carbine • 1 Las Fusil
 1668|Eliminator Squad|2|All Eliminator models in this unit can each have their Bolt Sniper Rifle replaced with 1 Las Fusil.
-1680|Ares Gunship|1|None
 1822|X-101|1|None
 1991|Terrax-pattern Termite|1|This model's 2 Combi-weapons can be replaced with one of the following: 2 Heavy Flamers, 2 Twin Volkite Chargers
 1994|Carnodon|1|This model’s Carnodon twin autocannon can be replaced with one of the following: • 1 Carnodon twin lascannon • 1 Carnodon twin multi-laser • 1 volkite culverin
@@ -1175,9 +1165,8 @@
 2507|Sisters Novitiate Squad|3|1 Sister Novitiate’s autogun can be replaced with 1 simulacrum imperialis.
 2507|Sisters Novitiate Squad|4|Up to 2 Sisters Novitiate can each have their autogun replaced with 1 Ministorum flamer.
 2507|Sisters Novitiate Squad|5|Any number of Sisters Novitiate can each have their autogun and close combat weapon replaced with 1 Novitiate melee weapons.
-2520|Knight-centura|1|This model’s executioner greatblade can be replaced with one of the following: • 1 master-crafted boltgun and 1 close combat weapon • 1 Witchseeker flamer and 1 close combat weapon
-2523|Witchseekers|1|None
-2524|Anathema Psykana Rhino|1|This model can be equipped with 1 hunter-killer missile.
+2520|Knight-Centura|1|This model’s Executioner Greatblade can be replaced with one of the following: • 1 Master-crafted Boltgun and 1 Gun Stock • 1 Master-crafted Flamer and 1 Gun Stock
+2524|Anathema Psykana Rhino|1|This model can be equipped with 1 Hunter-killer Missile.
 2528|Winged Hive Tyrant|1|This model’s monstrous bonesword and lash whip can be replaced with one of the following: • 1 heavy venom cannon • 1 stranglethorn cannon • 1 monstrous scything talons
 2530|Lieutenant In Phobos Armour|1|This model’s Special-issue Bolt Pistol can be replaced with 1 Master-crafted Bolt Carbine.
 2531|Corsair Voidreavers|1|The Voidreaver Felarch’s shuriken pistol can be replaced with one of the following: • 1 neuro disruptor • 1 shuriken rifle
@@ -1353,12 +1342,9 @@
 2692|Tyranid Warriors With Ranged Bio-weapons|2|For every 3 models in this unit, 1 model’s devourer can be replaced with 1 barbed strangler.
 2692|Tyranid Warriors With Ranged Bio-weapons|3|For every 3 models in this unit, 1 model’s devourer can be replaced with 1 venom cannon.
 2694|Winged Tyranid Prime|1|None
-2700|Astraeus|1|This model's 2 Astareus Las-rippers can be replaced with 2 Plasma Eradicator - Standards.
+2700|Astraeus|1|This model's 2 Astareus Las-rippers can be replaced with 2 Plasma Eradicator.
 2700|Astraeus|2|This model can be equipped with 1 Ironhail Heavy Stubber
 2700|Astraeus|3|This model's Twin Heavy Bolter can be replaced with 1 Twin Lascannon.
-2700|Astraeus|4|This model’s 2 Astraeus las-rippers can be replaced with 2 plasma eradicators.
-2700|Astraeus|5|This model’s twin heavy bolter can be replaced with 1 twin lascannon.
-2700|Astraeus|6|This model can be equipped with 1 ironhail heavy stubber.
 2702|Captain on Bike|1|This model’s Heavy Bolt Pistol can be replaced with 1 Plasma Pistol.
 2702|Captain on Bike|2|This model’s Master-crafted Power Weapon can be replaced with 1 Thunder Hammer.
 2703|Centurion Assault Squad|1|Any number of models can each have their Centurion Bolters replaced with 1 Centurion Assault Launcher
@@ -1491,7 +1477,7 @@
 2791|Repulsor|2|This model can be equipped with 1 Multi-melta
 2791|Repulsor|3|This model's Heavy onslaught gatling cannon can be replaced with 1 Las-talon.
 2793|Castellan|1|This model's Combi-weapon can be replaced with 1 Heavy Bolt Pistol.
-2793|Castellan|2|This model's Master-crafted Power Weapon can be replaced with 1 Astartes Chainsword.
+2793|Castellan|2|This model's Master-crafted Power Weapon can be replaced with 1 Chainsword.
 2796|Marshal|1|This model's Plasma Pistol can be replaced with 1 Combi-weapon.
 2798|Sword Brethren Squad|1|For every 4 models in this unit, up to 2 models can each have their Heavy Bolt Pistol replaced with 1 Hand Flamer.
 2798|Sword Brethren Squad|2|Any number of models can each have their Chainsword replaced with 1 Master-crafted Power Weapon.
@@ -1546,70 +1532,6 @@
 3600|Sorcerer On Palanquin Of Nurgle|1|This model’s bolt pistol can be replaced with one of the following: • 1 plasma pistol • 1 combi-bolter • 1 combi-weapon • 1 accursed weapon • 1 Astartes chainsword • 1 power fist
 3601|Hell Blade|1|This model’s 2 twin autocannons can be replaced with 2 twin lascannons.
 3602|Hell Talon|1|This model’s autocannon can be replaced with 1 havoc launcher.
-3603|Terrax-pattern Termite|1|This model's 2 Combi-weapons can be replaced with one of the following: 2 Heavy Flamers, 2 Twin Volkite Chargers
-3604|Terrax-pattern Termite|1|This model's 2 Combi-weapons can be replaced with one of the following: 2 Heavy Flamers, 2 Twin Volkite Chargers
-3605|Terrax-pattern Termite|1|This model's 2 Combi-weapons can be replaced with one of the following: 2 Heavy Flamers, 2 Twin Volkite Chargers
-3606|Terrax-pattern Termite|1|This model's 2 Combi-weapons can be replaced with one of the following: 2 Heavy Flamers, 2 Twin Volkite Chargers
-3627|Cerberus|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3627|Cerberus|2|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3628|Cerberus|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3628|Cerberus|2|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3629|Cerberus|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3629|Cerberus|2|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3630|Cerberus|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3630|Cerberus|2|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3631|Kratos|1|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Autocannons, 2 Lascannonss, 2 Volkite Calivers
-3631|Kratos|2|This model's Kratos Battle Cannon can be replaced with one of the following: 1 Melta Blast-gun, 1 Volkite Cardanelle
-3631|Kratos|3|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Heavy Flamers, 2 Lascannonss, 2 Volkite Culverins
-3631|Kratos|4|This model can be equipped with one of the following: 1 Combi-weapon, 1 Havoc Launcher, 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Twin Boltgun
-3631|Kratos|5|This model can be equipped with 1 Hunter-killer Missile
-3632|Kratos|1|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Autocannons, 2 Lascannonss, 2 Volkite Calivers
-3632|Kratos|2|This model's Kratos Battle Cannon can be replaced with one of the following: 1 Melta Blast-gun, 1 Volkite Cardanelle
-3632|Kratos|3|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Heavy Flamers, 2 Lascannonss, 2 Volkite Culverins
-3632|Kratos|4|This model can be equipped with one of the following: 1 Combi-weapon, 1 Havoc Launcher, 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Twin Boltgun
-3632|Kratos|5|This model can be equipped with 1 Hunter-killer Missile
-3633|Kratos|1|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Autocannons, 2 Lascannonss, 2 Volkite Calivers
-3633|Kratos|2|This model's Kratos Battle Cannon can be replaced with one of the following: 1 Melta Blast-gun, 1 Volkite Cardanelle
-3633|Kratos|3|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Heavy Flamers, 2 Lascannonss, 2 Volkite Culverins
-3633|Kratos|4|This model can be equipped with one of the following: 1 Combi-weapon, 1 Havoc Launcher, 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Twin Boltgun
-3633|Kratos|5|This model can be equipped with 1 Hunter-killer Missile
-3634|Kratos|1|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Autocannons, 2 Lascannonss, 2 Volkite Calivers
-3634|Kratos|2|This model's Kratos Battle Cannon can be replaced with one of the following: 1 Melta Blast-gun, 1 Volkite Cardanelle
-3634|Kratos|3|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Heavy Flamers, 2 Lascannonss, 2 Volkite Culverins
-3634|Kratos|4|This model can be equipped with one of the following: 1 Combi-weapon, 1 Havoc Launcher, 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Twin Boltgun
-3634|Kratos|5|This model can be equipped with 1 Hunter-killer Missile
-3643|Mastodon|1|This model's 2 Heavy Flamers can be replaced with one of the following: 2 Heavy Bolters, 2 Lascannons, 2 Volkite Culverins
-3643|Mastodon|2|This model's 2 Lascannons can be replaced with one of the following: 2 Heavy Bolters, 2 Heavy Flamers, 2 Volkite Culverins
-3644|Mastodon|1|This model's 2 Heavy Flamers can be replaced with one of the following: 2 Heavy Bolters, 2 Lascannons, 2 Volkite Culverins
-3644|Mastodon|2|This model's 2 Lascannons can be replaced with one of the following: 2 Heavy Bolters, 2 Heavy Flamers, 2 Volkite Culverins
-3645|Mastodon|1|This model's 2 Heavy Flamers can be replaced with one of the following: 2 Heavy Bolters, 2 Lascannons, 2 Volkite Culverins
-3645|Mastodon|2|This model's 2 Lascannons can be replaced with one of the following: 2 Heavy Bolters, 2 Heavy Flamers, 2 Volkite Culverins
-3646|Mastodon|1|This model's 2 Heavy Flamers can be replaced with one of the following: 2 Heavy Bolters, 2 Lascannons, 2 Volkite Culverins
-3646|Mastodon|2|This model's 2 Lascannons can be replaced with one of the following: 2 Heavy Bolters, 2 Heavy Flamers, 2 Volkite Culverins
-3667|Rapier Carrier|1|This model's Quad Heavy Bolter can be replaced with one of the following: 1 Graviton Cannon, 1 Laser Destroyer, 1 Quad Launcher
-3668|Rapier Carrier|1|This model's Quad Heavy Bolter can be replaced with one of the following: 1 Graviton Cannon, 1 Laser Destroyer, 1 Quad Launcher
-3669|Rapier Carrier|1|This model's Quad Heavy Bolter can be replaced with one of the following: 1 Graviton Cannon, 1 Laser Destroyer, 1 Quad Launcher
-3670|Rapier Carrier|1|This model's Quad Heavy Bolter can be replaced with one of the following: 1 Graviton Cannon, 1 Laser Destroyer, 1 Quad Launcher
-3679|Typhon|1|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3679|Typhon|2|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3680|Typhon|1|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3680|Typhon|2|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3681|Typhon|1|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3681|Typhon|2|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3682|Typhon|1|This model can be equipped with one of the following: 2 Heavy Bolters, 2 Lascannons
-3682|Typhon|2|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3687|Falchion|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3687|Falchion|2|This model's 2 Quad Lascannons can be replaced with 2 Laser Destroyers.
-3687|Falchion|3|This model's Twin Heavy Bolter can be replaced with 1 Twin Heavy Flamer.
-3688|Falchion|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3688|Falchion|2|This model's 2 Quad Lascannons can be replaced with 2 Laser Destroyers.
-3688|Falchion|3|This model's Twin Heavy Bolter can be replaced with 1 Twin Heavy Flamer.
-3689|Falchion|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3689|Falchion|2|This model's 2 Quad Lascannons can be replaced with 2 Laser Destroyers.
-3689|Falchion|3|This model's Twin Heavy Bolter can be replaced with 1 Twin Heavy Flamer.
-3690|Falchion|1|This model can be equipped with one of the following: 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Storm Bolter
-3690|Falchion|2|This model's 2 Quad Lascannons can be replaced with 2 Laser Destroyers.
-3690|Falchion|3|This model's Twin Heavy Bolter can be replaced with 1 Twin Heavy Flamer.
 3695|Sydonian Skatros|1|This model’s radium jezzail can be replaced with 1 Skatros transuranic arquebus.
 3699|Crisis Sunforge Battlesuits|1|Any number of models can be equipped with up to two of the following, but cannot take duplicates: • 1 gun drone • 1 marker drone • 1 shield drone
 3700|Crisis Fireknife Battlesuits|1|Any number of models can each have their plasma rifle replaced with 1 missile pod.
@@ -1797,8 +1719,8 @@
 3889|Krieg Command Squad|5|1 Veteran Guardsman not equipped with alchemyk counteragents can replace its laspistol with one of the following: • 1 bolt pistol • 1 plasma pistol
 3891|Catachan Command Squad|1|Any number of Veteran Guardsmen can each have their lasgun replaced with one of the following*: • 1 flamer • 1 grenade launcher • 1 heavy flamer • 1 meltagun • 1 plasma gun • 1 sniper rifle
 3891|Catachan Command Squad|2|* You cannot select the same weapon from this list more than once per unit.
-3891|Catachan Command Squad|3|Veteran Guardsman equipped with a lasgun can be equipped with 1 master vox.**
-3891|Catachan Command Squad|4|Veteran Guardsman equipped with a lasgun can be equipped 1 medi-pack.**
+3891|Catachan Command Squad|3|1 Veteran Guardsman equipped with a lasgun can be equipped with 1 master vox.**
+3891|Catachan Command Squad|4|1 Veteran Guardsman equipped with a lasgun can be equipped 1 medi-pack.**
 3891|Catachan Command Squad|5|1 Veteran Guardsman equipped with a lasgun can be equipped with 1 regimental standard.**
 3891|Catachan Command Squad|6|** A model can only take one of these options.
 3891|Catachan Command Squad|7|The Catachan Commander’s laspistol can be replaced with one of the following: • 1 bolt pistol • 1 plasma pistol
@@ -1845,8 +1767,8 @@
 3939|Cadian Command Squad|5|The Cadian Commander’s chainsword can be replaced with one of the following: • 1 power fist • 1 power weapon
 3940|Catachan Command Squad|1|Any number of Veteran Guardsmen can each have their lasgun replaced with one of the following*: • 1 flamer • 1 grenade launcher • 1 heavy flamer • 1 meltagun • 1 plasma gun • 1 sniper rifle
 3940|Catachan Command Squad|2|* You cannot select the same weapon from this list more than once per unit.
-3940|Catachan Command Squad|3|Veteran Guardsman equipped with a lasgun can be equipped with 1 master vox.**
-3940|Catachan Command Squad|4|Veteran Guardsman equipped with a lasgun can be equipped 1 medi-pack.**
+3940|Catachan Command Squad|3|1 Veteran Guardsman equipped with a lasgun can be equipped with 1 master vox.**
+3940|Catachan Command Squad|4|1 Veteran Guardsman equipped with a lasgun can be equipped 1 medi-pack.**
 3940|Catachan Command Squad|5|1 Veteran Guardsman equipped with a lasgun can be equipped with 1 regimental standard.**
 3940|Catachan Command Squad|6|** A model can only take one of these options.
 3940|Catachan Command Squad|7|The Catachan Commander’s laspistol can be replaced with one of the following: • 1 bolt pistol • 1 plasma pistol
@@ -2072,7 +1994,7 @@
 4035|Valdor|1|This model’s autocannon can be replaced with one of the following: • 1 heavy bolter • 1 heavy flamer • 1 lascannon
 4035|Valdor|2|This model can be equipped with 1 hunter-killer missile.
 4035|Valdor|3|This model can be equipped with one of the following: • 1 heavy stubber • 1 storm bolter
-4036|Chaos Lord|1|This model’s daemon hammer can be replaced with one of the following: • 1 accursed weapon • 1 Astartes chainsword
+4036|Chaos Lord|1|This model’s daemon hammer can be replaced with one of the following: • 1 accursed weapon • 1 astartes chainsword
 4036|Chaos Lord|2|This model’s plasma pistol can be replaced with 1 power fist.
 4037|Chaos Lord In Terminator Armour|1|This model’s combi-bolter can be replaced with 1 combi-weapon.
 4037|Chaos Lord In Terminator Armour|2|This model’s exalted weapon can be replaced with one of the following: • 1 chainfist • 1 power fist
@@ -2275,11 +2197,10 @@
 4176|Canoptek Macrocytes|2|1 model’s gauss scalpel or tesla caster can be replaced with 1 atomiser beam and 1 nanoscarab projector.
 4176|Canoptek Macrocytes|3|1 model’s gauss scalpel or tesla caster can be replaced with 1 accelerator mandible.
 4177|Canoptek Tomb Crawlers|1|1 model’s twin gauss reaper can be replaced with 1 transdimensional isolator.
-4182|Wolf Scouts|1|1 model equipped with 1 Plasma Pistol can be equipped with 1 Haywire Mine
-4182|Wolf Scouts|2|1 Wolf Scout’s plasma pistol and combat blade can be replaced with 1 bolt pistol, 1 Thunderclap and 1 runic stave.
-4182|Wolf Scouts|3|For every 12 models in this unit, 1 Wolf Scout model can have their Plasma Pistol replaced with 1 Instigator Bolt Carbine.
+4182|Wolf Scouts|1|1 Wolf Scout model can have their Plasma Pistol and Combat Knife replaced with one of the following: 1 Bolt Pistol, 1 Runic Stave, 1 Thunderclap
+4182|Wolf Scouts|2|For every 12 models in this unit, 1 Wolf Scout model can have their Plasma Pistol replaced with 1 Instigator Bolt Carbine.
+4182|Wolf Scouts|3|1 model equipped with 1 Plasma Pistol can be equipped with 1 Haywire Mine
 4182|Wolf Scouts|4|1 Wolf Scout model can have their Plasma Pistol replaced with 1 Plasma Gun.
-4182|Wolf Scouts|5|1 Wolf Scout model can have their Plasma Pistol and Combat Knife replaced with one of the following: 1 Bolt Pistol, 1 Runic Stave, 1 Thunderclap
 4189|Celestian Insidiants|1|The Celestian Insidiant Superior’s condemnor bolt pistol can be replaced with 1 inferno pistol.
 4189|Celestian Insidiants|2|Up to 2 Celestian Insidiants can each have their condemnor bolt pistol replaced with 1 Ministorum hand flamer.
 4189|Celestian Insidiants|3|Up to 2 Celestian Insidiants can each have their condemnor bolt pistol and null mace replaced with 1 blessed sword.
@@ -2354,3 +2275,22 @@
 4245|Sicaran|4|This model's Herakles-pattern Autocannon can be replaced with one of the following: 1 Arcus Multi-launcher, 1 Omega Plasma Array, 1 Punisher Rotary Cannon, 1 Venator Neutron Laser
 4247|Invader ATVs|1|All models in this unit can each have their Onslaught Gatling Cannon replaced with 1 Multi-melta.
 4249|Eradicator Squad with Melta Rifles|1|For every 3 models in this unit, 1 Eradicator model can have their Melta Rifle replaced with 1 Multi-melta.
+4251|Custodian Guard Sodality|1|1 model can be equipped with 1 Vexilla.
+4255|Sentinel Guard Sodality|1|1 model can be equipped with 1 Vexilla.
+4257|Gyrfalcon Jetbike Sodality|1|All models in this unit can each have their Lastrum Bolt Cannon replaced with one of the following: • 1 Adrathic Devastator • 1 Arachnus Volley Cannon • 1 Twin Corvae Las-pulser
+4259|Aquilon Terminators with Solarite Power Talons|1|All models in this unit can each have their Lastrum Storm Bolter replaced with 1 Infernus Firepike.
+4261|Caladius Annihilator Grav-Tank|1|This model’s Twin Lastrum Bolt Cannon can be replaced with 1 Twin Neutronium Cascade Projectors.
+4264|Valkyrie|1|This model’s multi-laser can be replaced with 1 lascannon.
+4264|Valkyrie|2|This model’s hellstrike missiles can be replaced with 2 multiple rocket pods.
+4264|Valkyrie|3|This model can be equipped with 2 heavy bolters.
+4265|Cadian Recon Squad|1|One Recon Trooper can replace their lasgun with 1 autostubber.
+4265|Cadian Recon Squad|2|One Recon Trooper can replace their lasgun with one of the following: • 1 plasma gun • 1 meltagun
+4265|Cadian Recon Squad|3|Up to one Recon Trooper can replace their lasgun with 1 long-las.
+4265|Cadian Recon Squad|4|One Recon Trooper equipped with 1 lasgun can be equipped with 1 vox-caster and 1 vox-relay beacon (that model’s lasgun cannot be replaced).
+4265|Cadian Recon Squad|5|You can select one of the following options: • Up to one Recon Trooper can replace their lasgun with 1 long-las. • Up to two Recon Troopers each equipped with a lasgun can form a weapons team. If they do, one model’s lasgun is replaced with 1 laspistol, and one model’s lasgun is replaced with 1 missile launcher and 1 laspistol.
+4266|Aquila Lander|1|This model’s heavy bolter can be replaced with one of the following: • 1 autocannon • 1 multi-laser
+4267|Arvus Lighter|1|None
+4268|Valkyrie Sky Talon|1|This model’s 2 hellstrike missiles can be replaced with 2 multiple rocket pods.
+4269|Vendetta Gunship|1|2 of this model’s Vendetta twin lascannons can be replaced with 1 Vendetta hellstrike rack.
+4269|Vendetta Gunship|2|This model can be equipped with 2 heavy bolters.
+4270|Vulture Gunship|1|This model’s 2 multiple rocket pods and Vulture hellstrike rack can be replaced with 2 Vulture gatling cannons.

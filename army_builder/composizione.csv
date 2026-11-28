@@ -552,9 +552,8 @@
 875|Inquisitor Karamazov|1|1 Inquisitor Karamazov – EPIC HERO|||
 876|Inquisitor Coteaz|1|1 Inquisitor Coteaz – EPIC HERO|||
 877|Inquisitor|1|1 Inquisitor|||
-882|Custodian Guard|1|4-5 Custodian Guard|||
-883|Venerable Contemptor Dreadnought|1|1 Venerable Contemptor Dreadnought|||
-884|Venerable Land Raider|1|1 Venerable Land Raider|||
+883|Venerable Contemptor Dreadnought|1|1 Venerable Contemptor Dreadnought model|Venerable Contemptor Dreadnought|1|1
+884|Venerable Land Raider|1|1 Venerable Land Raider model|Venerable Land Raider|1|1
 889|Primaris Psyker|1|1 Primaris Psyker|||
 894|Crusaders|1|2-4 Crusaders|||
 895|Death Cult Assassins|1|2-4 Death Cult Assassins|||
@@ -665,7 +664,7 @@
 1048|Chaos Spawn|1|2 Chaos Spawn|||
 1049|Chaos Land Raider|1|1 Chaos Land Raider|||
 1050|Chaos Predator Annihilator|1|1 Chaos Predator Annihilator|||
-1052|Daemon Prince of Nurgle|1|1 Daemon Prince of Nurgle|||
+1052|Daemon Prince of Nurgle|1|1 Death Guard Daemon Prince|||
 1053|Typhus|1|1 Typhus – EPIC HERO|||
 1054|Lord of Contagion|1|1 Lord of Contagion|||
 1055|Malignant Plaguecaster|1|1 Malignant Plaguecaster|||
@@ -798,18 +797,18 @@
 1398|Ogryn Bodyguard|1|1 Ogryn Bodyguard|||
 1400|Bonesinger|1|1 Bonesinger|||
 1406|Sly Marbo|1|1 Sly Marbo – EPIC HERO|||
-1446|Trajann Valoris|1|1 Trajann Valoris – EPIC HERO|||
-1447|Shield-captain|1|1 Shield-Captain|||
-1448|Shield-captain In Allarus Terminator Armour|1|1 Shield-Captain in Allarus Terminator Armour|||
-1449|Shield-captain On Dawneagle Jetbike|1|1 Shield-Captain on Dawneagle Jetbike|||
-1450|Custodian Wardens|1|4-5 Custodian Wardens|||
-1453|Allarus Custodians|1|2-6 Allarus Custodians|||
-1454|Vertus Praetors|1|2-3 Vertus Praetors|||
+1446|Trajann Valoris|1|1 Trajann Valoris model|Trajann Valoris|1|1
+1447|Shield-Captain|1|1 Shield-Captain model|Shield-Captain|1|1
+1448|Shield-Captain in Allarus Terminator Armour|1|1 Shield-Captain in Allarus Terminator Armour model|Shield-Captain in Allarus Terminator Armour|1|1
+1449|Shield-Captain on Dawneagle Jetbike|1|1 Shield-Captain on Dawneagle Jetbike model|Shield-Captain on Dawneagle Jetbike|1|1
+1450|Custodian Wardens|1|2-3 Custodian Warden models|Custodian Warden|2|3
+1453|Allarus Custodians|1|2-3 Allarus Custodian models|Allarus Custodian|2|3
+1454|Vertus Praetors|1|2-3 Vertus Praetor models|Vertus Praetor|2|3
 1455|Bloodmaster|1|1 Bloodmaster|||
 1456|Skullmaster|1|1 Skullmaster|||
-1458|Contemptor-achillus Dreadnought|1|1 Contemptor-Achillus Dreadnought|||
-1460|Caladius Grav-tank|1|1 Caladius Grav-tank|||
-1461|Coronus Grav-carrier|1|1 Coronus Grav-carrier|||
+1458|Contemptor-Achillus Dreadnought|1|1 Contemptor-Achillus Dreadnought model|Contemptor-Achillus Dreadnought|1|1
+1460|Caladius Grav-Tank|1|1 Caladius Grav-tank model|Caladius Grav-tank|1|1
+1461|Coronus Grav-Carrier|1|1 Coronus Grav-carrier model|Coronus Grav-carrier|1|1
 1462|Changecaster|1|1 Changecaster|||
 1463|Fateskimmer|1|1 Fateskimmer|||
 1464|Fluxmaster|1|1 Fluxmaster|||
@@ -825,7 +824,7 @@
 1476|Mutalith Vortex Beast|1|1 Mutalith Vortex Beast|||
 1477|Commander In Crisis Battlesuit|1|1 Commander in Crisis Battlesuit|||
 1478|Commander In Enforcer Battlesuit|1|1 Commander in Enforcer Battlesuit|||
-1479|Telemon Heavy Dreadnought|1|1 Telemon Heavy Dreadnought|||
+1479|Telemon Heavy Dreadnought|1|1 Telemon Heavy Dreadnought model|Telemon Heavy Dreadnought|1|1
 1481|Armiger Helverin|1|1 Armiger Helverin|||
 1482|Armiger Warglaive|1|1 Armiger Warglaive|||
 1483|Knight Preceptor|1|1 Knight Preceptor|||
@@ -841,16 +840,11 @@
 1537|Deffkilla Wartrike|1|1 Deffkilla Wartrike model|Deffkilla Wartrike|1|1
 1545|Mekboy Workshop|1|1 Mekboy Workshop model|Mekboy Workshop|1|1
 1546|Abominant|1|1 Abominant|||
-1553|Ministorum Priest|1|1 Preacher|||
+1553|Ministorum Priest|1|1 Ministorum Priest|||
 1556|Haarken Worldclaimer|1|1 Haarken Worldclaimer – EPIC HERO|||
-1557|Contemptor-galatus Dreadnought|1|1 Contemptor-Galatus Dreadnought|||
-1558|Aquilon Custodians|1|3-6 Aquilon Custodians|||
-1559|Custodian Guard With Adrasite And Pyrithite Spears|1|5 Custodian Guard with Adrasite and Pyrithite Spears|||
-1560|Agamatus Custodians|1|3-6 Agamatus Custodians|||
-1561|Venatari Custodians|1|3-6 Venatari Custodians|||
-1562|Pallas Grav-attack|1|1 Pallas Grav-attack|||
-1563|Sagittarum Custodians|1|5 Sagittarum Custodians|||
-1564|Orion Assault Dropship|1|1 Orion Assault Dropship|||
+1557|Contemptor-Galatus Dreadnought|1|1 Contemptor-Galatus Dreadnought model|Contemptor-Galatus Dreadnought|1|1
+1562|Pallas Grav-Attack|1|1 Pallas Grav-attack model|Pallas Grav-attack|1|1
+1564|Orion Assault Dropship|1|1 Orion Assault Dropship model|Orion Assault Dropship|1|1
 1565|Jackal Alphus|1|1 Jackal Alphus|||
 1567|Clamavus|1|1 Clamavus|||
 1568|Locus|1|1 Locus|||
@@ -899,7 +893,7 @@
 1667|Gladiator Reaper|1|1 Gladiator Reaper model|Gladiator Reaper|1|1
 1668|Eliminator Squad|1|1 Eliminator Sergeant model|Eliminator Sergeant|1|1
 1668|Eliminator Squad|2|2 Eliminator models|Eliminator|2|2
-1680|Ares Gunship|1|1 Ares Gunship|||
+1680|Ares Gunship|1|1 Ares Gunship model|Ares Gunship|1|1
 1822|X-101|1|1 X-101 – EPIC HERO|||
 1825|Gladiator Valiant|1|1 Gladiator Valiant model|Gladiator Valiant|1|1
 1991|Terrax-pattern Termite|1|1 Terrax-pattern Termite model|Terrax-pattern Termite|1|1
@@ -923,8 +917,8 @@
 2085|Archaeopter Transvector|1|1 Archaeopter Transvector|||
 2086|Archaeopter Stratoraptor|1|1 Archaeopter Stratoraptor|||
 2087|Archaeopter Fusilave|1|1 Archaeopter Fusilave|||
-2088|Aleya|1|1 Aleya – EPIC HERO|||
-2090|Inquisitor Draxus|1|1 Inquisitor Draxus – EPIC HERO|||
+2088|Aleya|1|1 Aleya model|Aleya|1|1
+2090|Inquisitor Draxus|1|1 Lord Inquisitor Kyria Draxus – EPIC HERO|||
 2092|Illuminor Szeras|1|1 Illuminor Szeras – EPIC HERO|||
 2098|Hellblaster Squad|1|1 Hellblaster Sergeant model|Hellblaster Sergeant|1|1
 2098|Hellblaster Squad|2|4-9 Hellblaster models|Hellblaster|4|9
@@ -990,7 +984,7 @@
 2483|Paragon Warsuits|1|1 Paragon Superior|||
 2483|Paragon Warsuits|2|2 Paragons|||
 2484|Castigator|1|1 Castigator|||
-2485|Gaunt’s Ghosts|1|1 Ibram Gaunt|||
+2485|Gaunt’s Ghosts|1|1 Ibram Gaunt – EPIC HERO|||
 2485|Gaunt’s Ghosts|2|5 Tanith Ghosts|||
 2488|Zodgrod Wortsnagga|1|1 Zodgrod Wortsnagga model|Zodgrod Wortsnagga|1|1
 2489|Beastboss|1|1 Beastboss model|Beastboss|1|1
@@ -1011,16 +1005,10 @@
 2509|Voidsmen-at-arms|1|1 Voidmaster|||
 2509|Voidsmen-at-arms|2|4 Voidsmen|||
 2509|Voidsmen-at-arms|3|1 Canid|||
-2518|Blade Champion|1|1 Blade Champion|||
-2519|Valerian|1|1 Valerian – EPIC HERO|||
-2520|Knight-centura|1|1 Knight-Centura|||
-2521|Prosecutors|1|1 Prosecutor Sister Superior|||
-2521|Prosecutors|2|3-9 Prosecutors|||
-2522|Vigilators|1|1 Vigilator Sister Superior|||
-2522|Vigilators|2|3-9 Vigilators|||
-2523|Witchseekers|1|1 Witchseeker Sister Superior|||
-2523|Witchseekers|2|3-9 Witchseekers|||
-2524|Anathema Psykana Rhino|1|1 Anathema Psykana Rhino|||
+2518|Blade Champion|1|1 Blade Champion model|Blade Champion|1|1
+2519|Valerian|1|1 Valerian model|Valerian|1|1
+2520|Knight-Centura|1|1 Knight-Centura model|Knight-Centura|1|1
+2524|Anathema Psykana Rhino|1|1 Anathema Psykana Rhino model|Anathema Psykana Rhino|1|1
 2525|Reductus Saboteur|1|1 Reductus Saboteur|||
 2528|Winged Hive Tyrant|1|1 Winged Hive Tyrant|||
 2529|Parasite Of Mortrex|1|1 Parasite of Mortrex|||
@@ -1119,7 +1107,7 @@
 2622|Khârn The Betrayer|1|1 Khârn the Betrayer – EPIC HERO|||
 2623|Lord Invocatus|1|1 Lord Invocatus – EPIC HERO|||
 2624|Daemon Prince of Khorne|1|1 Daemon Prince of Khorne|||
-2625|Lord on Juggernaut|1|1 Lord on Juggernaut|||
+2625|Lord on Juggernaut|1|1 World Eaters Lord on Juggernaut|||
 2626|Master of Executions|1|1 Master of Executions|||
 2627|Khorne Berzerkers|1|1 Khorne Berzerker Champion|||
 2627|Khorne Berzerkers|2|9-19 Khorne Berzerkers|||
@@ -1140,7 +1128,7 @@
 2638|Forgefiend|1|1 Forgefiend|||
 2639|Maulerfiend|1|1 Maulerfiend|||
 2640|Chaos Rhino|1|1 Chaos Rhino|||
-2641|Heldrake|1|1 Heldrake|||
+2641|Heldrake|1|1 Chaos Heldrake|||
 2642|Khorne Lord of Skulls|1|1 Khorne Lord of Skulls|||
 2677|Ancient In Terminator Armour|1|1 Ancient in Terminator Armour model|Ancient in Terminator Armour|1|1
 2679|Vashtorr The Arkifane|1|1 Vashtorr the Arkifane – EPIC HERO|||
@@ -1301,34 +1289,6 @@
 3600|Sorcerer On Palanquin Of Nurgle|1|1 Sorcerer on Palanquin of Nurgle|||
 3601|Hell Blade|1|1 Hell Blade|||
 3602|Hell Talon|1|1 Hell Talon|||
-3603|Terrax-pattern Termite|1|1 Terrax-pattern Termite model|Terrax-pattern Termite|1|1
-3604|Terrax-pattern Termite|1|1 Terrax-pattern Termite model|Terrax-pattern Termite|1|1
-3605|Terrax-pattern Termite|1|1 Terrax-pattern Termite model|Terrax-pattern Termite|1|1
-3606|Terrax-pattern Termite|1|1 Terrax-pattern Termite model|Terrax-pattern Termite|1|1
-3627|Cerberus|1|1 Cerberus model|Cerberus|1|1
-3628|Cerberus|1|1 Cerberus model|Cerberus|1|1
-3629|Cerberus|1|1 Cerberus model|Cerberus|1|1
-3630|Cerberus|1|1 Cerberus model|Cerberus|1|1
-3631|Kratos|1|1 Kratos model|Kratos|1|1
-3632|Kratos|1|1 Kratos model|Kratos|1|1
-3633|Kratos|1|1 Kratos model|Kratos|1|1
-3634|Kratos|1|1 Kratos model|Kratos|1|1
-3643|Mastodon|1|1 Mastodon model|Mastodon|1|1
-3644|Mastodon|1|1 Mastodon model|Mastodon|1|1
-3645|Mastodon|1|1 Mastodon model|Mastodon|1|1
-3646|Mastodon|1|1 Mastodon model|Mastodon|1|1
-3667|Rapier Carrier|1|1 Rapier Carrier model|Rapier Carrier|1|1
-3668|Rapier Carrier|1|1 Rapier Carrier model|Rapier Carrier|1|1
-3669|Rapier Carrier|1|1 Rapier Carrier model|Rapier Carrier|1|1
-3670|Rapier Carrier|1|1 Rapier Carrier model|Rapier Carrier|1|1
-3679|Typhon|1|1 Typhon model|Typhon|1|1
-3680|Typhon|1|1 Typhon model|Typhon|1|1
-3681|Typhon|1|1 Typhon model|Typhon|1|1
-3682|Typhon|1|1 Typhon model|Typhon|1|1
-3687|Falchion|1|1 Falchion model|Falchion|1|1
-3688|Falchion|1|1 Falchion model|Falchion|1|1
-3689|Falchion|1|1 Falchion model|Falchion|1|1
-3690|Falchion|1|1 Falchion model|Falchion|1|1
 3693|Overlord with translocation shroud|1|1 Overlord with Translocation Shroud|||
 3694|Sydonian Dragoons With Radium Jezzails|1|1-3 Sydonian Dragoons|||
 3695|Sydonian Skatros|1|1 Sydonian Skatros|||
@@ -1347,7 +1307,7 @@
 3707|Big Mek|1|1 Big Mek model|Big Mek|1|1
 3710|Hernkyn Yaegirs|1|1 Yaegir Theyn|||
 3710|Hernkyn Yaegirs|2|9 Hernkyn Yaegirs|||
-3711|Chaos Lord with Jump Pack|1|1 Chaos Lord|||
+3711|Chaos Lord with Jump Pack|1|1 Chaos Lord with Jump Pack|||
 3712|Cultist Firebrand|1|1 Cultist Firebrand|||
 3713|Cultist Mob with Firearms|1|1 Cultist Champion|||
 3713|Cultist Mob with Firearms|2|9-19 Chaos Cultists|||
@@ -1366,7 +1326,7 @@
 3817|Corvus Blackstar|1|1 Corvus Blackstar|||
 3818|Sisters of Battle Squad|1|1 Sister Superior|||
 3818|Sisters of Battle Squad|2|9 Battle Sisters|||
-3819|Sisters of Battle Immolator|1|1 Immolator|||
+3819|Sisters of Battle Immolator|1|1 Sisters of Battle Immolator|||
 3820|Inquisitorial Chimera|1|1 Inquisitorial Chimera|||
 3821|Kill Team Cassius|1|1 Chaplain Cassius – EPIC HERO|||
 3821|Kill Team Cassius|2|8 Kill Team Veterans: • Vael Donatus • Zameon Gydrael • Rodricus Grytt • Antor Delassio • Edryc Setorax • Jensus Natorian • Drenn Redblade • Ennox Sorrlock|||
@@ -1472,7 +1432,7 @@
 3890|Lord Marshal Dreir|1|1 Lord Marshal Dreir – EPIC HERO|||
 3891|Catachan Command Squad|1|1 Catachan Commander|||
 3891|Catachan Command Squad|2|4 Veteran Guardsmen|||
-3892|Rogal Dorn Commander|1|1 Rogal Dorn Tank Commander|||
+3892|Rogal Dorn Commander|1|1 Rogal Dorn Commander|||
 3893|Krieg Combat Engineers|1|1 Krieg Engineer Watchmaster|||
 3893|Krieg Combat Engineers|2|4-9 Krieg Combat Engineers|||
 3894|Catachan Heavy Weapons Squad|1|3 Heavy Weapons Teams|||
@@ -1486,7 +1446,7 @@
 3910|D-cannon Platform|1|1 D-cannon Platform|||
 3911|Shadow Weaver Platform|1|1 Shadow Weaver Platform|||
 3912|Vibro Cannon Platform|1|1 Vibro Cannon Platform|||
-3913|Wraithknight with Ghostglaive|1|1 Wraithknight with Ghostglaive|||
+3913|Wraithknight with Ghostglaive|1|1 Wraithknight|||
 3914|Ynnari Archon|1|1 Archon|||
 3915|Ynnari Succubus|1|1 Succubus|||
 3916|Ynnari Kabalite Warriors|1|1 Sybarite|||
@@ -1511,7 +1471,7 @@
 3941|Krieg Command Squad|2|5 Veteran Guardsmen|||
 3942|Leman Russ Commander|1|1 Leman Russ Commander|||
 3943|Primaris Psyker|1|1 Primaris Psyker|||
-3944|Rogal Dorn Commander|1|1 Rogal Dorn Tank Commander|||
+3944|Rogal Dorn Commander|1|1 Rogal Dorn Commander|||
 3945|Death Rider Commissar|1|1 Death Rider Commissar|||
 3946|Quartermaster Cadre Squad|1|1 Quartermaster Revenant|||
 3946|Quartermaster Cadre Squad|2|4 Medicae Servitors|||
@@ -1621,7 +1581,7 @@
 4035|Valdor|1|1 Valdor|||
 4036|Chaos Lord|1|1 Chaos Lord|||
 4037|Chaos Lord In Terminator Armour|1|1 Chaos Lord in Terminator Armour|||
-4038|Chaos Lord with Jump Pack|1|1 Chaos Lord|||
+4038|Chaos Lord with Jump Pack|1|1 Chaos Lord with Jump Pack|||
 4039|Chaos Lord On Disc Of Tzeentch|1|1 Chaos Lord on Disc of Tzeentch|||
 4040|Chaos Lord On Juggernaut|1|1 Chaos Lord on Juggernaut|||
 4041|Chaos Lord On Palanquin Of Nurgle|1|1 Chaos Lord on Palanquin of Nurgle|||
@@ -1876,7 +1836,7 @@
 4211|Hastarii Exterminators|2|4 Hastarii Exterminators|||
 4212|Hastarii Fusiliers|1|1 Hastarii Fusilier Alpha|||
 4212|Hastarii Fusiliers|2|4 Hastarii Fusiliers|||
-4213|Knight Destrier|1|1 Knight Defender|||
+4213|Knight Destrier|1|1 Knight Destrier|||
 4214|Inquisitor Kroyle|1|1 Inquisitor Kroyle – EPIC HERO|||
 4215|Intranzia Fraye|1|1 Intranzia Fraye – EPIC HERO|||
 4216|Commissar Yarrick|1|1 Commissar Yarrick – EPIC HERO|||
@@ -1906,10 +1866,32 @@
 4241|Gunwagon|1|1 Gunwagon model|Gunwagon|1|1
 4242|Nazdreg|1|1 Nazdreg model|Nazdreg|1|1
 4243|Rukkatrukk Squigbuggies|1|1-2 Rukkatrukk Squigbuggy models|Rukkatrukk Squigbuggy|1|2
-4244|Ciaphas Cain|1|1 Ciaphas Cain mode|||
+4244|Ciaphas Cain|1|1 Ciaphas Cain model|Ciaphas Cain|1|1
 4245|Sicaran|1|1 Sicaran model|Sicaran|1|1
 4246|Marneus Calgar|1|1 Marneus Calgar model|Marneus Calgar|1|1
 4247|Invader ATVs|1|1-2 Invader ATV models|Invader ATV|1|2
 4248|Kaius Konorius|1|1 Kaius Konorius model|Kaius Konorius|1|1
 4249|Eradicator Squad with Melta Rifles|1|1 Eradicator Sergeant model|Eradicator Sergeant|1|1
 4249|Eradicator Squad with Melta Rifles|2|2-5 Eradicator models|Eradicator|2|5
+4250|Custodian Guard Sodality with Adrasite Spears|1|3 Custodian Guard models|Custodian Guard|3|3
+4251|Custodian Guard Sodality|1|3 Custodian Guard models|Custodian Guard|3|3
+4252|Prosecutor Squad|1|4-10 Prosecutor models|Prosecutor|4|10
+4253|Venatari with Verutum Lances|1|3 Venatari models|Venatari|3|3
+4254|Aquilon Terminators with Solarite Power Gauntlets|1|3 Aquilon Terminator models|Aquilon Terminator|3|3
+4255|Sentinel Guard Sodality|1|3 Sentinel Guard models|Sentinel Guard|3|3
+4256|Witchseeker Squad|1|4-10 Witchseeker models|Witchseeker|4|10
+4257|Gyrfalcon Jetbike Sodality|1|2 Gyrfalcon Jetbiker models|Gyrfalcon Jetbiker|2|2
+4258|Vigilator Squad|1|4-10 Vigilator models|Vigilator|4|10
+4259|Aquilon Terminators with Solarite Power Talons|1|3 Aquilon Terminator models|Aquilon Terminator|3|3
+4260|Sagittarum Custodians Sodality|1|3 Sagittarum Custodian models|Sagittarum Custodian|3|3
+4261|Caladius Annihilator Grav-Tank|1|1 Caladius Annihilator Grav-tank model|Caladius Annihilator Grav-tank|1|1
+4262|Venatari with Kinetic Destroyers|1|3 Venatari models|Venatari|3|3
+4263|Custodian Guard Sodality with Pyrithite Spears|1|3 Custodian Guard models|Custodian Guard|3|3
+4264|Valkyrie|1|1 Valkyrie|||
+4265|Cadian Recon Squad|1|1 Recon Sergeant model|Recon Sergeant|1|1
+4265|Cadian Recon Squad|2|9 Recon Trooper models|Recon Trooper|9|9
+4266|Aquila Lander|1|1 Aquila Lander|||
+4267|Arvus Lighter|1|1 Arvus Lighter|||
+4268|Valkyrie Sky Talon|1|1 Valkyrie Sky Talon|||
+4269|Vendetta Gunship|1|1 Vendetta Gunship|||
+4270|Vulture Gunship|1|1 Vulture Gunship|||

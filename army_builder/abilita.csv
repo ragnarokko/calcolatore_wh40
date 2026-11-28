@@ -174,8 +174,8 @@
 54|Big Trakk|3||000011125|Damaged|Core|4|
 54|Big Trakk|4||000003676|Waaagh!|Faction||
 54|Big Trakk|5|||Spiked Ram|Datasheet||When this unit ends a charge move, you can select one enemy unit engaged with this unit. If you do, roll one D6: • On a 2-5, that enemy unit suffers D3 mortal wounds. • On a 6, that enemy unit suffers 3 mortal wounds.
-56|Kill Tank|1||000011125|Damaged|Core|6|
-56|Kill Tank|2||000008339|Deadly Demise|Core|D6|
+56|Kill Tank|1||000008339|Deadly Demise|Core|D6|
+56|Kill Tank|2||000011125|Damaged|Core|6|
 56|Kill Tank|3||000008334|Firing Deck|Core|12|
 56|Kill Tank|4||000003676|Waaagh!|Faction||
 56|Kill Tank|5|||Rolling Fortress|Datasheet||When an attack targets a friendly ORKS unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack.
@@ -685,13 +685,13 @@
 410|Darkstrider|6|||Jammer Array|Datasheet||"Enemy units that are set up on the battlefield from Reserves cannot be set up within 12"" of this model."
 411|Strike Team|1||000008439|For the Greater Good|Faction||
 411|Strike Team|2|||Suppression Volley|Datasheet||In your Shooting phase, after this unit has shot, select one enemy INFANTRY unit hit by one or more of those attacks. Until the start of your next turn, while this unit is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.
-411|Strike Team|3|||DS8 Support Turret|Datasheet||In your Movement phase, if this unit Remains Stationary, until the start of your next Movement phase, its Fire Warrior Shas’ui model is equipped with the support turret missile system weapon. Designer’s Note: Place a Support Turret token next to this unit to remind you.
+411|Strike Team|3|||DS8 Support Turret|Datasheet||In your Movement phase, if this unit Remains Stationary, until the start of your next turn, its Shas’ui model is equipped with the support turret weapon. Designer’s Note: Place a Support Turret token next to this unit to remind you.
 412|Breacher Team|1||000008439|For the Greater Good|Faction||
 412|Breacher Team|2|||Breach and Clear|Datasheet||Each time a model in this unit makes a ranged attack that targets an enemy unit within range of an objective marker, you can re-roll the Wound roll.
-412|Breacher Team|3|||DS8 Support Turret|Datasheet||In your Movement phase, if this unit Remains Stationary, until the start of your next Movement phase, its Fire Warrior Shas’ui model is equipped with the support turret missile system weapon. Designer’s Note: Place a Support Turret token next to this unit to remind you.
+412|Breacher Team|3|||DS8 Support Turret|Datasheet||In your Movement phase, if this unit Remains Stationary, until the start of your next turn, its Shas’ui model is equipped with the support turret weapon. Designer’s Note: Place a Support Turret token next to this unit to remind you.
 413|Kroot Carnivores|1||000008344|Scouts|Core|"7"""|
 413|Kroot Carnivores|2||000008337|Stealth|Core||
-413|Kroot Carnivores|3|||Fieldcraft|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+413|Kroot Carnivores|3|||Fieldcraft|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 413|Kroot Carnivores|4|||BODYGUARD|Special (правая колонка)||If this unit has a Starting Strength of 20, you can attach up to two Leader units to it instead of one, provided those Leaders are not duplicates (e.g. you cannot attach two WAR SHAPERS to this unit). If you do, and this unit is destroyed, the Leader units attached to it become separate units with their original Starting Strengths.
 414|Krootox Riders|1||000008344|Scouts|Core|"7"""|
 414|Krootox Riders|2|||Kroot Packmates|Datasheet||"Once per turn, in your opponent’s Shooting phase, when a friendly Kroot Infantry unit within 6"" of this unit is selected as the target of an attack, one unit from your army with this ability can use it. If it does, after that enemy unit has finished making its attacks, that unit with this ability can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target)."
@@ -903,7 +903,7 @@
 471|Tyrant Guard|1||000000705|Synapse|Faction||
 471|Tyrant Guard|2|||Guardian Organism|Datasheet||While a Character model is leading this unit, that CHARACTER has the Feel No Pain 5+ ability.
 472|Hive Guard|1||000000705|Synapse|Faction||
-472|Hive Guard|2|||Defensive Stance|Datasheet||Each time you target this unit with the Fire Overwatch Stratagem, while resolving that Stratagem, hits are scored on unmodified Hit rolls of 5+, or unmodified Hit rolls of 4+ instead if this unit is within range of an objective marker.
+472|Hive Guard|2|||Defensive Stance|Datasheet||Each time you target this unit with the Fire Overwatch Stratagem, while resolving that Stratagem, hits are scored on unmodified Hit rolls of 5+, or unmodified Hit rolls of 4+ instead if this unit is within range of an objective marker that you control.
 473|Lictor|1||000008340|Fights First|Core||
 473|Lictor|2||000008345|Infiltrators|Core||
 473|Lictor|3||000008336|Lone Operative|Core||
@@ -946,9 +946,8 @@
 484|Gargoyles|2||000000705|Synapse|Faction||
 484|Gargoyles|3|||Winged Swarm|Datasheet||"In your Shooting phase, after this unit has shot, if it is not within Engagement Range of any enemy units, it can make a Normal move of up to 6"". If it does, until the end of the turn, this unit is not eligible to declare a charge."
 485|Harpy|1||000008339|Deadly Demise|Core|D3|
-485|Harpy|2||000008342|Hover|Core||
-485|Harpy|3||000000705|Synapse|Faction||
-485|Harpy|4|||Spore Mine Cysts|Datasheet||"At the end of your opponent’s Fight phase, you can do one of the following: • Select one visible enemy unit (excluding Lone Operative units) within 24"" of this unit and roll six D6 for that unit: for each 3+, that unit suffers 1 mortal wound. • Add a new SPORE MINES unit containing D3 models to your army and set it up anywhere on the battlefield that is within 6"" of this model and more than 8"" horizontally away from all enemy units. You cannot select this option for more than one model per turn."
+485|Harpy|2||000000705|Synapse|Faction||
+485|Harpy|3|||Spore Mine Cysts|Datasheet||"At the end of your opponent’s Fight phase, you can do one of the following: • Select one visible enemy unit (excluding Lone Operative units) within 24"" of this unit and roll six D6 for that unit: for each 3+, that unit suffers 1 mortal wound. • Add a new SPORE MINES unit containing D3 models to your army and set it up anywhere on the battlefield that is within 6"" of this model and more than 8"" horizontally away from all enemy units. You cannot select this option for more than one model per turn."
 486|Hive Crone|1||000008339|Deadly Demise|Core|D3|
 486|Hive Crone|2||000000705|Synapse|Faction||
 486|Hive Crone|3|||Airborne Predator|Datasheet||Each time this model makes a ranged attack that targets a unit that can FLY, add 1 to the Hit roll.
@@ -1040,7 +1039,7 @@
 511|Acolyte Hybrids With Autopistols|4|||Cult Icon|Wargear||In your Command phase, you can return up to D3 destroyed models to the bearer’s unit. If the bearer’s unit is within range of an objective marker you control, you can return up to 3 destroyed models to that unit instead. This ability cannot be used to return destroyed Character models in Attached units and any [ONE SHOT] weapons equipped by returned models that were shot before they were destroyed are still considered to have been shot.
 512|Neophyte Hybrids|1||000008343|Deep Strike|Core||
 512|Neophyte Hybrids|2||000008501|Cult Ambush|Faction||
-512|Neophyte Hybrids|3|||A Plan Generations in the Making|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+512|Neophyte Hybrids|3|||A Plan Generations in the Making|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 512|Neophyte Hybrids|4|||Cult Icon|Wargear||In your Command phase, you can return up to 3 destroyed models to the bearer’s unit. If the bearer’s unit is within range of an objective marker you control, you can return up to D3+3 destroyed models to that unit instead. This ability cannot be used to return destroyed Character models in Attached units and any [ONE SHOT] weapons equipped by returned models that were shot before they were destroyed are still considered to have been shot.
 513|Hybrid Metamorphs|1||000008343|Deep Strike|Core||
 513|Hybrid Metamorphs|2||000008338|Feel No Pain|Core|5+|
@@ -1061,7 +1060,7 @@
 516|Goliath Truck|3|||Fire Support|Datasheet||In your Shooting phase, after this model has shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this TRANSPORT this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.
 521|Goliath Rockgrinder|1||000008339|Deadly Demise|Core|D3|
 521|Goliath Rockgrinder|2||000008334|Firing Deck|Core|6|
-521|Goliath Rockgrinder|3|||Grinding Clearance|Datasheet||Each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of this model Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.
+521|Goliath Rockgrinder|3|||Grinding Line-breaker|Datasheet||Each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of this model Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.
 522|Imotekh The Stormlord|1||000008346|Leader|Core||
 522|Imotekh The Stormlord|2||000008369|Reanimation Protocols|Faction||
 522|Imotekh The Stormlord|3|||Grand Strategist|Datasheet||At the start of your Command phase, if this model is on the battlefield, you gain 1CP.
@@ -1096,7 +1095,7 @@
 531|Anrakyr The Traveller|5|||One Shot|Wargear profile||The bearer can only shoot with this weapon once per battle.
 532|Trazyn The Infinite|1||000008346|Leader|Core||
 532|Trazyn The Infinite|2||000008369|Reanimation Protocols|Faction||
-532|Trazyn The Infinite|3|||Ancient Collector|Datasheet||While this model is leading a unit, at the end of your Command phase, if that unit is within range of an objective marker you control, it remains under your control, even if you have no models within range of it, until your opponent controls it at start or end of any turn.
+532|Trazyn The Infinite|3|||Ancient Collector|Datasheet||While this model is leading a unit, at the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 532|Trazyn The Infinite|4|||Surrogate Hosts|Datasheet||At the start of your Command phase, if this model is on the battlefield, you can select one other friendly Necrons Infantry Character model on the battlefield (excluding Skorpekh Lord or Epic Hero models). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is put in its place, with all of its wounds remaining (if the selected model was leading a unit, this model now attaches to that unit as its Leader).
 533|Catacomb Command Barge|1||000008339|Deadly Demise|Core|1|
 533|Catacomb Command Barge|2||000008369|Reanimation Protocols|Faction||
@@ -1147,6 +1146,7 @@
 544|Night Scythe|3||000008369|Reanimation Protocols|Faction||
 544|Night Scythe|4|||Invasion Beams|Datasheet||"At the end of the Fight phase, if there are no models currently embarked within this TRANSPORT, you can select one friendly NECRONS INFANTRY unit wholly within 6"" of this TRANSPORT. Unless that unit is within Engagement Range of one or more enemy units, it can embark within this TRANSPORT."
 544|Night Scythe|5|||Quantum Invader|Datasheet||This model can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules.
+544|Night Scythe|6||000008342|Hover|Core||
 545|Doom Scythe|1||000008339|Deadly Demise|Core|D3|
 545|Doom Scythe|2||000008369|Reanimation Protocols|Faction||
 545|Doom Scythe|3|||Atavistic Instigation|Datasheet||Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if that unit will stand firm or duck for cover: • If it stands firm, when resolving ranged attacks against that unit this phase, a successful unmodified Hit roll of 5+ scores a Critical Hit. • If it ducks for cover, until the start of your next Shooting phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll.
@@ -1621,7 +1621,7 @@
 704|Banesword|1||000008339|Deadly Demise|Core|D6+2|
 704|Banesword|2|||Armour Obliteration|Datasheet||Each time an attack made with this model’s quake cannon destroys an enemy model that has the Deadly Demise ability, that model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 3+ instead of on a 6.
 705|Doomhammer|1||000008339|Deadly Demise|Core|D6+2|
-705|Doomhammer|2||000008334|Firing Deck|Core|6|
+705|Doomhammer|2||000008334|Firing Deck|Core|12|
 705|Doomhammer|3|||Close-range Titan Killer|Datasheet||Each time this model’s magma cannon targets a MONSTER or VEHICLE unit, that target is always considered to be within half range of that weapon.
 706|Hellhammer|1||000008339|Deadly Demise|Core|D6+2|
 706|Hellhammer|2|||Close-quarters Warfare|Datasheet||This model does not suffer the penalty to its Hit rolls for making ranged attacks while enemy units are within Engagement Range of it.
@@ -1846,7 +1846,7 @@
 848|Skitarii Rangers|2||000008382|Doctrina Imperatives|Faction||
 848|Skitarii Rangers|3|||Enhanced data-tether|Wargear||Each time you select the bearer’s unit as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP.
 848|Skitarii Rangers|4|||Omnispex|Wargear||Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.
-848|Skitarii Rangers|5|||Objective Scouted|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+848|Skitarii Rangers|5|||Objective Scouted|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 849|Skitarii Vanguard|1||000008382|Doctrina Imperatives|Faction||
 849|Skitarii Vanguard|2|||Enhanced data-tether|Wargear||Each time you select the bearer’s unit as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP.
 849|Skitarii Vanguard|3|||Omnispex|Wargear||Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.
@@ -1996,19 +1996,15 @@
 877|Inquisitor|4|||Power of the Rosette|Datasheet||Each time you target this model’s unit with a Stratagem, roll one D6: on a 3+, you gain 1CP.
 877|Inquisitor|5|||Blessed Wardings|Wargear||While this model is leading a unit, models in that unit have the 6+ invulnerable save.
 877|Inquisitor|6|||Psychic Gifts|Wargear||The bearer has the PSYKER keyword.
-882|Custodian Guard|1||000008343|Deep Strike|Core||
-882|Custodian Guard|2||000008391|Martial Ka’tah|Faction||
-882|Custodian Guard|3|||Praesidium Shield|Wargear||Add 1 to the bearer’s Wounds characteristic.
-882|Custodian Guard|4|||Vexilla|Wargear||Add 1 to the Objective Control characteristic of models in the bearer’s unit.
-882|Custodian Guard|5|||Stand Vigil|Datasheet||Each time a model in this unit makes an attack, re-roll a Wound roll of 1. While this unit is within range of an objective marker you control, you can re-roll the Wound roll instead.
-882|Custodian Guard|6|||Sentinel Storm|Datasheet||Once per battle, in your Shooting phase, after this unit has shot, it can shoot again.
-883|Venerable Contemptor Dreadnought|1||000008339|Deadly Demise|Core|1|
-883|Venerable Contemptor Dreadnought|2||000008391|Martial Ka’tah|Faction||
-883|Venerable Contemptor Dreadnought|3|||Unyielding Ancient|Datasheet||The first time this model is destroyed, remove it from play without resolving its Deadly Demise ability. Then, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with D6 wounds remaining.
-884|Venerable Land Raider|1||000008339|Deadly Demise|Core|D6|
-884|Venerable Land Raider|2||000008391|Martial Ka’tah|Faction||
-884|Venerable Land Raider|3|||Assault Ramp|Datasheet||Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.
-884|Venerable Land Raider|4|||One Shot|Wargear profile||The bearer can only shoot with this weapon once per battle.
+883|Venerable Contemptor Dreadnought|1||000011125|Damaged|Core|4|
+883|Venerable Contemptor Dreadnought|2||000008339|Deadly Demise|Core|D3|
+883|Venerable Contemptor Dreadnought|3||000011234|Aegis of the Emperor|Faction||
+883|Venerable Contemptor Dreadnought|4||000008391|Martial Ka’tah|Faction||
+883|Venerable Contemptor Dreadnought|5|||Unyielding Ancient (Once per battle, per unit)|Datasheet||At the end of a phase in which this model is destroyed, roll one D6: • On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining.
+884|Venerable Land Raider|1||000011125|Damaged|Core|5|
+884|Venerable Land Raider|2||000008339|Deadly Demise|Core|D6|
+884|Venerable Land Raider|3||000011234|Aegis of the Emperor|Faction||
+884|Venerable Land Raider|4|||Assault Ramp|Datasheet||In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move.
 889|Primaris Psyker|1||000008346|Leader|Core||
 889|Primaris Psyker|2|||Malign Wardings(Psychic)|Datasheet||While this model is leading a unit, models in that unit have the Feel No Pain 4+ ability against Psychic Attacks.
 889|Primaris Psyker|3|||Psychic Barrier (Psychic)|Datasheet||At the start of your opponent’s Shooting phase, you can roll one D6: on a 1, this PSYKER’s unit suffers D3 mortal wounds; on a 2+, until the end of the phase, models in this PSYKER’s unit have a 4+ invulnerable save.
@@ -2054,7 +2050,7 @@
 902|Dialogus|4|||Stirring Rhetoric|Datasheet||While this model is leading a unit, each time this model’s unit performs an Act of Faith, the value of one of the Miracle dice used in that Act of Faith is first changed to a 6.
 903|Battle Sisters Squad|1||000008466|Acts of Faith|Faction||
 903|Battle Sisters Squad|2|||Cherub|Datasheet||Once per battle, after this unit has performed an Act of Faith, you gain 1 Miracle dice. Designer’s Note: Place a Cherub token next to the unit, removing it once this ability has been used.
-903|Battle Sisters Squad|3|||Defenders of the Faith|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+903|Battle Sisters Squad|3|||Defenders of the Faith|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 903|Battle Sisters Squad|4|||Simulacrum Imperialis|Wargear||At the end of your Command phase, for each objective marker you control that has one or more units from your army with this ability within range of it, roll one D6: on a 4+, you gain 1 Miracle dice showing a value equal to that result.
 904|Seraphim Squad|1||000008343|Deep Strike|Core||
 904|Seraphim Squad|2||000008466|Acts of Faith|Faction||
@@ -2204,7 +2200,7 @@
 956|Chaos Rhino|3||000008359|Dark Pacts|Faction||
 956|Chaos Rhino|4|||Self Repair|Datasheet||At the start of your Command phase, this model regains 1 lost wound.
 957|Chaos Bikers|1||000008359|Dark Pacts|Faction||
-957|Chaos Bikers|2|||Outmanoeuvre|Datasheet||Each time a model in this unit makes a melee attack, if this unit made a Charge move this turn, improve the Strength characteristic of that attack by 1.
+957|Chaos Bikers|2|||Rapid Assault|Datasheet||Each time a model in this unit makes a melee attack, if this unit made a Charge move this turn, improve the Strength characteristic of that attack by 1.
 957|Chaos Bikers|3|||Chaos Icon|Wargear||Each time the bearer’s unit takes a Leadership test for the Dark Pacts ability, you can re-roll that test.
 958|Raptors|1||000008343|Deep Strike|Core||
 958|Raptors|2||000008359|Dark Pacts|Faction||
@@ -2231,7 +2227,7 @@
 964|Chaos Vindicator|3|||Siege Shield|Datasheet||When making ranged attacks with its demolisher cannon, this model can target enemy units within Engagement Range of it (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units.
 965|Obliterators|1||000008343|Deep Strike|Core||
 965|Obliterators|2||000008359|Dark Pacts|Faction||
-965|Obliterators|3|||Warp Rift Firepower|Datasheet||Once per battle, during the shooting phase, this unit can use this ability. If it does, until the end of the phase, ranged weapons equipped by models in this unit have the [INDIRECT FIRE] ability.
+965|Obliterators|3|||Warp Rift Firepower|Datasheet||(Once per battle, per unit) In your shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE].
 966|Havocs|1||000008359|Dark Pacts|Faction||
 966|Havocs|2|||Stabilisation Talons|Datasheet||Each time a model in this unit makes an attack with a ranged weapon, you can ignore any or all modifiers to the Hit roll and any or all modifiers to the Ballistic Skill characteristic of that weapon.
 967|Forgefiend|1||000008339|Deadly Demise|Core|D3|
@@ -2511,7 +2507,7 @@
 1132|Plaguebearers|2||000008433|The Shadow of Chaos|Faction||
 1132|Plaguebearers|3|||Daemonic Icon|Wargear||Models in the bearer’s unit have a Leadership characteristic of 6+.
 1132|Plaguebearers|4|||Instrument of Chaos|Wargear||Add 1 to Charge rolls made for the bearer’s unit.
-1132|Plaguebearers|5|||Infected Outbreak|Datasheet||If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+1132|Plaguebearers|5|||Infected Outbreak|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 1133|Nurglings|1||000008343|Deep Strike|Core||
 1133|Nurglings|2||000008345|Infiltrators|Core||
 1133|Nurglings|3||000008433|The Shadow of Chaos|Faction||
@@ -2574,7 +2570,7 @@
 1148|Be’lakor|3||000008337|Stealth|Core||
 1148|Be’lakor|4||000008433|The Shadow of Chaos|Faction||
 1148|Be’lakor|5|||The Dark Master (Aura)|Datasheet||"The area of the battlefield within 6"" of this model is within your army’s Shadow of Chaos."
-1148|Be’lakor|6|||Shadow Form|Datasheet||At the start of the battle round, select one Shadow Form ability (see below). Until the end of the battle round, this model has that ability.
+1148|Be’lakor|6|||Shadow Form Abilities|Datasheet||At the start of the battle round, select one Shadow Form ability (see below). Until the end of the battle round, this model has that ability.
 1148|Be’lakor|7|||SUPREME COMMANDER|Special (правая колонка)||If this model is in your army, it must be your Warlord.
 1148|Be’lakor|8|||Wreathed in Shadows (Aura, Psychic)|Primarch||"While a friendly Legiones Daemonica unit or Shadow Legion unit is within 6"" of this model, that unit can only be targeted by a ranged attack if the attacking model is within 18""."
 1148|Be’lakor|9|||Pall of Despair (Aura, Psychic)|Primarch||"In the Battle-shock step of your opponent’s Command phase, if an enemy unit that is below its Starting Strength is within 9"" of this model, that unit must take a Battle-shock test. For the purposes of this ability, if a unit has a Starting Strength of 1, it is considered to be below its Starting Strength while it has lost one or more wounds. In addition, for each enemy unit that fails a Battle-shock test within 9"" of this model, this model regains up to D3 lost wounds."
@@ -2797,8 +2793,7 @@
 1363|Stormhawk Interceptor|1||000008339|Deadly Demise|Core|D3|
 1363|Stormhawk Interceptor|2|||Interceptor|Datasheet||Each time this model makes a ranged attack that targets a unit that can FLY, add 1 to the Hit roll.
 1364|Stormtalon Gunship|1||000008339|Deadly Demise|Core|D3|
-1364|Stormtalon Gunship|2||000008342|Hover|Core||
-1364|Stormtalon Gunship|3|||Strafing Run|Datasheet||Each time this model makes a ranged attack that targets a unit that cannot FLY, add 1 to the Hit roll.
+1364|Stormtalon Gunship|2|||Strafing Run|Datasheet||Each time this model makes a ranged attack that targets a unit that cannot FLY, add 1 to the Hit roll.
 1367|Foul Blightspawn|1||000008346|Leader|Core||
 1367|Foul Blightspawn|2||000008396|Nurgle’s Gift (Aura)|Faction||
 1367|Foul Blightspawn|3|||Blinding Spray|Datasheet||In the Fight phase, you can select one model from your army with this ability to use this ability. If you do, until the end of the phase, that model’s unit has the Fights First ability. Each model can only be selected for this ability once per battle.
@@ -2885,38 +2880,48 @@
 1446|Trajann Valoris|1||000008343|Deep Strike|Core||
 1446|Trajann Valoris|2||000008338|Feel No Pain|Core|5+|
 1446|Trajann Valoris|3||000008346|Leader|Core||
-1446|Trajann Valoris|4||000008391|Martial Ka’tah|Faction||
-1446|Trajann Valoris|5|||Captain-General|Datasheet||While this model is leading a unit, each time a model in this unit makes an attack, you can ignore any or all modifiers to that attack’s Ballistic skill or Weapon skill characteristics and/or all modifiers to the Hit roll
-1446|Trajann Valoris|6|||Moment Shackle|Datasheet||Once per battle, at the start of the Fight phase, you can select one of the following to take effect until the end of the phase: • This model’s Watcher’s Axe melee weapon has an Attacks characteristic of 12. • This model has a 2+ invulnerable save.
-1446|Trajann Valoris|7|||SUPREME COMMANDER|Special (правая колонка)||If this model is in your army, it must be your Warlord.
-1447|Shield-captain|1||000008343|Deep Strike|Core||
-1447|Shield-captain|2||000008346|Leader|Core||
-1447|Shield-captain|3||000008391|Martial Ka’tah|Faction||
-1447|Shield-captain|4|||Master of the Stances|Datasheet||Once per battle, when this models unit is selected to fight, it can use this ability. if it does until that fight is resolved, both Ka’tah Stances are active for that unit, instead of only one.
-1447|Shield-captain|5|||Strategic Mastery|Datasheet||Once per battle round, you can select one model from your army with this ability. That model’s unit can be targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.
-1447|Shield-captain|6|||Praesidium shield|Wargear||Add 1 to the bearer’s Wounds characteristic.
-1448|Shield-captain In Allarus Terminator Armour|1||000008343|Deep Strike|Core||
-1448|Shield-captain In Allarus Terminator Armour|2||000008346|Leader|Core||
-1448|Shield-captain In Allarus Terminator Armour|3||000008391|Martial Ka’tah|Faction||
-1448|Shield-captain In Allarus Terminator Armour|4|||Auramite and Adamantine|Datasheet||Once per battle, at the start of any phase, this model can use this ability If it does, until the end of the phase, each time an attack is allocated to this model, change the Damage characteristic of that attack to 1.
-1448|Shield-captain In Allarus Terminator Armour|5|||Strategic Mastery|Datasheet||Once per battle round, you can select one model from your army with this ability and target that model’s unit with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.
-1449|Shield-captain On Dawneagle Jetbike|1||000008346|Leader|Core||
-1449|Shield-captain On Dawneagle Jetbike|2||000008391|Martial Ka’tah|Faction||
-1449|Shield-captain On Dawneagle Jetbike|3|||Sweeping Advance|Datasheet||Once per battle, at the end of the Fight phase, if this model’s unit has fought this phase, if it is within Engagement Range of one or more enemy units, it can make a Fall Back move or, if it is not within Engagement Range of one or more enemy units, it can make a Normal move
-1449|Shield-captain On Dawneagle Jetbike|4|||Strategic Mastery|Datasheet||Once per battle round, you can select one model from your army with this ability and target that model’s unit with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.
+1446|Trajann Valoris|4||000011234|Aegis of the Emperor|Faction||
+1446|Trajann Valoris|5||000011233|Aquila Commander|Faction||
+1446|Trajann Valoris|6||000008391|Martial Ka’tah|Faction||
+1446|Trajann Valoris|7|||Captain-General (Aura)|Datasheet||"Friendly Adeptus Custodes units (excluding Monster/Vehicle units) within 6"" of this model can: • Re-roll hit rolls of 1. • Re-roll wound rolls of 1."
+1446|Trajann Valoris|8|||Moment Shackle (Once per battle, per army)|Datasheet||At the start of any phase, you can select one of the following to take effect until the end of the phase: • This model’s Watcher’s Axe weapon has +3 A. • This model has 3+ InSv.
+1446|Trajann Valoris|9|||SUPREME COMMANDER|Fortification (левая колонка)||If this model is in your army, it must be your WARLORD.
+1447|Shield-Captain|1||000008343|Deep Strike|Core||
+1447|Shield-Captain|2||000008346|Leader|Core||
+1447|Shield-Captain|3||000011233|Aquila Commander|Faction||
+1447|Shield-Captain|4||000011234|Aegis of the Emperor|Faction||
+1447|Shield-Captain|5||000008391|Martial Ka’tah|Faction||
+1447|Shield-Captain|6|||Master of Ka’tahs (Once per battle round, per unit)|Datasheet||If this unit is not readied, you can use this ability. If you do, this unit is readied.
+1447|Shield-Captain|7|||Vengeful Surge (Once per battle, per unit)|Datasheet||"In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a surge move of up to D6+2""."
+1447|Shield-Captain|8|||Praesidium Shield|Wargear||Attacks allocated to this model have -1 D.
+1448|Shield-Captain in Allarus Terminator Armour|1||000008343|Deep Strike|Core||
+1448|Shield-Captain in Allarus Terminator Armour|2||000008346|Leader|Core||
+1448|Shield-Captain in Allarus Terminator Armour|3||000011234|Aegis of the Emperor|Faction||
+1448|Shield-Captain in Allarus Terminator Armour|4||000011233|Aquila Commander|Faction||
+1448|Shield-Captain in Allarus Terminator Armour|5||000008391|Martial Ka’tah|Faction||
+1448|Shield-Captain in Allarus Terminator Armour|6|||Master of Ka’tahs (Once per battle round, per unit)|Datasheet||If this unit is not readied, you can use this ability. If you do, this unit is readied.
+1448|Shield-Captain in Allarus Terminator Armour|7|||Archeotech Teleport-shunter (Once per battle, per unit)|Datasheet||In your Movement phase, if this unit is unengaged and has not been selected to move this phase, you can use this ability. If you do, place this unit in strategic reserves and this unit must make an ingress move this phase.
+1449|Shield-Captain on Dawneagle Jetbike|1||000008343|Deep Strike|Core||
+1449|Shield-Captain on Dawneagle Jetbike|2||000008346|Leader|Core||
+1449|Shield-Captain on Dawneagle Jetbike|3||000011234|Aegis of the Emperor|Faction||
+1449|Shield-Captain on Dawneagle Jetbike|4||000011233|Aquila Commander|Faction||
+1449|Shield-Captain on Dawneagle Jetbike|5||000008391|Martial Ka’tah|Faction||
+1449|Shield-Captain on Dawneagle Jetbike|6|||Master of Ka’tahs (Once per battle round, per unit)|Datasheet||If this unit is not readied, you can use this ability. If you do, this unit is readied.
+1449|Shield-Captain on Dawneagle Jetbike|7|||Sweeping Advance (Once per battle, per unit)|Datasheet||At the end of the Fight phase, if this unit was eligible to fight this phase: • If this unit is unengaged, this unit can make a normal move. • Or: If this unit is engaged, this unit can make a fall-back move.
 1450|Custodian Wardens|1||000008343|Deep Strike|Core||
-1450|Custodian Wardens|2||000008391|Martial Ka’tah|Faction||
-1450|Custodian Wardens|3|||Vexilla|Wargear||Add 1 to the Objective Control characteristic of models in the bearer’s unit.
-1450|Custodian Wardens|4|||Resolute Will|Datasheet||While a CHARACTER is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.
-1450|Custodian Wardens|5|||Living Fortress|Datasheet||Once per battle, at the start of any phase, this unit can use this ability. If it does, until the end of the phase, models in this unit have the Feel No Pain 4+ ability.
+1450|Custodian Wardens|2||000011234|Aegis of the Emperor|Faction||
+1450|Custodian Wardens|3||000008391|Martial Ka’tah|Faction||
+1450|Custodian Wardens|4|||Living Fortress|Datasheet||Attacks that target this unit have -1 AP.
+1450|Custodian Wardens|5|||Vexilla|Wargear||• This unit has +1 OC. • This unit can ignore modifiers to this unit’s Ld.
 1453|Allarus Custodians|1||000008343|Deep Strike|Core||
-1453|Allarus Custodians|2||000008391|Martial Ka’tah|Faction||
-1453|Allarus Custodians|3|||Vexilla|Wargear||Add 1 to the Objective Control characteristic of models in the bearer’s unit.
-1453|Allarus Custodians|4|||Slayers of Tyrants|Datasheet||Each time a model in this unit makes an attack that targets a CHARACTER, MONSTER or VEHICLE unit, you can re-roll the Wound roll.
-1453|Allarus Custodians|5|||From Golden Light|Datasheet||Once per battle, at the end of your opponent’s turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.
-1454|Vertus Praetors|1||000008391|Martial Ka’tah|Faction||
-1454|Vertus Praetors|2|||Turbo-boost|Datasheet||"Each time this unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6"" to the Move characteristic of models in this unit."
-1454|Vertus Praetors|3|||Quicksilver Execution|Datasheet||Once per battle, after this unit ends a Normal Move or Advance move, you can select one enemy unit (excluding MONSTER and VEHICLE units) that it moved over during that move, then roll one D6 for each model in this unit: for each 2+, that enemy unit suffers 2 mortal wounds.
+1453|Allarus Custodians|2||000011234|Aegis of the Emperor|Faction||
+1453|Allarus Custodians|3||000008391|Martial Ka’tah|Faction||
+1453|Allarus Custodians|4|||Slayer of Tyrants|Datasheet||This unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls.
+1453|Allarus Custodians|5|||Vexilla|Wargear||• This unit has +1 OC. • This unit can ignore modifiers to this unit’s Ld.
+1454|Vertus Praetors|1||000008343|Deep Strike|Core||
+1454|Vertus Praetors|2||000011234|Aegis of the Emperor|Faction||
+1454|Vertus Praetors|3||000008391|Martial Ka’tah|Faction||
+1454|Vertus Praetors|4|||Quicksilver Execution|Datasheet||If this unit made a charge move this turn, this unit’s melee attacks have [Sustained Hits 1].
 1455|Bloodmaster|1||000008343|Deep Strike|Core||
 1455|Bloodmaster|2||000008346|Leader|Core||
 1455|Bloodmaster|3||000008433|The Shadow of Chaos|Faction||
@@ -2927,15 +2932,22 @@
 1456|Skullmaster|3||000008433|The Shadow of Chaos|Faction||
 1456|Skullmaster|4|||Skullmaster’s Fury|Datasheet||While this model is leading a unit, each time that unit ends a Charge move, until the end of the turn, Juggernaut’s bladed horns equipped by models in that unit have the [DEVASTATING WOUNDS] ability.
 1456|Skullmaster|5|||Devastating Charge|Datasheet||Each time this model’s unit ends a Charge move, each enemy unit within Engagement Range of that unit must take a Battle-shock test.
-1458|Contemptor-achillus Dreadnought|1||000008339|Deadly Demise|Core|1|
-1458|Contemptor-achillus Dreadnought|2||000008391|Martial Ka’tah|Faction||
-1458|Contemptor-achillus Dreadnought|3|||Dread Foe|Datasheet||Each time this model is selected to fight, you can select one enemy unit within Engagement Range of it and roll one D6, adding 2 to the result if this model made a Charge move this turn: on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, that enemy unit suffers 3 mortal wounds.
-1460|Caladius Grav-tank|1||000008339|Deadly Demise|Core|D3|
-1460|Caladius Grav-tank|2||000008391|Martial Ka’tah|Faction||
-1460|Caladius Grav-tank|3|||Advanced Firepower|Datasheet||Each time this model makes an attack with its twin iliastus accelerator cannon that targets an enemy unit (excluding MONSTERS and VEHICLES), that attack has the [LETHAL HITS] ability. Each time this model makes an attack with its twin arachnus heavy blaze cannon that targets an enemy MONSTER or VEHICLE unit, that attack has the [LETHAL HITS] ability.
-1461|Coronus Grav-carrier|1||000008339|Deadly Demise|Core|D6|
-1461|Coronus Grav-carrier|2||000008391|Martial Ka’tah|Faction||
-1461|Coronus Grav-carrier|3|||Fire Support|Datasheet||In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly model that disembarked from this TRANSPORT this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.
+1458|Contemptor-Achillus Dreadnought|1||000011125|Damaged|Core|4|
+1458|Contemptor-Achillus Dreadnought|2||000008339|Deadly Demise|Core|D3|
+1458|Contemptor-Achillus Dreadnought|3||000011234|Aegis of the Emperor|Faction||
+1458|Contemptor-Achillus Dreadnought|4||000008391|Martial Ka’tah|Faction||
+1458|Contemptor-Achillus Dreadnought|5|||Unyielding Ancient|Datasheet||Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.
+1460|Caladius Grav-Tank|1||000011125|Damaged|Core|5|
+1460|Caladius Grav-Tank|2||000008339|Deadly Demise|Core|D3|
+1460|Caladius Grav-Tank|3||000008343|Deep Strike|Core||
+1460|Caladius Grav-Tank|4||000011234|Aegis of the Emperor|Faction||
+1460|Caladius Grav-Tank|5|||Destructor Optics|Datasheet||This unit’s ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 AP.
+1461|Coronus Grav-Carrier|1||000011125|Damaged|Core|6|
+1461|Coronus Grav-Carrier|2||000008339|Deadly Demise|Core|D6|
+1461|Coronus Grav-Carrier|3||000008343|Deep Strike|Core||
+1461|Coronus Grav-Carrier|4||000011234|Aegis of the Emperor|Faction||
+1461|Coronus Grav-Carrier|5|||Repulsor Suspensor Technology (Once per phase, per unit)|Datasheet||"In your opponent’s Shooting phase, when an enemy unit has shot, if this unit lost a wound as a result of those attacks and is unengaged, this unit can make a normal move of up to D6""."
+1461|Coronus Grav-Carrier|6|||Assault Vehicle|Datasheet||In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move.
 1462|Changecaster|1||000008343|Deep Strike|Core||
 1462|Changecaster|2||000008346|Leader|Core||
 1462|Changecaster|3||000008433|The Shadow of Chaos|Faction||
@@ -2950,7 +2962,7 @@
 1464|Fluxmaster|2||000008346|Leader|Core||
 1464|Fluxmaster|3||000008433|The Shadow of Chaos|Faction||
 1464|Fluxmaster|4|||Fluxmaster|Datasheet||• This unit has Stealth. • Melee attacks that target this unit have -1 to hit rolls.
-1464|Fluxmaster|5|||Altered Reality (Psychic)|Datasheet||Once per battle round, after a Hit roll, a Wound roll, or a saving throw is made for this model, you can change the result of that roll to a 6.
+1464|Fluxmaster|5|||Altered Reality (Psychic)|Datasheet||Once per battle round, after a Hit roll, a Wound roll, or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.
 1465|Rotigus|1||000008339|Deadly Demise|Core|D6|
 1465|Rotigus|2||000008343|Deep Strike|Core||
 1465|Rotigus|3||000008338|Feel No Pain|Core|6+|
@@ -3007,10 +3019,11 @@
 1478|Commander In Enforcer Battlesuit|5|||Battlesuit Support System|Wargear||The bearer’s unit is eligible to shoot in a turn in which it Fell Back, but when doing so only models equipped with this wargear can make ranged attacks.
 1478|Commander In Enforcer Battlesuit|6|||Shield Generator|Wargear||The bearer has a 4+ invulnerable save.
 1478|Commander In Enforcer Battlesuit|7|||Weapon Support System|Wargear||Each time the bearer makes a ranged attack, you can ignore any or all modifiers to the Hit roll.
-1479|Telemon Heavy Dreadnought|1||000008339|Deadly Demise|Core|D3|
-1479|Telemon Heavy Dreadnought|2||000008391|Martial Ka’tah|Faction||
-1479|Telemon Heavy Dreadnought|3|||Guardian Eternal|Datasheet||Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.
-1479|Telemon Heavy Dreadnought|4|||Devoted to Destruction|Datasheet||If this model is equipped with 2 Telemon caestus weapons in addition to its armoured feet weapon, add 2 to the Attacks characteristic of those Telemon caestus weapons.
+1479|Telemon Heavy Dreadnought|1||000011125|Damaged|Core|5|
+1479|Telemon Heavy Dreadnought|2||000008339|Deadly Demise|Core|D3|
+1479|Telemon Heavy Dreadnought|3||000011234|Aegis of the Emperor|Faction||
+1479|Telemon Heavy Dreadnought|4||000008391|Martial Ka’tah|Faction||
+1479|Telemon Heavy Dreadnought|5|||Guardian Eternal|Datasheet||Ranged attacks that target this unit have -1 D.
 1481|Armiger Helverin|1||000008339|Deadly Demise|Core|D3|
 1481|Armiger Helverin|2||000008458|Code Chivalric|Faction||
 1481|Armiger Helverin|3|||Suppression Protocols|Datasheet||In your Shooting phase, after this model has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks made with an Armiger autocannon. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.
@@ -3081,41 +3094,20 @@
 1556|Haarken Worldclaimer|3||000008359|Dark Pacts|Faction||
 1556|Haarken Worldclaimer|4|||Head Taker|Datasheet||While this model is leading a unit, each time this model’s unit ends a Charge move, select one enemy unit within Engagement Range of this model’s unit and roll one D6 for each model in this models unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound.
 1556|Haarken Worldclaimer|5|||Herald of the Apocalypse (Aura)|Datasheet||"While an enemy unit is within 6"" of this model, in the Battle-shock step of your opponent’s Command phase, if that enemy unit is below its Starting Strength, it must take a Battle-shock test. This ability cannot cause a unit to take two Battle-shock tests in the same phase."
-1557|Contemptor-galatus Dreadnought|1||000008339|Deadly Demise|Core|1|
-1557|Contemptor-galatus Dreadnought|2||000008391|Martial Ka’tah|Faction||
-1557|Contemptor-galatus Dreadnought|3|||Galatus Shield|Datasheet||Each time a melee attack targets this model, subtract 1 from the Wound roll.
-1558|Aquilon Custodians|1||000008343|Deep Strike|Core||
-1558|Aquilon Custodians|2||000008391|Martial Ka’tah|Faction||
-1558|Aquilon Custodians|3|||Heavy Assault Infantry|Datasheet||Each time a model in this unit makes a ranged attack that targets the closest eligible target, re-roll a Wound roll of 1.
-1558|Aquilon Custodians|4|||From Golden Light|Datasheet||Once per battle, at the end of your opponent’s turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.
-1558|Aquilon Custodians|5|||LIONS OF THE EMPEROR|Special (правая колонка)||If a model from your army with the Leader ability can be attached to an Allarus Custodians unit, it can be attached to this unit instead.
-1559|Custodian Guard With Adrasite And Pyrithite Spears|1||000008343|Deep Strike|Core||
-1559|Custodian Guard With Adrasite And Pyrithite Spears|2||000008391|Martial Ka’tah|Faction||
-1559|Custodian Guard With Adrasite And Pyrithite Spears|3|||Stand Vigil|Datasheet||Each time a model in this unit makes an attack, re-roll a Wound roll of 1. While this unit is within range of an objective marker you control, you can re-roll the Wound roll instead.
-1559|Custodian Guard With Adrasite And Pyrithite Spears|4|||No Foe Shall Stand|Datasheet||Once per battle, at the start of your Shooting phase, this unit can use this ability. If it does, until the end of the phase, ranged weapons equipped by models in this unit have the [LETHAL HITS] and [IGNORES COVER] abilities.
-1559|Custodian Guard With Adrasite And Pyrithite Spears|5|||CUSTODIAN GUARD|Special (правая колонка)||If an Adeptus Custodes model from your army with the Leader ability can be attached to a Custodian Guard unit, it can be attached to this unit instead.
-1560|Agamatus Custodians|1||000008391|Martial Ka’tah|Faction||
-1560|Agamatus Custodians|2|||Turbo-boost|Datasheet||"Each time this unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6"" to the Move characteristic of models in this unit."
-1560|Agamatus Custodians|3|||Implacable Vanguard|Datasheet||"Once per battle, in your Shooting phase, after this unit has shot, if it is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6"". If it does, until the end of the turn, this unit is not eligible to declare a charge."
-1560|Agamatus Custodians|4|||JETBIKE OUTRIDERS|Special (правая колонка)||If a model from your army with the Leader ability can be attached to a Vertus Praetors unit, it can be attached to this unit instead.
-1561|Venatari Custodians|1||000008343|Deep Strike|Core||
-1561|Venatari Custodians|2||000008391|Martial Ka’tah|Faction||
-1561|Venatari Custodians|3|||Tarsis Buckler|Wargear||The bearer has a Wounds characteristic of 4.
-1561|Venatari Custodians|4|||Strike from the Skies|Datasheet||This unit is eligible to shoot and declare a charge in a turn in which it Fell Back.
-1561|Venatari Custodians|5|||Swooping Dive|Datasheet||Once per battle, you can target this unit with the Rapid Ingress Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.
-1561|Venatari Custodians|6|||JUMP PACKS|Special (правая колонка)||This unit cannot embark within a Venerable Land Raider.
-1562|Pallas Grav-attack|1||000008339|Deadly Demise|Core|D3|
-1562|Pallas Grav-attack|2||000008391|Martial Ka’tah|Faction||
-1562|Pallas Grav-attack|3|||Merciless Hunter|Datasheet||In your Shooting phase, each time this model makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Wound roll.
-1563|Sagittarum Custodians|1||000008343|Deep Strike|Core||
-1563|Sagittarum Custodians|2||000008391|Martial Ka’tah|Faction||
-1563|Sagittarum Custodians|3|||Saturation Volleys|Datasheet||In your Shooting phase, after this unit has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks. Until the start of your next turn, while this unit is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.
-1563|Sagittarum Custodians|4|||Disintegration Beams|Datasheet||Once per battle, at the start of your Shooting phase, this unit can use this ability. If it does, until the end of the phase, ranged weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability.
-1563|Sagittarum Custodians|5|||CUSTODIAN GUARD|Special (правая колонка)||If an Adeptus Custodes model from your army with the Leader ability can be attached to a Custodian Guard unit, it can be attached to this unit instead.
-1564|Orion Assault Dropship|1||000008339|Deadly Demise|Core|D6|
-1564|Orion Assault Dropship|2||000008342|Hover|Core||
-1564|Orion Assault Dropship|3||000008391|Martial Ka’tah|Faction||
-1564|Orion Assault Dropship|4|||Assault Dropship|Datasheet||If a unit disembarks from this TRANSPORT before it moves, until the end of the turn, that unit is eligible to charge in a turn in which it Advanced.
+1557|Contemptor-Galatus Dreadnought|1||000011125|Damaged|Core|4|
+1557|Contemptor-Galatus Dreadnought|2||000008339|Deadly Demise|Core|D3|
+1557|Contemptor-Galatus Dreadnought|3||000011234|Aegis of the Emperor|Faction||
+1557|Contemptor-Galatus Dreadnought|4||000008391|Martial Ka’tah|Faction||
+1557|Contemptor-Galatus Dreadnought|5|||Unyielding Ancient|Datasheet||Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.
+1562|Pallas Grav-Attack|1||000008339|Deadly Demise|Core|1|
+1562|Pallas Grav-Attack|2||000008343|Deep Strike|Core||
+1562|Pallas Grav-Attack|3||000011234|Aegis of the Emperor|Faction||
+1562|Pallas Grav-Attack|4|||Mobile Hunter|Datasheet||"In your Shooting phase, when this unit has shot, you can use this ability. If you do: • This unit can make a normal move of up to D6"". • This unit is not eligible to declare a charge until the end of the turn."
+1564|Orion Assault Dropship|1||000011125|Damaged|Core|7|
+1564|Orion Assault Dropship|2||000008339|Deadly Demise|Core|D6|
+1564|Orion Assault Dropship|3||000008342|Hover|Core||
+1564|Orion Assault Dropship|4||000011234|Aegis of the Emperor|Faction||
+1564|Orion Assault Dropship|5|||Assault Dropship|Datasheet||In your Movement phase, when a friendly Adeptus Custodes unit is selected to make a tactical disembark move from this unit, if that unit is then selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.
 1565|Jackal Alphus|1||000008346|Leader|Core||
 1565|Jackal Alphus|2||000008344|Scouts|Core|"9"""|
 1565|Jackal Alphus|3||000008337|Stealth|Core||
@@ -3196,7 +3188,7 @@
 1586|Venomcrawler|3|||Soul Eater|Datasheet||At the end of the Fight phase, if one or more attacks made by this model this phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons.
 1587|Noctilith Crown|1||000008339|Deadly Demise|Core|D6|
 1587|Noctilith Crown|2||000008359|Dark Pacts|Faction||
-1587|Noctilith Crown|3|||Malevolent Locus (Aura)|Datasheet||"While a friendly HERETIC ASTARTES unit is wholly within 9"" of this FORTIFICATION, improve that unit’s Leadership characteristic by 1."
+1587|Noctilith Crown|3|||Malevolent Locus (Aura)|Datasheet||"While a friendly HERETIC ASTARTES unit is within 9"" of this FORTIFICATION, improve that unit’s Leadership characteristic by 1."
 1587|Noctilith Crown|4|||Malign Cover|Datasheet||Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack.
 1587|Noctilith Crown|5|||Fortification|Datasheet||While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army: • That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol weapon, subtract 1 from the Hit roll. • Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so.
 1588|Skull Altar|1||000008345|Infiltrators|Core||
@@ -3281,7 +3273,7 @@
 1659|Knight Tyrant|1||000008339|Deadly Demise|Core|D6+2|
 1659|Knight Tyrant|2||000008512|Harbingers of Dread|Faction||
 1659|Knight Tyrant|3||000008513|Super-heavy Walker|Faction||
-1659|Knight Tyrant|4|||Infernal Aegis (Aura)|Datasheet||"While a friendly War Dog model is within 6"" of this model, that WAR DOG model has the Benefit of Cover."
+1659|Knight Tyrant|4|||Infernal Aegis (Aura)|Datasheet||"While a friendly War Dog unit is within 6"" of this model, each time an attack targets that WAR DOG unit, models in it have the Benefit of Cover against that attack."
 1659|Knight Tyrant|5|||Bastion of Corruption|Datasheet||"Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12"" of this model."
 1660|Knight Desecrator|1||000008339|Deadly Demise|Core|D6|
 1660|Knight Desecrator|2||000008512|Harbingers of Dread|Faction||
@@ -3301,7 +3293,7 @@
 1663|War Dog Moirax|1||000008339|Deadly Demise|Core|D3|
 1663|War Dog Moirax|2||000008512|Harbingers of Dread|Faction||
 1663|War Dog Moirax|3|||Protection Protocols|Datasheet||You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do: • That use is -1 CP. • That use does not prevent any uses of that stratagem on other units this phase.
-1663|War Dog Moirax|4|||Conversion|Wargear profile||"Each time an attack made with this weapon targets a unit more than 12"" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
+1663|War Dog Moirax|4|||Conversion|Wargear profile||"Each time an attack made with this weapon targets an enemy unit that is not within 12"", an unmodified Hit roll of 4+ scores a Critical Hit."
 1664|Acastus Knight Asterius|1||000008339|Deadly Demise|Core|2D6|
 1664|Acastus Knight Asterius|2||000008458|Code Chivalric|Faction||
 1664|Acastus Knight Asterius|3||000008460|Super-heavy Walker|Faction||
@@ -3321,8 +3313,9 @@
 1668|Eliminator Squad|4|||Chameleoline Cloaks|Datasheet||"This unit has -3"" detection range."
 1668|Eliminator Squad|5|||Special-issue Optics and Ammunition|Datasheet||"In your Shooting phase, when this unit is selected to shoot, you can select one of the following: • This unit’s ranged attacks have [Ignores Cover]. • Or: Select one enemy unit within 24"" of this unit. That enemy unit has +6"" detection range until this unit has shot."
 1680|Ares Gunship|1||000008339|Deadly Demise|Core|D6|
-1680|Ares Gunship|2||000008391|Martial Ka’tah|Faction||
-1680|Ares Gunship|3|||Infernus Firebombs|Datasheet||"At the end of your Movement phase, select one visible enemy unit (excluding AIRCRAFT/Lone Operative units) within 24"" of this unit: • That enemy unit cannot have the benefit of cover until the end of your next Shooting phase. • Roll one D6 for each model in that enemy unit: for each 6, that enemy unit suffers 1 mortal wound."
+1680|Ares Gunship|2||000011125|Damaged|Core|7|
+1680|Ares Gunship|3||000011234|Aegis of the Emperor|Faction||
+1680|Ares Gunship|4|||Infernus Firebombs|Datasheet||"At the end of your opponent’s Fight phase, select one visible enemy unit (excluding Lone Operative and AIRCRAFT units) within 24"" of this unit: • Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn. Roll one D6 for each model in that enemy unit: • On a 6, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds)."
 1822|X-101|1||000008382|Doctrina Imperatives|Faction||
 1822|X-101|2|||Mindlock|Datasheet||While a Tech-Priest model is leading this model’s unit, improve the Ballistic Skill and Weapon Skill characteristics of this model’s weapons by 1.
 1822|X-101|3|||Bound Creation|Datasheet||While a Tech-Priest model is leading this model’s unit, that TECH-PRIEST model has the Feel No Pain 5+ ability.
@@ -3346,7 +3339,7 @@
 2063|Triumph Of Saint Katherine|1||000008346|Leader|Core||
 2063|Triumph Of Saint Katherine|2||000008466|Acts of Faith|Faction||
 2063|Triumph Of Saint Katherine|3|||Relics of the Matriarchs|Datasheet||At the start of the battle round, select up to two of the abilities in the Relics of the Matriarchs section (see left). Until the start of the next battle round, this model has those abilities.
-2063|Triumph Of Saint Katherine|4|||Solemn Procession|Datasheet||Each time you gain 1 Miracle dice at the start of the battle round, if this model is on the battlefield, do not roll one D6 to determine the value of that Miracle dice; it has a value of 6.
+2063|Triumph Of Saint Katherine|4|||Solemn Procession|Datasheet||Each time you gain 1 Miracle dice at the start of your turn, if this model is on the battlefield, do not roll one D6 to determine the value of that Miracle dice; it has a value of 6.
 2063|Triumph Of Saint Katherine|5|||The Fiery Heart (Aura)|Primarch||"While a friendly ADEPTA SORORITAS unit is within 6"" of this model, add 2"" to that unit's Move characteristic and add 1 to Advance and Charge rolls made for that unit."
 2063|Triumph Of Saint Katherine|6|||Censer of the Sacred Rose (Aura)|Primarch||"While a friendly ADEPTA SORORITAS unit is within 6"" of this model, you can re-roll Battle-shock tests taken for that unit."
 2063|Triumph Of Saint Katherine|7|||Simulacrum of the Ebon Chalice (Aura)|Primarch||"While a friendly ADEPTA SORORITAS unit is within 6"" of this model, that unit can perform up to two Acts of Faith per phase, instead of only one."
@@ -3408,9 +3401,9 @@
 2088|Aleya|1||000008338|Feel No Pain|Core|5+|
 2088|Aleya|2||000008346|Leader|Core||
 2088|Aleya|3||000008344|Scouts|Core|"6"""|
-2088|Aleya|4|||Tactical Perception|Datasheet||While this model is leading a unit, models in that unit have the Fights First ability.
-2088|Aleya|5|||Tenacious Spirit|Datasheet||While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll if that unit is below its Starting Strength, and add 1 to the Wound roll as well if that unit is Below Half-strength.
-2088|Aleya|6|||Daughter of the Abyss|Datasheet||This model has the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.
+2088|Aleya|4||000011230|Daughters of the Abyss|Faction||
+2088|Aleya|5|||Tactical Perception|Datasheet||This unit has Fights First.
+2088|Aleya|6|||Tenacious Spirit|Datasheet||• While this unit is below starting strength, this unit’s attacks have +1 to hit rolls. • While this unit is below half-strength, this unit’s attacks have +1 to wound rolls.
 2090|Inquisitor Draxus|1||000008346|Leader|Core||
 2090|Inquisitor Draxus|2||000008452|Assigned Agents|Faction||
 2090|Inquisitor Draxus|3|||Authority of the Inquisition|Datasheet||While this model is leading a unit, it can embark within any TRANSPORT that its Bodyguard unit can embark within.
@@ -3420,7 +3413,7 @@
 2092|Illuminor Szeras|2||000008369|Reanimation Protocols|Faction||
 2092|Illuminor Szeras|3|||Illuminor|Datasheet||"While this model is within 3"" of one or more other friendly NECRONS units, this model has the Lone Operative ability."
 2092|Illuminor Szeras|4|||Mechanical Augmentation (Aura)|Datasheet||"While a friendly Necrons Battleline unit is within 3"" of this model, each time a model in that unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1."
-2092|Illuminor Szeras|5|||Atomic Energy Manipulator|Datasheet||"At the end of the Fight phase, if this model destroyed one or more models this phase, until the end of the battle, add 3"" to the range of its Mechanical Augmentation ability to a max of 12."
+2092|Illuminor Szeras|5|||Atomic Energy Manipulator|Datasheet||"At the end of the Fight phase, if this model destroyed one or more models this phase, until the end of the battle, add 3"" to the range of its Mechanical Augmentation ability (to a maximum of 12"")."
 2098|Hellblaster Squad|1||000011158|Combat Doctrines|Faction||
 2098|Hellblaster Squad|2|||Rites of Thermal Appeasement|Datasheet||This unit has +1 to hazard rolls made for its Plasma Incinerator and Plasma Pistol weapons.
 2099|Aggressor Squad|1||000011158|Combat Doctrines|Faction||
@@ -3450,7 +3443,7 @@
 2111|Cryptothralls|1||000008369|Reanimation Protocols|Faction||
 2111|Cryptothralls|2|||Bound Creation|Datasheet||While this unit is in the same unit as a Cryptek model, that CRYPTEK model has the Feel No Pain 4+ ability.
 2111|Cryptothralls|3|||Systematic Vigour|Datasheet||Each time a CRYPTOTHRALL model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6: on a 2+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and it is then removed from play.
-2111|Cryptothralls|4|||CRYPTEK RETINUE|Special (правая колонка)||At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is being led by a Cryptek Infantry model (a unit cannot have more than one CRYPTOTHRALLS unit joined to it). If it does, until the end of the battle, every model in this unit counts as being part of that Bodyguard unit, and that Bodyguard unit’s Starting Strength is increased accordingly.
+2111|Cryptothralls|4|||CRYPTEK RETINUE|Special (правая колонка)||At the start of the Declare Battle Formations step, this unit can join one other unit from your army that is being led by a Cryptek model (a unit cannot have more than one CRYPTOTHRALLS unit joined to it). If it does, until the end of the battle, every model in this unit counts as being part of that Bodyguard unit, and that Bodyguard unit’s Starting Strength is increased accordingly.
 2112|Canoptek Reanimator|1||000008338|Feel No Pain|Core|4+|
 2112|Canoptek Reanimator|2||000008369|Reanimation Protocols|Faction||
 2112|Canoptek Reanimator|3|||Nanoscarab Reanimation Beam (Aura)|Datasheet||"While a friendly NECRONS unit is within 3"" of this model, each time that unit’s Reanimation Protocols activate, that unit heals an additional D3 wounds."
@@ -3530,7 +3523,7 @@
 2359|Lokhust Destroyers|2|||Hard-wired for Destruction|Datasheet||Each time a model in this unit makes a ranged attack that targets the closest eligible enemy unit, re-roll a Hit roll of 1. If the target of that attack is within range of an objective marker your opponent controls, you can re-roll the Hit roll instead.
 2360|The Silent King|1||000008339|Deadly Demise|Core|D6+3 (Szarekh model only)|
 2360|The Silent King|2||000008369|Reanimation Protocols|Faction||
-2360|The Silent King|3|||Voice of the Triarch|Datasheet||At the start of the battle round, select one Triarch ability (see left). Until the start of the next battle round, this unit has that ability.
+2360|The Silent King|3|||Triarch Abilities|Datasheet||At the start of the battle round, select one Triarch ability (see left). Until the start of the next battle round, this unit has that ability.
 2360|The Silent King|4|||The Silent King|Datasheet||"While a friendly NECRONS unit is within 6"" of this unit’s Szarekh model, improve that unit’s Leadership characteristic by 1."
 2360|The Silent King|5|||SUPREME COMMANDER|Special (правая колонка)||If this unit is in your army, it must be your Warlord.
 2360|The Silent King|6|||TRIARCHAL MENHIRS|Special (правая колонка)||If this unit’s Szarekh model is destroyed, all of this unit’s remaining Triarchal Menhir models are also destroyed.
@@ -3702,32 +3695,27 @@
 2509|Voidsmen-at-arms|3|||NAVY BODYGUARD|Special (правая колонка)||If your Army Faction is not AGENTS OF THE IMPERIUM, then for each Voidfarers Character unit you include in your army, you can include one VOIDSMEN-AT-ARMS unit in your army that does not count towards the number of RETINUE units your army can include (see Assigned Agents)
 2518|Blade Champion|1||000008343|Deep Strike|Core||
 2518|Blade Champion|2||000008346|Leader|Core||
-2518|Blade Champion|3||000008391|Martial Ka’tah|Faction||
-2518|Blade Champion|4|||Swift Onslaught|Datasheet||While this model is leading a unit, you can re-roll Charge rolls made for that unit
-2518|Blade Champion|5|||Martial Inspiration|Datasheet||Once per battle, in your Charge phase, this model’s unit is eligible to declare a charge in a turn which it Advanced.
+2518|Blade Champion|3||000011234|Aegis of the Emperor|Faction||
+2518|Blade Champion|4||000008391|Martial Ka’tah|Faction||
+2518|Blade Champion|5|||Swift Onslaught|Datasheet||This unit can: • Re-roll advance rolls. • Re-roll charge rolls.
+2518|Blade Champion|6|||Sword of the Throne|Datasheet||At the start of the first battle round, select one enemy unit to be this model’s mark: • This model’s attacks that target this model’s mark have +1 to wound rolls. • Each time this model’s mark is destroyed, select one enemy unit to be this model’s mark.
 2519|Valerian|1||000008343|Deep Strike|Core||
 2519|Valerian|2||000008338|Feel No Pain|Core|6+|
 2519|Valerian|3||000008346|Leader|Core||
-2519|Valerian|4||000008391|Martial Ka’tah|Faction||
-2519|Valerian|5|||Golden Laurels|Datasheet||While this model is leading a unit, each time a melee attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1.
-2519|Valerian|6|||Hero of Lion’s Gate|Datasheet||Once per battle, after making a Hit roll, Wound roll or saving throw for this model, you can change the result of that roll to an unmodified 6.
-2520|Knight-centura|1||000008346|Leader|Core||
-2520|Knight-centura|2||000008344|Scouts|Core|"6"""|
-2520|Knight-centura|3|||Seeker’s Instincts|Datasheet||"While this model is leading a unit, add 2"" to the Move characteristic of models in that unit and add 2 to Advance and Charge rolls made for that unit."
-2520|Knight-centura|4|||Daughter of the Abyss|Datasheet||This model has the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.
-2520|Knight-centura|5|||Corner the Quarry|Datasheet||Each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of this model’s unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.
-2521|Prosecutors|1|||Daughters of the Abyss|Datasheet||Models in this unit have the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.
-2521|Prosecutors|2|||Purity of Execution|Datasheet||Each time a model in this unit makes a ranged attack that targets a PSYKER unit, that attack has the [PRECISION] and [DEVASTATING WOUNDS] abilities.
-2522|Vigilators|1|||Daughters of the Abyss|Datasheet||Models in this unit have the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.
-2522|Vigilators|2|||Deft Parry|Datasheet||Each time a melee attack targets this unit, subtract 1 from the Hit roll.
-2523|Witchseekers|1||000008344|Scouts|Core|"6"""|
-2523|Witchseekers|2|||Daughters of the Abyss|Datasheet||Models in this unit have the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.
-2523|Witchseekers|3|||Sanctified Flames|Datasheet||In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test.
+2519|Valerian|4||000011234|Aegis of the Emperor|Faction||
+2519|Valerian|5||000011233|Aquila Commander|Faction||
+2519|Valerian|6||000008391|Martial Ka’tah|Faction||
+2519|Valerian|7|||Golden Laurels|Datasheet||Attacks that target this unit have -1 AP.
+2519|Valerian|8|||Hero of Lion's Gate (Once per battle, per unit)|Datasheet||After making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6.
+2520|Knight-Centura|1||000008344|Scouts|Core|"7"""|
+2520|Knight-Centura|2||000010857|Support|Core||
+2520|Knight-Centura|3||000011230|Daughters of the Abyss|Faction||
+2520|Knight-Centura|4|||Seeker’s Instincts|Datasheet||"• This unit has +2"" M. • This unit can re-roll advance rolls and charge rolls."
+2520|Knight-Centura|5|||Corner the Quarry|Datasheet||When an enemy unit (excluding MONSTER/VEHICLE units) engaged with this unit makes a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls.
 2524|Anathema Psykana Rhino|1||000008339|Deadly Demise|Core|D3|
 2524|Anathema Psykana Rhino|2||000008334|Firing Deck|Core|2|
-2524|Anathema Psykana Rhino|3|||Daughters of the Abyss|Datasheet||This model has the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.
-2524|Anathema Psykana Rhino|4|||Self Repair|Datasheet||At the start of your Command phase, this model regains 1 lost wound.
-2524|Anathema Psykana Rhino|5|||One Shot|Wargear profile||The bearer can only shoot with this weapon once per battle.
+2524|Anathema Psykana Rhino|3||000011230|Daughters of the Abyss|Faction||
+2524|Anathema Psykana Rhino|4|||Assault Vehicle|Datasheet||In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move.
 2525|Reductus Saboteur|1||000008343|Deep Strike|Core||
 2525|Reductus Saboteur|2||000008345|Infiltrators|Core||
 2525|Reductus Saboteur|3||000008336|Lone Operative|Core||
@@ -3745,8 +3733,9 @@
 2529|Parasite Of Mortrex|2||000008336|Lone Operative|Core||
 2529|Parasite Of Mortrex|3||000008337|Stealth|Core||
 2529|Parasite Of Mortrex|4||000000705|Synapse|Faction||
-2529|Parasite Of Mortrex|5|||Parasitic Infection|Datasheet||"Each time an INFANTRY model is destroyed by an attack made with this model’s barbed ovipositor, after this model has finished making its attacks, you can add one new Ripper Swarms unit to your army consisting of D3 models and set it up within 3"" of this model. If you do, that RIPPER SWARMS unit can be set up within Engagement Range of the destroyed model’s unit (but not within Engagement Range of any other enemy units)."
-2529|Parasite Of Mortrex|6|||It Itches!|Datasheet||At the start of the Fight phase, select one enemy unit within Engagement Range of this model. That enemy unit must take a Battle-shock test.
+2529|Parasite Of Mortrex|5||000000707|Shadow in the Warp|Faction||
+2529|Parasite Of Mortrex|6|||Parasitic Infection|Datasheet||"Each time an INFANTRY model is destroyed by an attack made with this model’s barbed ovipositor, after this model has finished making its attacks, you can add one new Ripper Swarms unit to your army consisting of D3 models and set it up within 3"" of this model. If you do, that RIPPER SWARMS unit can be set up within Engagement Range of the destroyed model’s unit (but not within Engagement Range of any other enemy units)."
+2529|Parasite Of Mortrex|7|||It Itches!|Datasheet||At the start of the Fight phase, select one enemy unit within Engagement Range of this model. That enemy unit must take a Battle-shock test.
 2530|Lieutenant In Phobos Armour|1||000008343|Deep Strike|Core||
 2530|Lieutenant In Phobos Armour|2||000008345|Infiltrators|Core||
 2530|Lieutenant In Phobos Armour|3||000008344|Scouts|Core|"6"""|
@@ -3837,7 +3826,7 @@
 2544|The Yncarne|7|||AVATAR OF THE WHISPERING GOD|Fortification (левая колонка)||If your army includes THE YNCARNE, it cannot include any Epic Hero units (excluding Ynnari units). If your army includes any EPIC HERO units (excluding YNNARI units), it cannot include THE YNCARNE.
 2562|War Dog Executioner|1||000008339|Deadly Demise|Core|D3|
 2562|War Dog Executioner|2||000008512|Harbingers of Dread|Faction||
-2562|War Dog Executioner|3|||Executioner|Datasheet||"Each time this model makes an attack that targets a unit Below Half-strength, add 1 to the Hit roll. Each time an enemy unit is destroyed as the result of this model’s attacks, before removing the last model in that unit from the battlefield, each unit from your opponent’s army that is within 3"" of it must take a Battle-shock test."
+2562|War Dog Executioner|3|||Executioner|Datasheet||"Each time this model makes an attack that targets a unit Below Half-strength, add 1 to the Hit roll. Each time an enemy unit is destroyed as the result of this model’s attacks, before removing the last model in that unit from the battlefield, each other unit from your opponent’s army that is within 3"" of it must take a Battle-shock test."
 2563|War Dog Stalker|1||000008339|Deadly Demise|Core|D3|
 2563|War Dog Stalker|2||000008344|Scouts|Core|"6"""|
 2563|War Dog Stalker|3||000008512|Harbingers of Dread|Faction||
@@ -3873,7 +3862,7 @@
 2571|Accursed Cultists|1||000008338|Feel No Pain|Core|6+|
 2571|Accursed Cultists|2||000008344|Scouts|Core|"6"""|
 2571|Accursed Cultists|3||000008359|Dark Pacts|Faction||
-2571|Accursed Cultists|4|||Accursed Horde|Datasheet||"In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6""."
+2571|Accursed Cultists|4|||Howling Horde|Datasheet||"In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6""."
 2572|Chaos Predator Annihilator|1||000008339|Deadly Demise|Core|D3|
 2572|Chaos Predator Annihilator|2||000008359|Dark Pacts|Faction||
 2572|Chaos Predator Annihilator|3|||Annihilator|Datasheet||Each time a ranged attack made by this model is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll.
@@ -4001,7 +3990,7 @@
 2610|Regimental Attachés|2|||Aeronautica Commander|Datasheet||"At the start of your Shooting phase, select one enemy unit within 30"" of and visible to this unit’s Officer of the Fleet model. Until the end of the phase, each time a friendly Astra Militarum Aircraft model makes a ranged attack that targets that unit, add 1 to the Hit roll."
 2610|Regimental Attachés|3|||Divination (Psychic)|Datasheet||"Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12"" of this unit’s Astropath model."
 2610|Regimental Attachés|4|||ATTACHÉS|Special (правая колонка)||At the start of the Declare Battle Formations step, this unit must join one Command Squad unit from your army (a COMMAND SQUAD unit cannot have more than one REGIMENTAL ATTACHÉ unit joined to it). For the rest of the battle, every model in this unit counts as part of that COMMAND SQUAD unit, and its Starting Strength is increased accordingly. If it is not possible to join a REGIMENTAL ATTACHÉ unit to a COMMAND SQUAD in this way, it does not take part in the battle and counts as having been destroyed. While this unit is joined to a unit, it can embark within any Transport that unit can embark within.
-2612|Cadian Shock Troops|1|||Shock Troops|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+2612|Cadian Shock Troops|1|||Shock Troops|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 2612|Cadian Shock Troops|2|||Vox-caster|Wargear||"Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly Officer models within 6"": on a 5+, you gain 1CP."
 2613|Death Korps Of Krieg|1|||Grim Demeanour|Datasheet||Each time a model in this unit makes an attack, add 1 to the Hit roll if this unit is below its Starting Strength, and add 1 to the Wound roll as well if this unit is Below Half-strength.
 2613|Death Korps Of Krieg|2|||Vox-caster|Wargear||"Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly Officer models within 6"": on a 5+, you gain 1CP."
@@ -4421,8 +4410,8 @@
 2768|Grey Knights Relic Razorback|3|||One Shot|Wargear profile||The bearer can only shoot with this weapon once per battle.
 2769|Armiger Moirax|1||000008339|Deadly Demise|Core|D3|
 2769|Armiger Moirax|2||000008458|Code Chivalric|Faction||
-2769|Armiger Moirax|3|||Protection Protocols|Datasheet||You can target this unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.
-2769|Armiger Moirax|4|||Conversion|Wargear profile||"Each time an attack made with this weapon targets a unit more than 12"" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
+2769|Armiger Moirax|3|||Protection Protocols|Datasheet||You can target this unit with the Heroic Intervention Stratagem, regardless of any other uses of that Stratagem this phase. If you do: • That use is -1 CP. • That use does not prevent any uses of that Stratagem on other units this phase.
+2769|Armiger Moirax|4|||Conversion|Wargear profile||"Each time an attack made with this weapon targets an enemy unit that is not within 12"", an unmodified Hit roll of 4+ scores a Critical Hit."
 2770|Sir Hekhtur|1||000008336|Lone Operative|Core||
 2770|Sir Hekhtur|2|||USING SIR HEKHTUR|Fortification (левая колонка)||If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed.
 2771|Daemonifuge|1||000008343|Deep Strike|Core||
@@ -4595,114 +4584,6 @@
 3602|Hell Talon|1||000008339|Deadly Demise|Core|D3|
 3602|Hell Talon|2||000008428|Blessings of Khorne|Faction||
 3602|Hell Talon|3|||Bomb Rack|Datasheet||Each time this model ends a Normal move, you can select one enemy unit it moved across during that move and roll six D6: for each 3+, that unit suffers 1 mortal wound.
-3603|Terrax-pattern Termite|1||000011125|Damaged|Core|5|
-3603|Terrax-pattern Termite|2||000008339|Deadly Demise|Core|D3|
-3603|Terrax-pattern Termite|3||000008343|Deep Strike|Core||
-3603|Terrax-pattern Termite|4||000011158|Combat Doctrines|Faction||
-3603|Terrax-pattern Termite|5|||Termite Assault|Datasheet||"• This unit must start the battle in strategic reserves. • In your first Movement phase, this unit can make an ingress move. • When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move, and those units must be set up more than 8"" away from all enemy units."
-3604|Terrax-pattern Termite|1||000011125|Damaged|Core|5|
-3604|Terrax-pattern Termite|2||000008339|Deadly Demise|Core|D3|
-3604|Terrax-pattern Termite|3||000008343|Deep Strike|Core||
-3604|Terrax-pattern Termite|4||000011158|Combat Doctrines|Faction||
-3604|Terrax-pattern Termite|5|||Termite Assault|Datasheet||"• This unit must start the battle in strategic reserves. • In your first Movement phase, this unit can make an ingress move. • When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move, and those units must be set up more than 8"" away from all enemy units."
-3605|Terrax-pattern Termite|1||000011125|Damaged|Core|5|
-3605|Terrax-pattern Termite|2||000008339|Deadly Demise|Core|D3|
-3605|Terrax-pattern Termite|3||000008343|Deep Strike|Core||
-3605|Terrax-pattern Termite|4||000011158|Combat Doctrines|Faction||
-3605|Terrax-pattern Termite|5|||Termite Assault|Datasheet||"• This unit must start the battle in strategic reserves. • In your first Movement phase, this unit can make an ingress move. • When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move, and those units must be set up more than 8"" away from all enemy units."
-3606|Terrax-pattern Termite|1||000011125|Damaged|Core|5|
-3606|Terrax-pattern Termite|2||000008339|Deadly Demise|Core|D3|
-3606|Terrax-pattern Termite|3||000008343|Deep Strike|Core||
-3606|Terrax-pattern Termite|4||000011158|Combat Doctrines|Faction||
-3606|Terrax-pattern Termite|5|||Termite Assault|Datasheet||"• This unit must start the battle in strategic reserves. • In your first Movement phase, this unit can make an ingress move. • When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move, and those units must be set up more than 8"" away from all enemy units."
-3627|Cerberus|1||000011125|Damaged|Core|6|
-3627|Cerberus|2||000008339|Deadly Demise|Core|D6|
-3627|Cerberus|3||000011158|Combat Doctrines|Faction||
-3627|Cerberus|4|||Atomantic Arc-reactor|Datasheet||In a turn this unit remained stationary, this unit’s Cerberus Neutron Pulse Array ranged attacks have [LETHAL HITS].
-3628|Cerberus|1||000011125|Damaged|Core|6|
-3628|Cerberus|2||000008339|Deadly Demise|Core|D6|
-3628|Cerberus|3||000011158|Combat Doctrines|Faction||
-3628|Cerberus|4|||Atomantic Arc-reactor|Datasheet||In a turn this unit remained stationary, this unit’s Cerberus Neutron Pulse Array ranged attacks have [LETHAL HITS].
-3629|Cerberus|1||000011125|Damaged|Core|6|
-3629|Cerberus|2||000008339|Deadly Demise|Core|D6|
-3629|Cerberus|3||000011158|Combat Doctrines|Faction||
-3629|Cerberus|4|||Atomantic Arc-reactor|Datasheet||In a turn this unit remained stationary, this unit’s Cerberus Neutron Pulse Array ranged attacks have [LETHAL HITS].
-3630|Cerberus|1||000011125|Damaged|Core|6|
-3630|Cerberus|2||000008339|Deadly Demise|Core|D6|
-3630|Cerberus|3||000011158|Combat Doctrines|Faction||
-3630|Cerberus|4|||Atomantic Arc-reactor|Datasheet||In a turn this unit remained stationary, this unit’s Cerberus Neutron Pulse Array ranged attacks have [LETHAL HITS].
-3631|Kratos|1||000011125|Damaged|Core|6|
-3631|Kratos|2||000008339|Deadly Demise|Core|D6|
-3631|Kratos|3||000011158|Combat Doctrines|Faction||
-3631|Kratos|4|||Line-breaker|Datasheet||In your Shooting phase, when this unit is selected to shoot using close-quarters shooting: • This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: • BS. • Hit rolls. • For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast]: • If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.
-3632|Kratos|1||000011125|Damaged|Core|6|
-3632|Kratos|2||000008339|Deadly Demise|Core|D6|
-3632|Kratos|3||000011158|Combat Doctrines|Faction||
-3632|Kratos|4|||Line-breaker|Datasheet||In your Shooting phase, when this unit is selected to shoot using close-quarters shooting: • This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: • BS. • Hit rolls. • For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast]: • If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.
-3633|Kratos|1||000011125|Damaged|Core|6|
-3633|Kratos|2||000008339|Deadly Demise|Core|D6|
-3633|Kratos|3||000011158|Combat Doctrines|Faction||
-3633|Kratos|4|||Line-breaker|Datasheet||In your Shooting phase, when this unit is selected to shoot using close-quarters shooting: • This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: • BS. • Hit rolls. • For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast]: • If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.
-3634|Kratos|1||000011125|Damaged|Core|6|
-3634|Kratos|2||000008339|Deadly Demise|Core|D6|
-3634|Kratos|3||000011158|Combat Doctrines|Faction||
-3634|Kratos|4|||Line-breaker|Datasheet||In your Shooting phase, when this unit is selected to shoot using close-quarters shooting: • This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: • BS. • Hit rolls. • For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast]: • If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.
-3643|Mastodon|1||000011125|Damaged|Core|10|
-3643|Mastodon|2||000008339|Deadly Demise|Core|2D6|
-3643|Mastodon|3||000011158|Combat Doctrines|Faction||
-3643|Mastodon|4|||Inviolable Transport|Datasheet||Attacks allocated to this unit have -1 D.
-3644|Mastodon|1||000011125|Damaged|Core|10|
-3644|Mastodon|2||000008339|Deadly Demise|Core|2D6|
-3644|Mastodon|3||000011158|Combat Doctrines|Faction||
-3644|Mastodon|4|||Inviolable Transport|Datasheet||Attacks allocated to this unit have -1 D.
-3645|Mastodon|1||000011125|Damaged|Core|10|
-3645|Mastodon|2||000008339|Deadly Demise|Core|2D6|
-3645|Mastodon|3||000011158|Combat Doctrines|Faction||
-3645|Mastodon|4|||Inviolable Transport|Datasheet||Attacks allocated to this unit have -1 D.
-3646|Mastodon|1||000011125|Damaged|Core|10|
-3646|Mastodon|2||000008339|Deadly Demise|Core|2D6|
-3646|Mastodon|3||000011158|Combat Doctrines|Faction||
-3646|Mastodon|4|||Inviolable Transport|Datasheet||Attacks allocated to this unit have -1 D.
-3667|Rapier Carrier|1||000011158|Combat Doctrines|Faction||
-3667|Rapier Carrier|2|||Powerful Volley|Datasheet||In a turn this unit remained stationary, ranged attacks that have [HEAVY] also have [LETHAL HITS].
-3668|Rapier Carrier|1||000011158|Combat Doctrines|Faction||
-3668|Rapier Carrier|2|||Powerful Volley|Datasheet||In a turn this unit remained stationary, ranged attacks that have [HEAVY] also have [LETHAL HITS].
-3669|Rapier Carrier|1||000011158|Combat Doctrines|Faction||
-3669|Rapier Carrier|2|||Powerful Volley|Datasheet||In a turn this unit remained stationary, ranged attacks that have [HEAVY] also have [LETHAL HITS].
-3670|Rapier Carrier|1||000011158|Combat Doctrines|Faction||
-3670|Rapier Carrier|2|||Powerful Volley|Datasheet||In a turn this unit remained stationary, ranged attacks that have [HEAVY] also have [LETHAL HITS].
-3679|Typhon|1||000011125|Damaged|Core|6|
-3679|Typhon|2||000008339|Deadly Demise|Core|D6|
-3679|Typhon|3||000011158|Combat Doctrines|Faction||
-3679|Typhon|4|||Sunderer of Fortresses|Datasheet||This unit’s ranged attacks that: • Target a VEHICLE unit have +1 S and D. • Target a FORTIFICATION unit have +2 S and D.
-3680|Typhon|1||000011125|Damaged|Core|6|
-3680|Typhon|2||000008339|Deadly Demise|Core|D6|
-3680|Typhon|3||000011158|Combat Doctrines|Faction||
-3680|Typhon|4|||Sunderer of Fortresses|Datasheet||This unit’s ranged attacks that: • Target a VEHICLE unit have +1 S and D. • Target a FORTIFICATION unit have +2 S and D.
-3681|Typhon|1||000011125|Damaged|Core|6|
-3681|Typhon|2||000008339|Deadly Demise|Core|D6|
-3681|Typhon|3||000011158|Combat Doctrines|Faction||
-3681|Typhon|4|||Sunderer of Fortresses|Datasheet||This unit’s ranged attacks that: • Target a VEHICLE unit have +1 S and D. • Target a FORTIFICATION unit have +2 S and D.
-3682|Typhon|1||000011125|Damaged|Core|6|
-3682|Typhon|2||000008339|Deadly Demise|Core|D6|
-3682|Typhon|3||000011158|Combat Doctrines|Faction||
-3682|Typhon|4|||Sunderer of Fortresses|Datasheet||This unit’s ranged attacks that: • Target a VEHICLE unit have +1 S and D. • Target a FORTIFICATION unit have +2 S and D.
-3687|Falchion|1||000008339|Deadly Demise|Core|D6+2|
-3687|Falchion|2||000011125|Damaged|Core|8|
-3687|Falchion|3||000011158|Combat Doctrines|Faction||
-3687|Falchion|4|||Titan-killer|Datasheet||This unit’s Twin Falchion Volcano Cannon ranged attacks that target a MONSTER/VEHICLE unit have [DEVASTATING WOUNDS].
-3688|Falchion|1||000008339|Deadly Demise|Core|D6+2|
-3688|Falchion|2||000011125|Damaged|Core|8|
-3688|Falchion|3||000011158|Combat Doctrines|Faction||
-3688|Falchion|4|||Titan-killer|Datasheet||This unit’s Twin Falchion Volcano Cannon ranged attacks that target a MONSTER/VEHICLE unit have [DEVASTATING WOUNDS].
-3689|Falchion|1||000008339|Deadly Demise|Core|D6+2|
-3689|Falchion|2||000011125|Damaged|Core|8|
-3689|Falchion|3||000011158|Combat Doctrines|Faction||
-3689|Falchion|4|||Titan-killer|Datasheet||This unit’s Twin Falchion Volcano Cannon ranged attacks that target a MONSTER/VEHICLE unit have [DEVASTATING WOUNDS].
-3690|Falchion|1||000008339|Deadly Demise|Core|D6+2|
-3690|Falchion|2||000011125|Damaged|Core|8|
-3690|Falchion|3||000011158|Combat Doctrines|Faction||
-3690|Falchion|4|||Titan-killer|Datasheet||This unit’s Twin Falchion Volcano Cannon ranged attacks that target a MONSTER/VEHICLE unit have [DEVASTATING WOUNDS].
 3693|Overlord with translocation shroud|1||000008346|Leader|Core||
 3693|Overlord with translocation shroud|2||000008369|Reanimation Protocols|Faction||
 3693|Overlord with translocation shroud|3|||Resurrection Orb|Wargear||(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects: • When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.
@@ -4717,7 +4598,7 @@
 3695|Sydonian Skatros|2||000008337|Stealth|Core||
 3695|Sydonian Skatros|3||000008382|Doctrina Imperatives|Faction||
 3695|Sydonian Skatros|4|||Dread Snipers|Datasheet||In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. That unit must take a Battle-shock test.
-3695|Sydonian Skatros|5|||Achillan Eye|Datasheet||Each time this model makes an attack with a radium jezzail that targets an INFANTRY unit, you can re-roll the Wound roll. Each time this model makes an attack with a Skatros transuranic arquebus that targets a MONSTER or VEHICLE unit, you can re-roll the Wound roll.
+3695|Sydonian Skatros|5|||Achillan Eye|Datasheet||Each time this model makes an attack with a radium jezzail that targets an INFANTRY unit, you can re-roll the wound roll. Each time this model makes an attack with a Skatros transuranic arquebus that targets a MONSTER or VEHICLE unit, you can re-roll the wound roll.
 3695|Sydonian Skatros|6|||SYDONIAN SENTINEL|Special (правая колонка)||This model cannot be your WARLORD
 3698|Inner Circle Companions|1||000011158|Combat Doctrines|Faction||
 3698|Inner Circle Companions|2|||Braziers of Judgement|Datasheet||• This unit has Stealth. • Melee attacks that target this unit have -1 to hit rolls.
@@ -4813,7 +4694,7 @@
 3815|Watch Master|1||000008346|Leader|Core||
 3815|Watch Master|2|||Watch Master|Datasheet||This model’s attacks that target a CHARACTER unit can: • Re-roll hit rolls of 1. • Re-roll wound rolls of 1.
 3815|Watch Master|3|||Strategic Acumen|Datasheet||In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.
-3815|Watch Master|4|||Watch That|Datasheet||At the start of the first battle round, select up to one enemy unit to be this unit’s hunted: • This unit’s attacks that target this unit’s hunted unit can re-roll wound rolls of 1. • Each time this unit’s hunted is destroyed, select up to one enemy unit to be this unit’s hunted.
+3815|Watch Master|4|||Purgatus Quarry|Datasheet||At the start of the first battle round, select up to one enemy unit to be this unit’s hunted: • This unit’s attacks that target this unit’s hunted unit can re-roll wound rolls of 1. • Each time this unit’s hunted is destroyed, select up to one enemy unit to be this unit’s hunted.
 3816|Deathwatch Kill Team|1|||Death to the Alien|Datasheet||This unit’s attacks can: • Re-roll hit rolls of 1. • Or: If the target of those attacks does not have IMPERIUM/CHAOS, re-roll hit rolls.
 3816|Deathwatch Kill Team|2|||Astartes Shield|Wargear||This model has a 4+ InSv.
 3817|Corvus Blackstar|1||000008339|Deadly Demise|Core|D6|
@@ -4913,6 +4794,7 @@
 3833|Death Company Captain with Jump Pack|5|||Death Visions of Sanguinius|Datasheet||In the Fight phase, when an enemy unit has fought, if this model was destroyed by those attacks, you can use this ability. If you do, roll one D6, with +2 to that roll if this model was engaged with an enemy WARLORD unit: • On a 2-3, that enemy unit suffers D3 mortal wounds. • On a 4-5, that enemy unit suffers 3 mortal wounds. • On a 6+, that enemy unit suffers D3+3 mortal wounds.
 3833|Death Company Captain with Jump Pack|6|||Lost to Fury|Datasheet||This unit’s melee attacks have [SUSTAINED HITS 1].
 3833|Death Company Captain with Jump Pack|7|||Relic Shield|Wargear||This model has +1 W.
+3833|Death Company Captain with Jump Pack|8||000008346|Leader|Core||
 3834|Tempestus Aquilons|1||000008343|Deep Strike|Core||
 3834|Tempestus Aquilons|2|||Precision Drop|Datasheet||"In your Movement phase, when this unit is set up on the battlefield using the Deep Strike ability, it can perform a precision drop. If it does, this unit can be set up anywhere on the battlefield that is more than 6"" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge."
 3834|Tempestus Aquilons|3|||Servo-sentry|Datasheet||When this unit is set up on the battlefield using the Deep Strike ability, the Tempestor Aquilon can shoot with its sentry weapon (its sentry flamer, sentry grenade launcher or sentry hot-shot volley gun).
@@ -4932,7 +4814,7 @@
 3842|Skitarii Rangers|2||000008382|Doctrina Imperatives|Faction||
 3842|Skitarii Rangers|3|||Enhanced data-tether|Wargear||Each time you select the bearer’s unit as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP.
 3842|Skitarii Rangers|4|||Omnispex|Wargear||Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.
-3842|Skitarii Rangers|5|||Objective Scouted|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+3842|Skitarii Rangers|5|||Objective Scouted|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 3843|Skitarii Vanguard|1||000008382|Doctrina Imperatives|Faction||
 3843|Skitarii Vanguard|2|||Enhanced data-tether|Wargear||Each time you select the bearer’s unit as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP.
 3843|Skitarii Vanguard|3|||Omnispex|Wargear||Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.
@@ -4966,7 +4848,7 @@
 3851|Accursed Cultists|1||000008338|Feel No Pain|Core|6+|
 3851|Accursed Cultists|2||000008344|Scouts|Core|"6"""|
 3851|Accursed Cultists|3||000008359|Dark Pacts|Faction||
-3851|Accursed Cultists|4|||Accursed Horde|Datasheet||"In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6""."
+3851|Accursed Cultists|4|||Howling Horde|Datasheet||"In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6""."
 3852|Fellgor Beastmen|1||000008359|Dark Pacts|Faction||
 3852|Fellgor Beastmen|2|||Bestial Raiders|Datasheet||If this unit starts the game in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules. If this unit is in Strategic Reserves, for the purposes of setting up this unit on the battlefield, treat the current battle round number as being one higher than it actually is.
 3853|Traitor Guardsmen Squad|1||000008359|Dark Pacts|Faction||
@@ -5041,8 +4923,9 @@
 3878|Parasite Of Mortrex|2||000008336|Lone Operative|Core||
 3878|Parasite Of Mortrex|3||000008337|Stealth|Core||
 3878|Parasite Of Mortrex|4||000000705|Synapse|Faction||
-3878|Parasite Of Mortrex|5|||Parasitic Infection|Datasheet||"Each time an INFANTRY model is destroyed by an attack made with this model’s barbed ovipositor, after this model has finished making its attacks, you can add one new Ripper Swarms unit to your army consisting of D3 models and set it up within 3"" of this model. If you do, that RIPPER SWARMS unit can be set up within Engagement Range of the destroyed model’s unit (but not within Engagement Range of any other enemy units)."
-3878|Parasite Of Mortrex|6|||It Itches!|Datasheet||At the start of the Fight phase, select one enemy unit within Engagement Range of this model. That enemy unit must take a Battle-shock test.
+3878|Parasite Of Mortrex|5||000000707|Shadow in the Warp|Faction||
+3878|Parasite Of Mortrex|6|||Parasitic Infection|Datasheet||"Each time an INFANTRY model is destroyed by an attack made with this model’s barbed ovipositor, after this model has finished making its attacks, you can add one new Ripper Swarms unit to your army consisting of D3 models and set it up within 3"" of this model. If you do, that RIPPER SWARMS unit can be set up within Engagement Range of the destroyed model’s unit (but not within Engagement Range of any other enemy units)."
+3878|Parasite Of Mortrex|7|||It Itches!|Datasheet||At the start of the Fight phase, select one enemy unit within Engagement Range of this model. That enemy unit must take a Battle-shock test.
 3879|Winged Hive Tyrant|1||000008339|Deadly Demise|Core|D3|
 3879|Winged Hive Tyrant|2||000008343|Deep Strike|Core||
 3879|Winged Hive Tyrant|3||000000707|Shadow in the Warp|Faction||
@@ -5171,7 +5054,7 @@
 3919|Ynnari Reavers|1||000009894|Battle Focus|Faction||
 3919|Ynnari Reavers|2||000009896|Disparate Paths|Faction||
 3919|Ynnari Reavers|3|||Eviscerating Fly-by|Datasheet||Each time this unit ends a Normal move, you can select one enemy unit (excluding MONSTERS and VEHICLES) that it moved over during that move. If you do, roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.
-3919|Ynnari Reavers|4|||Cluster Caltrops|Wargear||Each time you roll a D6 for the bearer while resolving this unit’s Eviscerating Fly-by ability, you can re-roll the result.
+3919|Ynnari Reavers|4|||Cluster Caltrops|Wargear||Each time you roll to inflict wounds using this unit’s Eviscerating Fly-by ability, you can re-roll one D6 for each model in this unit equipped with cluster caltrops.
 3919|Ynnari Reavers|5|||Grav-talon|Wargear||The bearer’s melee weapons have the [LANCE] ability.
 3920|Ynnari Raider|1||000008339|Deadly Demise|Core|D3|
 3920|Ynnari Raider|2||000008343|Deep Strike|Core||
@@ -5247,7 +5130,7 @@
 3947|Hell’s Last|4|||ORDERS|Fortification (левая колонка)||This unit’s OFFICER can issue 2 Orders to Regiment units.
 3947|Hell’s Last|5|||Regimental Banner|Wargear||Add 1 to the Objective Control characteristic of models in the bearer’s unit.
 3947|Hell’s Last|6|||One Shot|Wargear profile||The bearer can only shoot with this weapon once per battle.
-3948|Cadian Shock Troops|1|||Shock Troops|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.
+3948|Cadian Shock Troops|1|||Shock Troops|Datasheet||At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.
 3948|Cadian Shock Troops|2|||Vox-caster|Wargear||"Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly Officer models within 6"": on a 5+, you gain 1CP."
 3949|Catachan Jungle Fighters|1||000008344|Scouts|Core|"6"""|
 3949|Catachan Jungle Fighters|2|||Jungle Fighters|Datasheet||Each time a model in this unit makes a melee attack, if this unit made a Charge move or was charged this turn, add 1 to the Wound roll.
@@ -5313,7 +5196,7 @@
 3970|Deathstrike|3|||Plasma Warhead|Wargear profile||"The bearer can only shoot with this weapon in your Shooting phase, and only if it Remained Stationary this turn and you did not use its Deathstrike Missile ability to Designate Target or Adjust Target this phase. When the bearer shoots with this weapon, do not select a target. Instead, resolve this weapon’s attacks, rolling for each unit within 6"" of the centre of its Deathstrike Target marker individually."
 3970|Deathstrike|4|||One Shot|Wargear profile||The bearer can only shoot with this weapon once per battle.
 3971|Doomhammer|1||000008339|Deadly Demise|Core|D6+2|
-3971|Doomhammer|2||000008334|Firing Deck|Core|6|
+3971|Doomhammer|2||000008334|Firing Deck|Core|12|
 3971|Doomhammer|3|||Close-range Titan Killer|Datasheet||Each time this model’s magma cannon targets a MONSTER or VEHICLE unit, that target is always considered to be within half range of that weapon.
 3972|Field Ordnance Battery|1|||Rearm, Reload, Fire|Datasheet||While this unit is being affected by an Order, provided it Remained Stationary this turn, all Heavy weapons equipped by models in this unit have the [SUSTAINED HITS 1] ability.
 3973|Hellhammer|1||000008339|Deadly Demise|Core|D6+2|
@@ -5555,7 +5438,7 @@
 4052|Accursed Cultists|1||000008338|Feel No Pain|Core|6+|
 4052|Accursed Cultists|2||000008344|Scouts|Core|"6"""|
 4052|Accursed Cultists|3||000008359|Dark Pacts|Faction||
-4052|Accursed Cultists|4|||Accursed Horde|Datasheet||"In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6""."
+4052|Accursed Cultists|4|||Howling Horde|Datasheet||"In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6""."
 4053|Fellgor Beastmen|1||000008359|Dark Pacts|Faction||
 4053|Fellgor Beastmen|2|||Bestial Raiders|Datasheet||If this unit starts the game in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules. If this unit is in Strategic Reserves, for the purposes of setting up this unit on the battlefield, treat the current battle round number as being one higher than it actually is.
 4054|Traitor Guardsmen Squad|1||000008359|Dark Pacts|Faction||
@@ -5749,6 +5632,7 @@
 4100|Tormentbringer|2||000008433|The Shadow of Chaos|Faction||
 4100|Tormentbringer|3|||Tormentbringer (Aura)|Datasheet||"While a friendly Slaanesh Legiones Daemonica unit is within 6"" of this model, melee weapons in that unit have the [SUSTAINED HITS 1] ability."
 4100|Tormentbringer|4|||Hysterical Frenzy (Psychic)|Datasheet||Each time a model in this model’s unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.
+4100|Tormentbringer|5||000008346|Leader|Core||
 4103|Slaughterbound|1||000008339|Deadly Demise|Core|D3|
 4103|Slaughterbound|2||000008346|Leader|Core||
 4103|Slaughterbound|3||000008428|Blessings of Khorne|Faction||
@@ -5846,7 +5730,7 @@
 4123|Kairos Fateweaver|2||000008343|Deep Strike|Core||
 4123|Kairos Fateweaver|3||000010190|Pact of Sorcery|Faction||
 4123|Kairos Fateweaver|4|||One Head Looks Forward|Datasheet||At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.
-4123|Kairos Fateweaver|5|||One Head Looks Back (Aura)|Datasheet||"Each time your opponent targets a unit from their army with a Stratagem, if that unit is within 12"" of this model, increase the cost of that use of that Stratagem by 1CP."
+4123|Kairos Fateweaver|5|||One Head Looks Back (Aura)|Datasheet||"Once per turn, when your opponent targets a unit from their army within 12"" of this model with a Stratagem, you can use this ability. If you do, increase the CP cost of that use of that Stratagem by 1CP."
 4124|Lord of Change|1||000008339|Deadly Demise|Core|D6|
 4124|Lord of Change|2||000008343|Deep Strike|Core||
 4124|Lord of Change|3||000010190|Pact of Sorcery|Faction||
@@ -5899,7 +5783,7 @@
 4134|Knight Ruinator|2||000008512|Harbingers of Dread|Faction||
 4134|Knight Ruinator|3||000008513|Super-heavy Walker|Faction||
 4134|Knight Ruinator|4|||Methodical Destruction|Datasheet||At the start of the first battle round, select one unit from your opponent’s army to be this model’s victim. Each time this model makes an attack that targets its victim, you can re-roll the Wound roll. Each time this model’s victim is destroyed, select one new enemy unit to be this model’s victim.
-4134|Knight Ruinator|5|||Close-range Killers (Aura)|Datasheet||"While a friendly War Dog model is within 9"" of this model, each time that WAR DOG model makes an attack that targets the closest enemy unit, improve the Armour Penetration characteristic of that attack by 1."
+4134|Knight Ruinator|5|||Close-range Killers (Aura)|Datasheet||"While a friendly War Dog model is within 9"" of this model, each time that WAR DOG model makes an attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack by 1."
 4135|Execrator|1||000008346|Leader|Core||
 4135|Execrator|2||000011158|Combat Doctrines|Faction||
 4135|Execrator|3|||Remorseless Persecution|Datasheet||In your Movement phase, when this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.
@@ -6237,7 +6121,7 @@
 4216|Commissar Yarrick|3|||Will of Iron|Datasheet||The first time this model is destroyed, remove it from play, then, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of one or more enemy units, with 3 wounds remaining.
 4216|Commissar Yarrick|4|||Hero of Hades Hive|Datasheet||In your Command phase, you can select one of the abilities in the Hero of Hades Hive section (see below). Until the start of your next Command phase, this model has that ability.
 4216|Commissar Yarrick|5|||ORDERS|Fortification (левая колонка)||This OFFICER can issue up to 2 Orders to Regiment, Squadron or Titanic units.
-4216|Commissar Yarrick|6|||Counterstrategist|Primarch||"At the end of your opponent’s Movement phase, you can select one enemy unit that was set up or ended a move within 8"" of this model, and one friendly Regiment unit within 6"" of and visible to this model that has not made a Normal move or been targeted with the Fire Overwatch Stratagem this phase. That REGIMENT unit can then either: • Make a Normal move of up to D6"". • Shoot at that enemy unit, but only if it is an eligible target. Until the end of the phase, each time a model in that unit makes a ranged attack, an unmodified Hit roll of 6 is required to score a hit, irrespective of the attacking weapon’s Ballistic Skill or any modifiers. • Make a Surge move. To do so, roll one D6: models in that unit move a number of inches up to the result, but that unit must end that move as close as possible to the closest enemy unit (excluding AIRCRAFT). When doing so, those models can b"
+4216|Commissar Yarrick|6|||Counterstrategist|Primarch||"At the end of your opponent’s Movement phase, you can select one enemy unit that was set up or ended a move within 8"" of this model, and one friendly Regiment unit within 6"" of and visible to this model that has not made a Normal move or been targeted with the Fire Overwatch Stratagem this phase. That REGIMENT unit can then either: • Make a Normal move of up to D6"". • Shoot at that enemy unit, but only if it is an eligible target. Until the end of the phase, each time a model in that unit makes a ranged attack, an unmodified Hit roll of 6 is required to score a hit, irrespective of the attacking weapon’s Ballistic Skill or any modifiers. • Declare a charge. That REGIMENT unit must end that charge move engaged with the enemy unit you selected (note that even if this charge is successful, the charging unit does not receive any Charge bonus this turn)."
 4216|Commissar Yarrick|7|||Decisive Command|Primarch||"The next Order issued by this model can be issued to one eligible friendly unit within 12"" of this model; if this is the first Order issued by a unit from your army this Command phase, that Order affects not only that eligible unit, but every other eligible friendly unit within 6"" of that eligible unit."
 4216|Commissar Yarrick|8|||Inspiring Hero (Aura)|Primarch||"While a friendly Astra Militarum unit is within 6"" of this model, you can re-roll Battle-shock and Leadership tests taken for that unit."
 4217|Commissar Graves|1||000008339|Deadly Demise|Core|D3|
@@ -6360,3 +6244,86 @@
 4248|Kaius Konorius|4|||Calgar’s Champion|Datasheet||This model’s attacks that target a CHARACTER unit can: • Re-roll hit rolls of 1. • Re-roll wound rolls of 1.
 4249|Eradicator Squad with Melta Rifles|1||000011158|Combat Doctrines|Faction||
 4249|Eradicator Squad with Melta Rifles|2|||Total Obliteration|Datasheet||This unit’s ranged attacks can re-roll damage rolls.
+4250|Custodian Guard Sodality with Adrasite Spears|1||000008343|Deep Strike|Core||
+4250|Custodian Guard Sodality with Adrasite Spears|2||000008391|Martial Ka’tah|Faction||
+4250|Custodian Guard Sodality with Adrasite Spears|3||000011234|Aegis of the Emperor|Faction||
+4250|Custodian Guard Sodality with Adrasite Spears|4|||Stand Vigil|Datasheet||This unit’s attacks can: • Re-roll wound rolls of 1. • Or: If this unit is within range of an objective, re-roll wound rolls.
+4251|Custodian Guard Sodality|1||000008343|Deep Strike|Core||
+4251|Custodian Guard Sodality|2||000011234|Aegis of the Emperor|Faction||
+4251|Custodian Guard Sodality|3||000008391|Martial Ka’tah|Faction||
+4251|Custodian Guard Sodality|4|||Impenetrable Defence|Datasheet||This unit’s attacks have [sustained Hits 1: non-Monster/Vehicle] if any of the following apply: • This unit is within range of an objective. • The target of those attacks is within range of an objective.
+4251|Custodian Guard Sodality|5|||Vexilla|Wargear||• This unit has +1 OC. • This unit can ignore modifiers to this unit’s Ld.
+4252|Prosecutor Squad|1||000011230|Daughters of the Abyss|Faction||
+4252|Prosecutor Squad|2|||Purity of Execution|Datasheet||"In your Shooting phase, you can select one visible enemy unit within 18"" of this unit. That unit is detected: • While a unit is detected, that unit has +3"" detection range."
+4253|Venatari with Verutum Lances|1||000008343|Deep Strike|Core||
+4253|Venatari with Verutum Lances|2||000011234|Aegis of the Emperor|Faction||
+4253|Venatari with Verutum Lances|3||000008391|Martial Ka’tah|Faction||
+4253|Venatari with Verutum Lances|4|||Take Wing|Datasheet||At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.
+4253|Venatari with Verutum Lances|5|||Neutronium Cascade Mine (Once per battle, per unit)|Datasheet||"At the start of any phase, you can select one enemy unit within 3"" of this unit and roll one D6. On a 2+: • That enemy unit suffers D3 mortal wounds. • Or: If that enemy unit is a VEHICLE/MONSTER unit, that enemy unit suffers 2D3 mortal wounds."
+4253|Venatari with Verutum Lances|6|||Swift Ruin (Once per phase, per army)|Datasheet||You can target this unit with the Rapid Ingress stratagem, regardless of any other uses of that stratagem this phase. If you do: • That use is -1 CP. • That use does not prevent any uses of that stratagem on other units this phase.
+4254|Aquilon Terminators with Solarite Power Gauntlets|1||000008343|Deep Strike|Core||
+4254|Aquilon Terminators with Solarite Power Gauntlets|2||000011234|Aegis of the Emperor|Faction||
+4254|Aquilon Terminators with Solarite Power Gauntlets|3||000008391|Martial Ka’tah|Faction||
+4254|Aquilon Terminators with Solarite Power Gauntlets|4|||Dread Foe|Datasheet||This unit’s melee attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 AP.
+4255|Sentinel Guard Sodality|1||000008343|Deep Strike|Core||
+4255|Sentinel Guard Sodality|2||000011234|Aegis of the Emperor|Faction||
+4255|Sentinel Guard Sodality|3||000008391|Martial Ka’tah|Faction||
+4255|Sentinel Guard Sodality|4|||Stand Vigil|Datasheet||This unit’s attacks have [Lethal Hits: non-Monster/Vehicle] if any of the following apply: • This unit is within range of an objective. • The target of those attacks is within range of an objective.
+4255|Sentinel Guard Sodality|5|||Praesidium Shield|Wargear||Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.
+4255|Sentinel Guard Sodality|6|||Vexilla|Wargear||• This unit has +1 OC. • This unit can ignore modifiers to this unit’s Ld.
+4256|Witchseeker Squad|1||000008344|Scouts|Core|"7"""|
+4256|Witchseeker Squad|2||000011230|Daughters of the Abyss|Faction||
+4256|Witchseeker Squad|3|||Sanctified Flames|Datasheet||In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll if that enemy unit is a PSYKER unit.
+4257|Gyrfalcon Jetbike Sodality|1||000008343|Deep Strike|Core||
+4257|Gyrfalcon Jetbike Sodality|2||000011234|Aegis of the Emperor|Faction||
+4257|Gyrfalcon Jetbike Sodality|3||000008391|Martial Ka’tah|Faction||
+4257|Gyrfalcon Jetbike Sodality|4|||Death Blow|Datasheet||If this unit made a charge move this turn, this unit’s melee attacks have +1 AP.
+4258|Vigilator Squad|1||000011230|Daughters of the Abyss|Faction||
+4258|Vigilator Squad|2|||Deft Parry|Datasheet||Melee attacks that target this unit have -1 to hit rolls.
+4259|Aquilon Terminators with Solarite Power Talons|1||000008343|Deep Strike|Core||
+4259|Aquilon Terminators with Solarite Power Talons|2||000011234|Aegis of the Emperor|Faction||
+4259|Aquilon Terminators with Solarite Power Talons|3||000008391|Martial Ka’tah|Faction||
+4259|Aquilon Terminators with Solarite Power Talons|4|||Reap a Terrible Tally|Datasheet||This unit’s attacks that target an INFANTRY unit can: • Re-roll hit rolls of 1. • Re-roll wound rolls of 1.
+4260|Sagittarum Custodians Sodality|1||000008343|Deep Strike|Core||
+4260|Sagittarum Custodians Sodality|2||000011234|Aegis of the Emperor|Faction||
+4260|Sagittarum Custodians Sodality|3||000008391|Martial Ka’tah|Faction||
+4260|Sagittarum Custodians Sodality|4|||Disintegration Beams (Once per battle, per unit)|Datasheet||In your Shooting phase, you can use this ability. If you do, this unit’s ranged attacks have [DEVASTATING WOUNDS].
+4260|Sagittarum Custodians Sodality|5|||Saturation Volleys|Datasheet||In your Shooting phase, after this unit has shot, you can select one enemy non-MONSTER/VEHICLE unit hit by those attacks. That unit is suppressed until the start of your next turn: • While a unit is suppressed, that unit’s attacks have -1 to hit rolls.
+4261|Caladius Annihilator Grav-Tank|1||000011125|Damaged|Core|5|
+4261|Caladius Annihilator Grav-Tank|2||000008339|Deadly Demise|Core|D3|
+4261|Caladius Annihilator Grav-Tank|3||000008343|Deep Strike|Core||
+4261|Caladius Annihilator Grav-Tank|4||000011234|Aegis of the Emperor|Faction||
+4261|Caladius Annihilator Grav-Tank|5|||Advanced Firepower|Datasheet||This unit’s ranged attacks that target a MONSTER/VEHICLE unit can: • Re-roll one hit roll. • Re-roll one wound roll. • Re-roll one damage roll.
+4262|Venatari with Kinetic Destroyers|1||000008343|Deep Strike|Core||
+4262|Venatari with Kinetic Destroyers|2||000011234|Aegis of the Emperor|Faction||
+4262|Venatari with Kinetic Destroyers|3||000008391|Martial Ka’tah|Faction||
+4262|Venatari with Kinetic Destroyers|4|||Take Wing|Datasheet||At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.
+4262|Venatari with Kinetic Destroyers|5|||Neutronium Cascade Mine (Once per battle, per unit)|Datasheet||"At the start of any phase, you can select one enemy unit within 3"" of this unit and roll one D6. On a 2+: • That enemy unit suffers D3 mortal wounds. • Or: If that enemy unit is a VEHICLE/MONSTER unit, that enemy unit suffers 2D3 mortal wounds."
+4262|Venatari with Kinetic Destroyers|6|||Strike from the Skies|Datasheet||In your Shooting phase, if this unit made an ingress move this turn, this unit’s ranged attacks can re-roll hit rolls.
+4263|Custodian Guard Sodality with Pyrithite Spears|1||000008343|Deep Strike|Core||
+4263|Custodian Guard Sodality with Pyrithite Spears|2||000011234|Aegis of the Emperor|Faction||
+4263|Custodian Guard Sodality with Pyrithite Spears|3||000008391|Martial Ka’tah|Faction||
+4263|Custodian Guard Sodality with Pyrithite Spears|4|||No Foe Shall Stand (Once per battle, per unit)|Datasheet||This unit’s ranged attacks have [LETHAL HITS] and [IGNORES COVER].
+4264|Valkyrie|1||000008339|Deadly Demise|Core|D6|
+4264|Valkyrie|2||000008342|Hover|Core||
+4264|Valkyrie|3|||Airborne Insertion|Datasheet||At the end of your opponent’s Movement phase, one or more units embarked within this TRANSPORT can disembark from it.
+4265|Cadian Recon Squad|1||000008345|Infiltrators|Core||
+4265|Cadian Recon Squad|2||000008337|Stealth|Core||
+4265|Cadian Recon Squad|3|||Independent Operatives|Datasheet||Each time an Order is issued to this unit, that Order affects this unit until a new Order is issued to this unit, or until this unit becomes Battle-shocked, or until the battle ends (whichever happens first).
+4265|Cadian Recon Squad|4|||Vox-caster|Wargear||"Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly Officer models within 6"": on a 5+, you gain 1CP."
+4265|Cadian Recon Squad|5|||Vox-relay Beacon|Wargear||"At the start of the battle, you can set up one Vox-relay Beacon token for this unit anywhere on the battlefield that is not in your opponent’s deployment zone. While a friendly Astra Militarum Regiment unit is within 6"" of that token, Officer units from your army can issue orders to that REGIMENT unit as if the OFFICER unit was within 6"" of it. At the end of every phase, If an enemy unit is within 1"" of a Vox-relay Beacon token you set up, that token is removed from the battlefield."
+4266|Aquila Lander|1||000008339|Deadly Demise|Core|D3|
+4266|Aquila Lander|2||000008342|Hover|Core||
+4266|Aquila Lander|3|||Aerial Deployment|Datasheet||If this model starts the game in Hover mode and in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules.
+4267|Arvus Lighter|1||000008339|Deadly Demise|Core|1|
+4267|Arvus Lighter|2||000008342|Hover|Core||
+4267|Arvus Lighter|3|||Aerial Deployment|Datasheet||If this model starts the game in Hover mode and in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules.
+4268|Valkyrie Sky Talon|1||000008339|Deadly Demise|Core|D6|
+4268|Valkyrie Sky Talon|2||000008342|Hover|Core||
+4268|Valkyrie Sky Talon|3|||Fire Support|Datasheet||In your Shooting phase, after this model has shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this TRANSPORT this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.
+4269|Vendetta Gunship|1||000008339|Deadly Demise|Core|D3|
+4269|Vendetta Gunship|2||000008342|Hover|Core||
+4269|Vendetta Gunship|3|||Anti-armour Gunship|Datasheet||Each time a ranged attack made by this model is allocated to a MONSTER or VEHICLE model, re-roll a Damage roll of 1.
+4270|Vulture Gunship|1||000008339|Deadly Demise|Core|D6|
+4270|Vulture Gunship|2||000008342|Hover|Core||
+4270|Vulture Gunship|3|||Gunship Barrage|Datasheet||In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test.
