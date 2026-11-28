@@ -613,6 +613,8 @@ select.dl-in{width:auto; padding:0 3px;}
 .dl-chip[aria-pressed="true"]{background:var(--att); border-color:var(--att); color:#fff;}
 .dl-nome small.dl-uso{color:var(--text-dim); font-style:italic;}
 .dl-nome small.dl-uso:empty{display:none;}
+.dl-nome small.dl-dett-arma{color:var(--att); font-weight:600; font-style:normal;}
+.dl-nome small.dl-dett-arma:empty{display:none;}
 .dl-copie{display:inline-block; margin-left:5px; padding:0 4px; border-radius:4px; background:var(--att); color:#fff; font-family:"IBM Plex Mono",monospace; font-size:.68rem; font-weight:700; cursor:help;}
 .dl-max{min-height:.8rem; font-family:"IBM Plex Mono",monospace; font-size:.6rem; line-height:.8rem; text-align:center; color:var(--text-dim); cursor:help;}
 .dl-c.oltre .dl-mod{border-color:var(--fail); background:var(--fail-soft); color:var(--fail);}
@@ -4019,6 +4021,9 @@ select.dl-in{width:auto; padding:0 3px;}
         if(a.hunter) nome.appendChild(dlEl("small", "", "Profilo Hunter: solo contro bersagli VEHICLE o MONSTER"));
         a._uso = dlEl("small", "dl-uso");
         nome.appendChild(a._uso);
+        a._dett = dlEl("small", "dl-dett-arma");
+        a._maxValore = null;
+        nome.appendChild(a._dett);
         riga.appendChild(nome);
         var campo = dlCampo("Modelli", dlInputNumero(a.modelli, 0, "dl-mod", function(v){ ef.manuale = true; a.modelli = v; aggiorna(); }, lmCapCampo(ef.comp, a.nome, ef.modelli)));
         a._max = dlEl("small", "dl-max");
@@ -4210,11 +4215,28 @@ select.dl-in{width:auto; padding:0 3px;}
         if(!a._riga) return;
         var k = chiaveArma(a), l = v.limiti[k];
         a._max.textContent = l && l.max < ef.modelli ? "max " + l.max : "";
+        a._maxValore = l ? l.max : null;
         a._uso.textContent = l && l.daRegola && !(k in ef.comp.info.base) ? lmTestoUso(ef.comp.info, l, ef.modelli) : "";
         a._max.title = l ? "Consentiti dalla composizione dell'unità (" + v.modelliTotali + " modelli):\n" + l.motivi.join("\n") : "";
         a._campoMod.classList.toggle("oltre", a.modelli > 0 && !!evidenziate[k]);
       });
       v.avvisi.forEach(function(x){ avvisi.appendChild(dlEl("div", "avviso", "⚠ " + x.testo)); });
+    }
+
+    // Per ogni arma, contro il solo bersaglio scelto nella card "Bersaglio": i danni che fa con i modelli assegnati ora,
+    // il massimo di occorrenze consentito dalla composizione (tutti i modelli se non ci sono dati) e il danno totale
+    // dell'intera configurazione (somma di tutte le armi attive) contro lo stesso bersaglio.
+    function aggiornaDettaglioArma(){
+      var d = BERSAGLI[ef.bersaglio], b = ef.bonus, totale = 0;
+      ef.armi.forEach(function(a){
+        if(a.modelli > 0) totale += efCalcolaArma(a, d, b, a.modelli * a.copie).danni;
+      });
+      ef.armi.forEach(function(a){
+        if(!a._riga) return;
+        var danni = a.modelli > 0 ? efCalcolaArma(a, d, b, a.modelli * a.copie).danni : 0;
+        var max = a._maxValore !== null && a._maxValore !== undefined ? a._maxValore : ef.modelli;
+        a._dett.textContent = "Contro " + d.nome + ": " + efNum(danni) + " danni · max " + max + " · totale unità " + efNum(totale) + " danni";
+      });
     }
 
     function tabella(usate){
@@ -4809,6 +4831,7 @@ select.dl-in{width:auto; padding:0 3px;}
         a._tot.textContent = attiva ? "= " + efNum(a.modelli * a.copie * (a.att + (b.tiroRapido ? a.regole.rapid : 0))) + " att" : "";
       });
       controllaComposizione();
+      aggiornaDettaglioArma();
       tabella(ef.armi.filter(function(a){ return a.modelli > 0; }));
     }
 
