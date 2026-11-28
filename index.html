@@ -4223,9 +4223,10 @@ select.dl-in{width:auto; padding:0 3px;}
       v.avvisi.forEach(function(x){ avvisi.appendChild(dlEl("div", "avviso", "⚠ " + x.testo)); });
     }
 
-    // Per ogni arma, contro il solo bersaglio scelto nella card "Bersaglio": i danni che fa con i modelli assegnati ora,
-    // il massimo di occorrenze consentito dalla composizione (tutti i modelli se non ci sono dati) e il danno totale
-    // dell'intera configurazione (somma di tutte le armi attive) contro lo stesso bersaglio.
+    // Per ogni arma, contro il solo bersaglio scelto nella card "Bersaglio": il massimo di occorrenze consentito dalla
+    // composizione (tutti i modelli se non ci sono dati), i danni che farebbe quell'arma con quel massimo (non i
+    // modelli attualmente impostati nel campo accanto, che possono essere 0) e il danno totale dell'intera
+    // configurazione davvero impostata ora (somma di tutte le armi attive) contro lo stesso bersaglio.
     function aggiornaDettaglioArma(){
       var d = BERSAGLI[ef.bersaglio], b = ef.bonus, totale = 0;
       ef.armi.forEach(function(a){
@@ -4233,9 +4234,9 @@ select.dl-in{width:auto; padding:0 3px;}
       });
       ef.armi.forEach(function(a){
         if(!a._riga) return;
-        var danni = a.modelli > 0 ? efCalcolaArma(a, d, b, a.modelli * a.copie).danni : 0;
         var max = a._maxValore !== null && a._maxValore !== undefined ? a._maxValore : ef.modelli;
-        a._dett.textContent = "Contro " + d.nome + ": " + efNum(danni) + " danni · max " + max + " · totale unità " + efNum(totale) + " danni";
+        var danni = max > 0 ? efCalcolaArma(a, d, b, max * a.copie).danni : 0;
+        a._dett.textContent = "Contro " + d.nome + ": " + efNum(danni) + " danni (max " + max + ") · totale unità " + efNum(totale) + " danni";
       });
     }
 
